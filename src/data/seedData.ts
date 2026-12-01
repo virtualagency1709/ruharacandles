@@ -2638,8 +2638,8 @@ export const PRODUCTS: Product[] = [
     "images": [
       {
         "id": "img-concrete-jar-with-pink-rose-candle-1",
-        "url": "/placeholders/concrete-jar-with-pink-rose-candle.svg",
-        "altText": "Concrete Jar With Pink Rose Candle - Product Image Coming Soon",
+        "url": "/images/concrete-jar-pink-daisy.webp",
+        "altText": "Concrete Jar With Pink Rose Candle - Fluted White Concrete Jar",
         "isPrimary": true,
         "sortOrder": 1
       }
@@ -2653,7 +2653,7 @@ export const PRODUCTS: Product[] = [
         "price": 449,
         "mrp": 449,
         "stock": 25,
-        "imageUrl": "/placeholders/concrete-jar-with-pink-rose-candle.svg"
+        "imageUrl": "/images/concrete-jar-pink-daisy.webp"
       }
     ],
     "rating": 4.9,
@@ -3305,6 +3305,132 @@ export const PRODUCTS: Product[] = [
     "reviewCount": 12,
     "sortOrder": 49,
     "createdAt": "2026-11-18T10:00:00.000Z"
+  },
+  {
+    "id": "prod-ruh-50",
+    "title": "Concrete Jar With Lavender Rose Candle",
+    "name": "Concrete Jar With Lavender Rose Candle",
+    "slug": "concrete-jar-with-lavender-rose-candle",
+    "subtitle": "Concrete Jar Candles · 100% Pure Soy Wax",
+    "description": "Handcrafted with meticulous artisanal care in India, the Concrete Jar With Lavender Rose Candle is hand-poured in a fluted white concrete vessel using 100% pure botanical soy wax infused with delicate natural essential oils. Features a clean-burning lead-free cotton wick that casts a warm, soothing radiance.",
+    "burnTime": "30-45 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Allow wax to melt evenly to the rim on first burn. Keep out of drafts.",
+    "shippingDetails": "Safely packed in sustainable honeycomb paper. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 449,
+    "salePrice": 449,
+    "baseMrp": 449,
+    "price": 449,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-50-CON",
+    "stock": 25,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Indian Home Decor",
+      "Concrete Jar Candles",
+      "Lavender"
+    ],
+    "weightInGrams": 350,
+    "dimensions": "3.5 x 3.5 x 4.0 inches",
+    "isActive": true,
+    "isFeatured": false,
+    "isBestseller": false,
+    "isNewArrival": true,
+    "categoryId": "cat-3",
+    "categoryName": "Concrete Jar Candles",
+    "categorySlug": "concrete-jar-candles",
+    "images": [
+      {
+        "id": "img-concrete-jar-with-lavender-rose-candle-1",
+        "url": "/images/concrete-jar-lavender-daisy.webp",
+        "altText": "Concrete Jar With Lavender Rose Candle - Fluted White Concrete Jar",
+        "isPrimary": true,
+        "sortOrder": 1
+      }
+    ],
+    "gallery": [],
+    "variants": [
+      {
+        "id": "var-concrete-jar-with-lavender-rose-candle-std",
+        "sku": "RUH-50-CON-STD",
+        "name": "Standard Edition",
+        "price": 449,
+        "mrp": 449,
+        "stock": 25,
+        "imageUrl": "/images/concrete-jar-lavender-daisy.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 14,
+    "sortOrder": 50,
+    "createdAt": "2026-12-01T16:00:00.000Z"
+  },
+  {
+    "id": "prod-ruh-51",
+    "title": "Concrete Jar With Blue Rose Candle",
+    "name": "Concrete Jar With Blue Rose Candle",
+    "slug": "concrete-jar-with-blue-rose-candle",
+    "subtitle": "Concrete Jar Candles · 100% Pure Soy Wax",
+    "description": "Handcrafted with meticulous artisanal care in India, the Concrete Jar With Blue Rose Candle is hand-poured in a fluted white concrete vessel using 100% pure botanical soy wax infused with delicate natural essential oils. Features a clean-burning lead-free cotton wick that casts a warm, soothing radiance.",
+    "burnTime": "30-45 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Allow wax to melt evenly to the rim on first burn. Keep out of drafts.",
+    "shippingDetails": "Safely packed in sustainable honeycomb paper. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 449,
+    "salePrice": 449,
+    "baseMrp": 449,
+    "price": 449,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-51-CON",
+    "stock": 25,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Indian Home Decor",
+      "Concrete Jar Candles",
+      "Blue"
+    ],
+    "weightInGrams": 350,
+    "dimensions": "3.5 x 3.5 x 4.0 inches",
+    "isActive": true,
+    "isFeatured": false,
+    "isBestseller": false,
+    "isNewArrival": true,
+    "categoryId": "cat-3",
+    "categoryName": "Concrete Jar Candles",
+    "categorySlug": "concrete-jar-candles",
+    "images": [
+      {
+        "id": "img-concrete-jar-with-blue-rose-candle-1",
+        "url": "/images/concrete-jar-blue-daisy.webp",
+        "altText": "Concrete Jar With Blue Rose Candle - Fluted White Concrete Jar",
+        "isPrimary": true,
+        "sortOrder": 1
+      }
+    ],
+    "gallery": [],
+    "variants": [
+      {
+        "id": "var-concrete-jar-with-blue-rose-candle-std",
+        "sku": "RUH-51-CON-STD",
+        "name": "Standard Edition",
+        "price": 449,
+        "mrp": 449,
+        "stock": 25,
+        "imageUrl": "/images/concrete-jar-blue-daisy.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 16,
+    "sortOrder": 51,
+    "createdAt": "2026-12-01T16:00:00.000Z"
   }
 ];
 
