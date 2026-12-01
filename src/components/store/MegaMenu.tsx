@@ -5,9 +5,11 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { ChevronDown, Sparkles, Gift, ArrowRight } from 'lucide-react';
 import { CATEGORIES } from '@/data/seedData';
+import { useProductStore, isCategoryComingSoon } from '@/store/productStore';
 
 export default function MegaMenu() {
   const [activeDropdown, setActiveDropdown] = useState<string | null>(null);
+  const { categoryComingSoonOverrides } = useProductStore();
 
   const candleCategories = CATEGORIES.filter(
     (c) =>
@@ -74,31 +76,41 @@ export default function MegaMenu() {
                     </div>
 
                     <div className="grid grid-cols-3 gap-y-4 gap-x-6">
-                      {candleCategories.map((cat) => (
-                        <Link
-                          key={cat.id}
-                          href={`/collection/${cat.slug}`}
-                          className="flex items-center gap-3 p-2 rounded-xl hover:bg-cream-50 transition-all group"
-                        >
-                          <div className="relative w-12 h-12 rounded-lg overflow-hidden flex-shrink-0 bg-cream-100 border border-gold/20 shadow-sm group-hover:scale-105 transition-transform">
-                            <Image
-                              src={cat.imageUrl || ''}
-                              alt={cat.name}
-                              fill
-                              unoptimized={Boolean(cat.imageUrl?.endsWith('.svg'))}
-                              className="object-cover"
-                            />
-                          </div>
-                          <div className="flex flex-col">
-                            <span className="text-xs font-semibold text-deep normal-case tracking-normal group-hover:text-primary transition-colors">
-                              {cat.name}
-                            </span>
-                            <span className="text-[10px] text-deep/60 lowercase normal-case tracking-normal line-clamp-1">
-                              {cat.description}
-                            </span>
-                          </div>
-                        </Link>
-                      ))}
+                      {candleCategories.map((cat) => {
+                        const catComingSoon = isCategoryComingSoon(cat.slug, categoryComingSoonOverrides);
+                        return (
+                          <Link
+                            key={cat.id}
+                            href={`/collection/${cat.slug}`}
+                            className="flex items-center gap-3 p-2 rounded-xl hover:bg-cream-50 transition-all group"
+                          >
+                            <div className="relative w-12 h-12 rounded-lg overflow-hidden flex-shrink-0 bg-cream-100 border border-gold/20 shadow-sm group-hover:scale-105 transition-transform">
+                              <Image
+                                src={cat.imageUrl || ''}
+                                alt={cat.name}
+                                fill
+                                unoptimized={Boolean(cat.imageUrl?.endsWith('.svg'))}
+                                className="object-cover"
+                              />
+                            </div>
+                            <div className="flex flex-col min-w-0">
+                              <div className="flex items-center gap-1.5 flex-wrap">
+                                <span className="text-xs font-semibold text-deep normal-case tracking-normal group-hover:text-primary transition-colors">
+                                  {cat.name}
+                                </span>
+                                {catComingSoon && (
+                                  <span className="bg-ivory border border-gold/45 text-primary text-[9px] font-bold uppercase tracking-wider px-1.5 py-0.5 rounded-full">
+                                    Coming Soon
+                                  </span>
+                                )}
+                              </div>
+                              <span className="text-[10px] text-deep/60 normal-case tracking-normal line-clamp-1">
+                                {catComingSoon ? 'Coming Soon — Festive editions arriving shortly' : cat.description}
+                              </span>
+                            </div>
+                          </Link>
+                        );
+                      })}
                     </div>
                   </div>
 

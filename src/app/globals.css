@@ -207,3 +207,12 @@
 ::-webkit-scrollbar-thumb:hover {
   background: #8B5A2B;
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .flame-pulse,
+  .animate-float-slow,
+  .animate-float-delayed,
+  .animate-spin-slow {
+    animation: none !important;
+  }
+}

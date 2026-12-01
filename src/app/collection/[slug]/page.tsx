@@ -14,8 +14,14 @@ import {
   RotateCcw,
 } from 'lucide-react';
 import ProductCard from '@/components/store/ProductCard';
-import { getCategoryBySlug, getFilteredProducts, getAllCategories } from '@/lib/products';
-import { useProductStore, getMergedProducts } from '@/store/productStore';
+import { FestivalComingSoon } from '@/components/store/FestivalComingSoon';
+import { getCategoryBySlug, getAllCategories } from '@/lib/products';
+import {
+  useProductStore,
+  getMergedProducts,
+  isCategoryComingSoon,
+  filterCustomerVisibleProducts,
+} from '@/store/productStore';
 import { PRODUCTS } from '@/data/seedData';
 import { formatPrice } from '@/lib/utils';
 import { Badge } from '@/components/ui/Badge';
@@ -41,7 +47,15 @@ export default function CollectionPage({ params }: CollectionPageProps) {
   const allCategories = getAllCategories();
 
   // Dynamic store integration
-  const { customImages, productOverrides, deletedProductIds, newProducts } = useProductStore();
+  const {
+    customImages,
+    productOverrides,
+    deletedProductIds,
+    newProducts,
+    categoryComingSoonOverrides,
+  } = useProductStore();
+
+  const isComingSoon = isCategoryComingSoon(currentSlug, categoryComingSoonOverrides);
 
   // Filter & Sort State (Default A to Z)
   const [minPrice, setMinPrice] = useState<number>(0);
@@ -54,13 +68,18 @@ export default function CollectionPage({ params }: CollectionPageProps) {
 
   // Filtered Products merged with store overrides
   const products = useMemo(() => {
+    if (isComingSoon) return [];
+
     // Merge base products with client storage overrides
-    const mergedAll = getMergedProducts(
-      PRODUCTS,
-      customImages,
-      productOverrides,
-      deletedProductIds,
-      newProducts
+    const mergedAll = filterCustomerVisibleProducts(
+      getMergedProducts(
+        PRODUCTS,
+        customImages,
+        productOverrides,
+        deletedProductIds,
+        newProducts
+      ),
+      categoryComingSoonOverrides
     );
 
     let list = [...mergedAll];
@@ -142,6 +161,8 @@ export default function CollectionPage({ params }: CollectionPageProps) {
     productOverrides,
     deletedProductIds,
     newProducts,
+    isComingSoon,
+    categoryComingSoonOverrides,
   ]);
 
   const toggleScent = (scent: string) => {
@@ -199,11 +220,17 @@ export default function CollectionPage({ params }: CollectionPageProps) {
               )}
             </div>
 
-            {/* Product Count Pill */}
+            {/* Product Count or Coming Soon Pill */}
             <div className="flex-shrink-0">
-              <Badge variant="ivory" size="md">
-                Showing {products.length} Candles
-              </Badge>
+              {isComingSoon ? (
+                <Badge variant="gold" size="md">
+                  Coming Soon
+                </Badge>
+              ) : (
+                <Badge variant="ivory" size="md">
+                  Showing {products.length} Candles
+                </Badge>
+              )}
             </div>
           </div>
 
@@ -220,25 +247,46 @@ export default function CollectionPage({ params }: CollectionPageProps) {
             </Link>
             {allCategories
               .filter((cat) => cat.slug !== 'terracotta-candles')
-              .map((cat) => (
-              <Link
-                key={cat.id}
-                href={`/collection/${cat.slug}`}
-                className={`px-4 py-2 rounded-full text-xs font-semibold whitespace-nowrap transition-all shadow-sm ${currentSlug === cat.slug
-                  ? 'bg-deep text-cream-50 border border-deep'
-                  : 'bg-ivory text-deep/80 hover:bg-cream-100 border border-gold/30'
-                  }`}
-              >
-                {cat.name}
-              </Link>
-            ))}
+              .map((cat) => {
+                const catComingSoon = isCategoryComingSoon(cat.slug, categoryComingSoonOverrides);
+                return (
+                  <Link
+                    key={cat.id}
+                    href={`/collection/${cat.slug}`}
+                    className={`px-4 py-2 rounded-full text-xs font-semibold whitespace-nowrap transition-all shadow-sm inline-flex items-center gap-1.5 ${currentSlug === cat.slug
+                      ? 'bg-deep text-cream-50 border border-deep'
+                      : 'bg-ivory text-deep/80 hover:bg-cream-100 border border-gold/30'
+                      }`}
+                  >
+                    <span>{cat.name}</span>
+                    {catComingSoon && (
+                      <span
+                        className={`text-[9px] uppercase tracking-wider px-1.5 py-0.5 rounded-full font-bold ${
+                          currentSlug === cat.slug
+                            ? 'bg-gold/25 text-gold-light'
+                            : 'bg-primary/10 text-primary'
+                        }`}
+                      >
+                        Soon
+                      </span>
+                    )}
+                  </Link>
+                );
+              })}
           </div>
         </div>
       </div>
 
-      {/* Main Content Area: Sidebar Filters + Product Grid */}
+      {/* Main Content Area: Coming Soon Showcase OR Sidebar Filters + Product Grid */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8">
-        {/* Top Control Bar: Mobile Filter Trigger, Active Pills & Sort Options */}
+        {isComingSoon ? (
+          <FestivalComingSoon
+            categoryName={category?.name || 'Festival Candles'}
+            description={category?.description}
+          />
+        ) : (
+          <>
+            {/* Top Control Bar: Mobile Filter Trigger, Active Pills & Sort Options */}
         <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-4 pb-6 border-b border-gold/20">
           <div className="flex items-center gap-3">
             {/* Mobile Filter Button */}
@@ -413,10 +461,12 @@ export default function CollectionPage({ params }: CollectionPageProps) {
             )}
           </main>
         </div>
+          </>
+        )}
       </div>
 
       {/* Mobile Filter Bottom-Sheet Drawer */}
-      {isMobileFilterOpen && (
+      {!isComingSoon && isMobileFilterOpen && (
         <div className="fixed inset-0 z-50 lg:hidden flex flex-col justify-end">
           <div
             className="fixed inset-0 bg-deep/60 backdrop-blur-sm transition-opacity"

@@ -3,13 +3,14 @@
 import { create } from 'zustand';
 import { persist } from 'zustand/middleware';
 import { Product, ProductImage } from '@/types';
-import { PRODUCTS, DEFAULT_FRAGRANCES, DEFAULT_FRAGRANCE_AVAILABILITY } from '@/data/seedData';
+import { PRODUCTS, CATEGORIES, DEFAULT_FRAGRANCES, DEFAULT_FRAGRANCE_AVAILABILITY } from '@/data/seedData';
 
 interface ProductStoreState {
   customImages: Record<string, ProductImage[]>;
   productOverrides: Record<string, Partial<Product>>;
   newProducts: Product[];
   deletedProductIds: string[];
+  categoryComingSoonOverrides: Record<string, boolean>;
 
   // Actions
   uploadProductImage: (productId: string, imageUrl: string, altText?: string) => void;
@@ -18,6 +19,7 @@ interface ProductStoreState {
   updateProduct: (productId: string, updates: Partial<Product>) => void;
   deleteProduct: (productId: string) => void;
   addProduct: (product: Product) => void;
+  setCategoryComingSoon: (categorySlug: string, isComingSoon: boolean) => void;
   resetToDefaults: () => void;
 }
 
@@ -28,6 +30,7 @@ export const useProductStore = create<ProductStoreState>()(
       productOverrides: {},
       newProducts: [],
       deletedProductIds: [],
+      categoryComingSoonOverrides: {},
 
       uploadProductImage: (productId: string, imageUrl: string, altText?: string) => {
         set((state) => {
@@ -106,12 +109,22 @@ export const useProductStore = create<ProductStoreState>()(
         }));
       },
 
+      setCategoryComingSoon: (categorySlug: string, isComingSoon: boolean) => {
+        set((state) => ({
+          categoryComingSoonOverrides: {
+            ...(state.categoryComingSoonOverrides || {}),
+            [categorySlug]: isComingSoon,
+          },
+        }));
+      },
+
       resetToDefaults: () => {
         set({
           customImages: {},
           productOverrides: {},
           newProducts: [],
           deletedProductIds: [],
+          categoryComingSoonOverrides: {},
         });
       },
     }),
@@ -168,4 +181,44 @@ export function getMergedProducts(
   }));
 
   return [...activeNewProducts, ...mergedBase];
+}
+
+/**
+ * Resolves whether a category slug is currently marked as Coming Soon (admin overrides take precedence over seed defaults).
+ */
+export function isCategoryComingSoon(
+  categorySlug: string,
+  overrides: Record<string, boolean> = {}
+): boolean {
+  if (!categorySlug) return false;
+  if (overrides && Object.prototype.hasOwnProperty.call(overrides, categorySlug)) {
+    return Boolean(overrides[categorySlug]);
+  }
+  const cat = CATEGORIES.find((c) => c.slug === categorySlug);
+  return Boolean(cat?.isComingSoon);
+}
+
+/**
+ * Filters out products belonging to Coming Soon categories for customer-facing storefronts without altering seed/admin data.
+ */
+export function filterCustomerVisibleProducts(
+  products: Product[],
+  overrides: Record<string, boolean> = {}
+): Product[] {
+  const comingSoonIds = new Set(
+    CATEGORIES.filter((c) => isCategoryComingSoon(c.slug, overrides)).map((c) => c.id)
+  );
+  const comingSoonSlugs = new Set(
+    CATEGORIES.filter((c) => isCategoryComingSoon(c.slug, overrides)).map((c) => c.slug)
+  );
+
+  if (comingSoonIds.size === 0 && comingSoonSlugs.size === 0) {
+    return products;
+  }
+
+  return products.filter(
+    (p) =>
+      !comingSoonIds.has(p.categoryId) &&
+      !(p.categorySlug && comingSoonSlugs.has(p.categorySlug))
+  );
 }

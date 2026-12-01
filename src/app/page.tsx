@@ -24,15 +24,21 @@ import { CATEGORIES, PRODUCTS, REVIEWS } from '@/data/seedData';
 import { formatPrice, calculateDiscount } from '@/lib/utils';
 import { Button } from '@/components/ui/Button';
 import { Badge } from '@/components/ui/Badge';
-import { ArchImage } from '@/components/ui/ArchImage';
+import { HeroCandleShowcase } from '@/components/store/HeroCandleShowcase';
 import { RotatingSeal } from '@/components/ui/RotatingSeal';
 import { RatingStars } from '@/components/ui/RatingStars';
 import ProductCard from '@/components/store/ProductCard';
 import QuickViewModal from '@/components/store/QuickViewModal';
 import { useCartStore } from '@/store/cartStore';
+import {
+  useProductStore,
+  isCategoryComingSoon,
+  filterCustomerVisibleProducts,
+} from '@/store/productStore';
 
 export default function LuxuryHomePage() {
   const { addItem } = useCartStore();
+  const { categoryComingSoonOverrides } = useProductStore();
   const [bestsellerTab, setBestsellerTab] = useState<'candles' | 'decor' | 'hampers'>('candles');
 
   // Interactive Hamper Builder State
@@ -48,15 +54,18 @@ export default function LuxuryHomePage() {
   const [newsletterSubscribed, setNewsletterSubscribed] = useState(false);
   const [quickViewProduct, setQuickViewProduct] = useState<typeof PRODUCTS[0] | null>(null);
 
+  const visibleProducts = filterCustomerVisibleProducts(PRODUCTS, categoryComingSoonOverrides);
+
   // Filtered Products for Bestseller Tabs
-  const tabProducts = PRODUCTS.filter((p) => {
+  const tabProducts = visibleProducts.filter((p) => {
     if (bestsellerTab === 'candles') return p.categoryId.startsWith('cat-1') || p.categoryId.startsWith('cat-2') || p.categoryId.startsWith('cat-3') || p.categoryId.startsWith('cat-4');
     if (bestsellerTab === 'decor') return p.categoryId === 'cat-8';
     return p.categoryId === 'cat-9';
   }).slice(0, 4);
 
-  // Festive products
-  const festiveProducts = PRODUCTS.filter((p) => p.categoryId === 'cat-4' || p.categoryId === 'cat-7').slice(0, 4);
+  // Festive products (excludes Coming Soon Festival Candles while preserving active Brass Urlis)
+  const festiveProducts = visibleProducts.filter((p) => p.categoryId === 'cat-4' || p.categoryId === 'cat-7').slice(0, 4);
+  const isFestivalComingSoon = isCategoryComingSoon('festival-candles', categoryComingSoonOverrides);
 
   // Quick add helper: opens modal for required fragrance selection
   const handleQuickAdd = (product: typeof PRODUCTS[0]) => {
@@ -137,7 +146,7 @@ export default function LuxuryHomePage() {
             </div>
 
             {/* RIGHT 45% (5 cols on desktop): Large Arch Mask with Floating Mini-Cards */}
-            <div className="lg:col-span-5 relative flex justify-center px-4 sm:px-6">
+            <div className="lg:col-span-5 relative flex justify-center px-4 sm:px-6 mb-8 sm:mb-0">
               {/* Centered Arch Container with Precise Relative Floating Anchors */}
               <div className="relative w-full max-w-[290px] xs:max-w-sm sm:max-w-md">
                 {/* Rotating Circular Text Hallmark Seal */}
@@ -145,31 +154,11 @@ export default function LuxuryHomePage() {
                   <RotatingSeal size={100} />
                 </div>
 
-                {/* Main Arch-Masked Hero Image */}
-                <ArchImage
-                  src="/images/hero-candle.jpg"
-                  alt="Ruhara Artisanal Sculpted Soy Candle"
-                  aspectRatio="portrait"
-                  priority={true}
-                  showGlow={true}
-                  showOffsetBorder={true}
-                >
-                  {/* Subtle Elegant Glass Badge at Bottom (Does not obstruct candle or marble tray) */}
-                  <div className="p-3 sm:p-5 flex flex-col justify-end h-full">
-                    <div className="inline-flex items-center gap-2 bg-deep/80 backdrop-blur-md px-3 sm:px-3.5 py-1.5 rounded-full border border-gold/40 text-cream-50 self-start shadow-warm-sm">
-                      <span className="w-1.5 h-1.5 rounded-full bg-gold animate-pulse shrink-0" />
-                      <span className="font-serif text-xs sm:text-sm font-semibold tracking-wide">
-                        Sculptural Swirl Candle
-                      </span>
-                      <span className="text-[10px] text-gold font-sans uppercase tracking-wider hidden sm:inline">
-                        • 100% Pure Soy
-                      </span>
-                    </div>
-                  </div>
-                </ArchImage>
+                {/* Main Arch-Masked Animated Hero Candle Showcase */}
+                <HeroCandleShowcase />
 
-                {/* Floating Product Mini-Card 1 (Positioned at bottom-left outside edge so candle base remains visible) */}
-                <div className="absolute -bottom-5 -left-3 sm:-bottom-7 sm:-left-8 lg:-left-12 bg-ivory/95 backdrop-blur-md p-2 sm:p-2.5 rounded-2xl border border-gold/35 shadow-warm-lg flex items-center gap-2.5 z-20 animate-float-slow max-w-[195px] sm:max-w-[220px]">
+                {/* Floating Product Mini-Card 1 (Positioned below bottom-left outside edge on mobile so arch badge stays unobstructed) */}
+                <div className="absolute -bottom-11 left-0 sm:-bottom-7 sm:-left-8 lg:-left-12 bg-ivory/95 backdrop-blur-md p-2 sm:p-2.5 rounded-2xl border border-gold/35 shadow-warm-lg flex items-center gap-2.5 z-20 animate-float-slow motion-reduce:animate-none max-w-[195px] sm:max-w-[220px]">
                   <div className="relative w-9 h-9 sm:w-11 sm:h-11 rounded-xl overflow-hidden bg-cream-100 flex-shrink-0 border border-gold/20">
                     <Image
                       src={PRODUCTS[0]?.images[0]?.url || "/placeholders/white-concrete-tray-and-ribbed-vase-with-peony-candle.svg"}
@@ -197,7 +186,7 @@ export default function LuxuryHomePage() {
                 </div>
 
                 {/* Floating Product Mini-Card 2 (Positioned lower-right, completely clear of the top flame & candle swirl) */}
-                <div className="hidden md:flex absolute bottom-24 -right-5 sm:-right-8 lg:-right-12 bg-ivory/95 backdrop-blur-md p-2.5 sm:p-3 rounded-2xl border border-gold/35 shadow-warm-lg items-center gap-2.5 z-20 animate-float-delayed max-w-[220px]">
+                <div className="hidden md:flex absolute bottom-24 -right-5 sm:-right-8 lg:-right-12 bg-ivory/95 backdrop-blur-md p-2.5 sm:p-3 rounded-2xl border border-gold/35 shadow-warm-lg items-center gap-2.5 z-20 animate-float-delayed motion-reduce:animate-none max-w-[220px]">
                   <div className="relative w-10 h-10 sm:w-11 sm:h-11 rounded-xl overflow-hidden bg-cream-100 flex-shrink-0 border border-gold/20">
                     <Image
                       src={PRODUCTS[1]?.images[0]?.url || "/placeholders/pink-tulip-bouquet-decorative-candle-with-green-base.svg"}
@@ -279,32 +268,44 @@ export default function LuxuryHomePage() {
               c.slug !== 'terracotta-candles'
           )
             .slice(0, 6)
-            .map((cat) => (
-            <Link
-              key={cat.id}
-              href={`/collection/${cat.slug}`}
-              className="group flex flex-col items-center text-center space-y-3"
-            >
-              <div className="relative w-full aspect-[4/5] rounded-[90px_90px_16px_16px] overflow-hidden border-2 border-gold/35 bg-ivory shadow-warm-sm group-hover:shadow-warm-hover group-hover:scale-105 group-hover:border-primary transition-all duration-500">
-                <Image
-                  src={cat.imageUrl || ''}
-                  alt={cat.name}
-                  fill
-                  unoptimized={Boolean(cat.imageUrl?.endsWith('.svg'))}
-                  sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 16vw"
-                  className="object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-deep/60 via-transparent to-transparent opacity-70 group-hover:opacity-40 transition-opacity" />
-              </div>
+            .map((cat) => {
+              const catComingSoon = isCategoryComingSoon(cat.slug, categoryComingSoonOverrides);
+              return (
+                <Link
+                  key={cat.id}
+                  href={`/collection/${cat.slug}`}
+                  className="group flex flex-col items-center text-center space-y-3"
+                >
+                  <div className="relative w-full aspect-[4/5] rounded-[90px_90px_16px_16px] overflow-hidden border-2 border-gold/35 bg-ivory shadow-warm-sm group-hover:shadow-warm-hover group-hover:scale-105 group-hover:border-primary transition-all duration-500">
+                    <Image
+                      src={cat.imageUrl || ''}
+                      alt={cat.name}
+                      fill
+                      unoptimized={Boolean(cat.imageUrl?.endsWith('.svg'))}
+                      sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 16vw"
+                      className="object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-deep/60 via-transparent to-transparent opacity-70 group-hover:opacity-40 transition-opacity" />
+                    {catComingSoon && (
+                      <div className="absolute inset-x-2 bottom-3 flex justify-center">
+                        <span className="bg-ivory/95 backdrop-blur-sm text-primary border border-gold/45 text-[9px] sm:text-[10px] font-bold uppercase tracking-widest px-2.5 py-1 rounded-full shadow-warm-sm">
+                          Coming Soon
+                        </span>
+                      </div>
+                    )}
+                  </div>
 
-              <div>
-                <h3 className="font-serif text-sm font-bold text-deep group-hover:text-primary transition-colors">
-                  {cat.name}
-                </h3>
-                <span className="text-[11px] text-primary/80 font-medium">Explore →</span>
-              </div>
-            </Link>
-          ))}
+                  <div>
+                    <h3 className="font-serif text-sm font-bold text-deep group-hover:text-primary transition-colors">
+                      {cat.name}
+                    </h3>
+                    <span className="text-[11px] text-primary/80 font-medium">
+                      {catComingSoon ? 'Coming Soon' : 'Explore →'}
+                    </span>
+                  </div>
+                </Link>
+              );
+            })}
         </div>
       </section>
 
@@ -448,6 +449,29 @@ export default function LuxuryHomePage() {
               <ProductCard key={p.id} product={p} />
             ))}
           </div>
+
+          {isFestivalComingSoon && (
+            <div className="pt-2">
+              <Link
+                href="/collection/festival-candles"
+                className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 rounded-2xl bg-cream-50/90 border border-gold/35 px-4 py-3.5 sm:px-6 sm:py-4 hover:border-primary/50 transition-colors group"
+              >
+                <div className="flex items-center gap-3">
+                  <span className="bg-ivory border border-gold/40 text-primary text-[10px] font-bold uppercase tracking-widest px-2.5 py-1 rounded-full shrink-0">
+                    Coming Soon
+                  </span>
+                  <p className="text-xs sm:text-sm text-deep/80 font-light">
+                    <strong className="font-serif font-bold text-deep">Festival Candles Collection</strong>{' '}
+                    — Hand-poured seasonal editions arriving soon.
+                  </p>
+                </div>
+                <span className="text-xs font-semibold text-primary inline-flex items-center gap-1 shrink-0 group-hover:underline">
+                  <span>View Announcement</span>
+                  <ArrowRight className="w-3.5 h-3.5" />
+                </span>
+              </Link>
+            </div>
+          )}
         </div>
       </section>
 

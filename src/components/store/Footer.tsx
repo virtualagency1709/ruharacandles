@@ -15,10 +15,12 @@ import {
   ArrowRight,
 } from 'lucide-react';
 import { CATEGORIES } from '@/data/seedData';
+import { useProductStore, isCategoryComingSoon } from '@/store/productStore';
 
 export default function Footer() {
   const [email, setEmail] = useState('');
   const [subscribed, setSubscribed] = useState(false);
+  const { categoryComingSoonOverrides } = useProductStore();
 
   const handleSubscribe = (e: React.FormEvent) => {
     e.preventDefault();
@@ -118,16 +120,24 @@ export default function Footer() {
                   c.slug !== 'terracotta-candles'
               )
                 .slice(0, 6)
-                .map((cat) => (
-                  <li key={cat.id}>
-                    <Link
-                      href={`/collection/${cat.slug}`}
-                      className="hover:text-gold transition-colors block py-0.5"
-                    >
-                      {cat.name}
-                    </Link>
-                  </li>
-                ))}
+                .map((cat) => {
+                  const catComingSoon = isCategoryComingSoon(cat.slug, categoryComingSoonOverrides);
+                  return (
+                    <li key={cat.id}>
+                      <Link
+                        href={`/collection/${cat.slug}`}
+                        className="hover:text-gold transition-colors inline-flex items-center gap-2 py-0.5"
+                      >
+                        <span>{cat.name}</span>
+                        {catComingSoon && (
+                          <span className="text-[9px] uppercase tracking-wider px-1.5 py-0.5 rounded-full bg-gold/20 text-gold-light border border-gold/30 font-semibold">
+                            Coming Soon
+                          </span>
+                        )}
+                      </Link>
+                    </li>
+                  );
+                })}
               <li>
                 <Link
                   href="/collection/all"

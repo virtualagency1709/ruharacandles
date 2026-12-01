@@ -1,8 +1,14 @@
 import { PRODUCTS, CATEGORIES, REVIEWS, COUPONS, BANNERS, DEFAULT_FRAGRANCES, DEFAULT_FRAGRANCE_AVAILABILITY } from '@/data/seedData';
 import { Product, Category, Review, Coupon, Banner } from '@/types';
 
+const comingSoonCategoryIds = new Set(
+  CATEGORIES.filter((c) => c.isComingSoon).map((c) => c.id)
+);
+
+const isCustomerVisibleProduct = (p: Product) => !comingSoonCategoryIds.has(p.categoryId);
+
 export function getAllProducts(): Product[] {
-  return PRODUCTS.map((p) => ({
+  return PRODUCTS.filter(isCustomerVisibleProduct).map((p) => ({
     ...p,
     availableFragrances: p.availableFragrances || [...DEFAULT_FRAGRANCES],
     fragranceAvailability: p.fragranceAvailability || { ...DEFAULT_FRAGRANCE_AVAILABILITY },
@@ -30,12 +36,12 @@ export function getProductById(id: string): Product | undefined {
 }
 
 export function getProductsByCategory(categorySlug: string): Product[] {
-  let list = PRODUCTS;
-  if (categorySlug === 'bestsellers') list = PRODUCTS.filter((p) => p.isBestseller);
-  else if (categorySlug === 'new-arrivals') list = PRODUCTS.filter((p) => p.isNewArrival);
-  else if (categorySlug === 'featured') list = PRODUCTS.filter((p) => p.isFeatured);
+  let list = PRODUCTS.filter(isCustomerVisibleProduct);
+  if (categorySlug === 'bestsellers') list = list.filter((p) => p.isBestseller);
+  else if (categorySlug === 'new-arrivals') list = list.filter((p) => p.isNewArrival);
+  else if (categorySlug === 'featured') list = list.filter((p) => p.isFeatured);
   else if (categorySlug !== 'all' && categorySlug !== 'all-candles' && categorySlug !== 'candles') {
-    list = PRODUCTS.filter((p) => p.categorySlug === categorySlug);
+    list = list.filter((p) => p.categorySlug === categorySlug);
   }
   
   return list.map((p) => ({
@@ -87,7 +93,9 @@ export function getAllCategories(): Category[] {
 }
 
 export function getRelatedProducts(currentProductId: string, categoryId: string, limit = 4): Product[] {
-  return PRODUCTS.filter((p) => p.id !== currentProductId && p.categoryId === categoryId).slice(0, limit);
+  return PRODUCTS.filter(
+    (p) => isCustomerVisibleProduct(p) && p.id !== currentProductId && p.categoryId === categoryId
+  ).slice(0, limit);
 }
 
 export function getProductReviews(productId: string): Review[] {

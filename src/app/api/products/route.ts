@@ -1,17 +1,24 @@
 import { NextResponse } from 'next/server';
-import { PRODUCTS } from '@/data/seedData';
+import { PRODUCTS, CATEGORIES } from '@/data/seedData';
 import { Product } from '@/types';
 
 // In-memory runtime storage for API mutations
 let memoryProducts: Product[] = [...PRODUCTS];
+
+const comingSoonCategoryIds = new Set(
+  CATEGORIES.filter((c) => c.isComingSoon).map((c) => c.id)
+);
 
 export async function GET(request: Request) {
   const { searchParams } = new URL(request.url);
   const category = searchParams.get('category');
   const sort = searchParams.get('sort') || 'a-z';
   const query = searchParams.get('q');
+  const includeComingSoon = searchParams.get('includeComingSoon') === 'true';
 
-  let result = [...memoryProducts];
+  let result = includeComingSoon
+    ? [...memoryProducts]
+    : memoryProducts.filter((p) => !comingSoonCategoryIds.has(p.categoryId));
 
   if (category && category !== 'all' && category !== 'all-candles' && category !== 'candles') {
     result = result.filter((p) => p.categorySlug === category);

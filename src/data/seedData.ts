@@ -79,6 +79,7 @@ export const CATEGORIES: Category[] = [
     imageUrl: '/placeholders/yellow-sunflower-with-heart-candle.svg',
     sortOrder: 7,
     isFeatured: true,
+    isComingSoon: true,
   },
   {
     id: 'cat-8',

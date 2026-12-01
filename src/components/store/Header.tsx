@@ -15,6 +15,7 @@ import {
 } from 'lucide-react';
 import { useCartStore } from '@/store/cartStore';
 import { useWishlistStore } from '@/store/wishlistStore';
+import { useProductStore, filterCustomerVisibleProducts } from '@/store/productStore';
 import { PRODUCTS } from '@/data/seedData';
 import { formatPrice } from '@/lib/utils';
 import MegaMenu from './MegaMenu';
@@ -29,6 +30,7 @@ export default function Header() {
 
   const { getItemCount, openCartDrawer } = useCartStore();
   const { items: wishlistItems } = useWishlistStore();
+  const { categoryComingSoonOverrides } = useProductStore();
 
   const [mounted, setMounted] = useState(false);
   useEffect(() => {
@@ -38,14 +40,16 @@ export default function Header() {
   const itemCount = mounted ? getItemCount() : 0;
   const wishlistCount = mounted ? wishlistItems.length : 0;
 
-  // Filter products for live suggestions
+  // Filter products for live suggestions (excluding Coming Soon categories)
   const searchResults = searchQuery.trim()
-    ? PRODUCTS.filter(
-        (p) =>
-          p.title.toLowerCase().includes(searchQuery.toLowerCase()) ||
-          p.categoryName?.toLowerCase().includes(searchQuery.toLowerCase()) ||
-          p.description.toLowerCase().includes(searchQuery.toLowerCase())
-      ).slice(0, 5)
+    ? filterCustomerVisibleProducts(PRODUCTS, categoryComingSoonOverrides)
+        .filter(
+          (p) =>
+            p.title.toLowerCase().includes(searchQuery.toLowerCase()) ||
+            p.categoryName?.toLowerCase().includes(searchQuery.toLowerCase()) ||
+            p.description.toLowerCase().includes(searchQuery.toLowerCase())
+        )
+        .slice(0, 5)
     : [];
 
   // Close search dropdown when clicking outside

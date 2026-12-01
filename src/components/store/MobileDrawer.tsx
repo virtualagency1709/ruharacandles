@@ -16,6 +16,7 @@ import {
   Flame,
 } from 'lucide-react';
 import { CATEGORIES } from '@/data/seedData';
+import { useProductStore, isCategoryComingSoon } from '@/store/productStore';
 
 interface MobileDrawerProps {
   isOpen: boolean;
@@ -25,6 +26,7 @@ interface MobileDrawerProps {
 export default function MobileDrawer({ isOpen, onClose }: MobileDrawerProps) {
   const [candlesExpanded, setCandlesExpanded] = useState(true);
   const [decorExpanded, setDecorExpanded] = useState(false);
+  const { categoryComingSoonOverrides } = useProductStore();
 
   if (!isOpen) return null;
 
@@ -115,17 +117,27 @@ export default function MobileDrawer({ isOpen, onClose }: MobileDrawerProps) {
                 >
                   ✨ View All Candles ({candleCategories.length} Categories)
                 </Link>
-                {candleCategories.map((cat) => (
-                  <Link
-                    key={cat.id}
-                    href={`/collection/${cat.slug}`}
-                    onClick={onClose}
-                    className="flex items-center justify-between px-3 py-2 text-xs text-deep/80 hover:text-primary hover:bg-cream-50 rounded-lg"
-                  >
-                    <span>{cat.name}</span>
-                    <ChevronRight className="w-3.5 h-3.5 text-deep/30" />
-                  </Link>
-                ))}
+                {candleCategories.map((cat) => {
+                  const catComingSoon = isCategoryComingSoon(cat.slug, categoryComingSoonOverrides);
+                  return (
+                    <Link
+                      key={cat.id}
+                      href={`/collection/${cat.slug}`}
+                      onClick={onClose}
+                      className="flex items-center justify-between px-3 py-2 text-xs text-deep/80 hover:text-primary hover:bg-cream-50 rounded-lg"
+                    >
+                      <span className="flex items-center gap-2">
+                        <span>{cat.name}</span>
+                        {catComingSoon && (
+                          <span className="bg-ivory border border-gold/45 text-primary text-[9px] font-bold uppercase tracking-wider px-1.5 py-0.5 rounded-full">
+                            Coming Soon
+                          </span>
+                        )}
+                      </span>
+                      <ChevronRight className="w-3.5 h-3.5 text-deep/30" />
+                    </Link>
+                  );
+                })}
               </div>
             )}
           </div>

@@ -31,8 +31,10 @@ import { RatingStars } from '@/components/ui/RatingStars';
 import { Badge } from '@/components/ui/Badge';
 import { Button } from '@/components/ui/Button';
 import ProductCard from '@/components/store/ProductCard';
+import { FestivalComingSoon } from '@/components/store/FestivalComingSoon';
 import FragranceSelector from '@/components/store/FragranceSelector';
 import { DEFAULT_FRAGRANCES } from '@/data/seedData';
+import { isCategoryComingSoon } from '@/store/productStore';
 
 interface ProductDetailPageProps {
   params: {
@@ -42,7 +44,7 @@ interface ProductDetailPageProps {
 
 export default function ProductDetailPage({ params }: ProductDetailPageProps) {
   const router = useRouter();
-  const { customImages, productOverrides } = useProductStore();
+  const { customImages, productOverrides, categoryComingSoonOverrides } = useProductStore();
   const baseProduct = getProductBySlug(params.slug);
   
   const product = baseProduct
@@ -74,6 +76,16 @@ export default function ProductDetailPage({ params }: ProductDetailPageProps) {
         <Link href="/collection/all">
           <Button variant="primary">Return to All Candles</Button>
         </Link>
+      </div>
+    );
+  }
+
+  if (isCategoryComingSoon(product.categorySlug || '', categoryComingSoonOverrides)) {
+    return (
+      <div className="min-h-[70vh] bg-cream py-12 sm:py-16 px-4 sm:px-6 lg:px-8">
+        <div className="max-w-5xl mx-auto">
+          <FestivalComingSoon categoryName={product.categoryName || 'Festival Candles'} />
+        </div>
       </div>
     );
   }

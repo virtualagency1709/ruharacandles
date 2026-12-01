@@ -104,6 +104,7 @@ export interface Category {
   parentId?: string;
   sortOrder: number;
   isFeatured?: boolean;
+  isComingSoon?: boolean;
   productCount?: number;
   subcategories?: { id: string; name: string; slug: string }[];
 }
