@@ -196,8 +196,8 @@ export default function ProductDetailPage({ params }: ProductDetailPageProps) {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-14">
           {/* LEFT: Image Gallery with sticky desktop behavior */}
           <div className="space-y-4">
-            {/* Primary Featured Image (Arch mask container) */}
-            <div className="relative aspect-square sm:aspect-[4/5] w-full rounded-2xl overflow-hidden bg-ivory border border-gold/30 shadow-warm-lg">
+            {/* Primary Featured Image (4:5 Studio Container) */}
+            <div className="relative aspect-[4/5] w-full rounded-2xl overflow-hidden bg-cream-50 border border-gold/30 shadow-warm-lg">
               <Image
                 src={images[selectedImageIndex]?.url || images[0].url}
                 alt={product.title}
@@ -205,7 +205,12 @@ export default function ProductDetailPage({ params }: ProductDetailPageProps) {
                 priority
                 unoptimized={Boolean(typeof (images[selectedImageIndex]?.url || images[0]?.url) === 'string' && (images[selectedImageIndex]?.url || images[0]?.url).endsWith('.svg'))}
                 sizes="(max-width: 1024px) 100vw, 50vw"
-                className="object-cover transition-all duration-500"
+                className={`${
+                  typeof (images[selectedImageIndex]?.url || images[0]?.url) === 'string' &&
+                  (images[selectedImageIndex]?.url || images[0]?.url).endsWith('.svg')
+                    ? 'object-contain p-4'
+                    : 'object-cover'
+                } transition-all duration-500`}
               />
 
               {discount > 0 && (

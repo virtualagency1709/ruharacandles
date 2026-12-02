@@ -40,7 +40,7 @@ export const CATEGORIES: Category[] = [
     name: 'Concrete Jar Candles',
     slug: 'concrete-jar-candles',
     description: 'Modern architectural concrete vessels hand-cast in earthy pastel tones.',
-    imageUrl: '/images/concrete-tray-lotus-ribbed-jar-candle.jpg',
+    imageUrl: '/images/concrete-tray-lotus-clean.webp',
     sortOrder: 3,
     isFeatured: true,
   },
@@ -153,7 +153,7 @@ export const PRODUCTS: Product[] = [
     "images": [
       {
         "id": "img-white-concrete-tray-and-ribbed-vase-with-peony-candle-1",
-        "url": "/images/concrete-tray-lotus-ribbed-jar-candle.jpg",
+        "url": "/images/concrete-tray-lotus-clean.webp",
         "altText": "Concrete Tray with Lotus & Ribbed Jar Candle - Handcrafted Botanical Soy Wax",
         "isPrimary": true,
         "sortOrder": 1
@@ -168,7 +168,7 @@ export const PRODUCTS: Product[] = [
         "price": 549,
         "mrp": 549,
         "stock": 25,
-        "imageUrl": "/images/concrete-tray-lotus-ribbed-jar-candle.jpg"
+        "imageUrl": "/images/concrete-tray-lotus-clean.webp"
       }
     ],
     "rating": 4.9,
@@ -356,21 +356,21 @@ export const PRODUCTS: Product[] = [
     "images": [
       {
         "id": "img-yellow-concrete-tray-and-ribbed-vase-with-lotus-jar-candle-1",
-        "url": "/images/yellow-concrete-tray-and-ribbed-vase-with-lotus-jar-candle.jpg",
-        "altText": "Yellow Concrete Tray And Ribbed Vase With Lotus Jar Candle - Concrete Bowl Floral Candle",
+        "url": "/images/concrete-bowl-yellow-clean.webp",
+        "altText": "Yellow Concrete Tray And Ribbed Vase With Lotus Jar Candle - Top View",
         "isPrimary": true,
         "sortOrder": 1
       },
       {
         "id": "img-yellow-concrete-tray-and-ribbed-vase-with-lotus-jar-candle-2",
-        "url": "/images/concrete-jar-with-pink-plumeria-candle.jpg",
-        "altText": "Concrete Bowl Floral Candle - Pink Blossom Edition",
+        "url": "/images/concrete-bowl-yellow-side.webp",
+        "altText": "Yellow Concrete Bowl Floral Candle - Side Profile",
         "isPrimary": false,
         "sortOrder": 2
       }
     ],
     "gallery": [
-      "/images/concrete-jar-with-pink-plumeria-candle.jpg"
+      "/images/concrete-bowl-yellow-side.webp"
     ],
     "variants": [
       {
@@ -380,7 +380,7 @@ export const PRODUCTS: Product[] = [
         "price": 549,
         "mrp": 549,
         "stock": 25,
-        "imageUrl": "/images/yellow-concrete-tray-and-ribbed-vase-with-lotus-jar-candle.jpg"
+        "imageUrl": "/images/concrete-bowl-yellow-clean.webp"
       }
     ],
     "rating": 4.9,
@@ -427,7 +427,7 @@ export const PRODUCTS: Product[] = [
     "images": [
       {
         "id": "img-concrete-tray-and-ribbed-vase-with-peony-candle-1",
-        "url": "/images/concrete-tray-lotus-ribbed-jar-candle.jpg",
+        "url": "/images/concrete-tray-lotus-clean.webp",
         "altText": "Concrete Tray with Lotus & Ribbed Jar Candle - Handcrafted Soy Wax",
         "isPrimary": true,
         "sortOrder": 1
@@ -442,7 +442,7 @@ export const PRODUCTS: Product[] = [
         "price": 449,
         "mrp": 449,
         "stock": 25,
-        "imageUrl": "/images/concrete-tray-lotus-ribbed-jar-candle.jpg"
+        "imageUrl": "/images/concrete-tray-lotus-clean.webp"
       }
     ],
     "rating": 4.9,
@@ -1699,8 +1699,8 @@ export const PRODUCTS: Product[] = [
     "images": [
       {
         "id": "img-plumeria-concrete-jar-candle-24-1",
-        "url": "/placeholders/plumeria-concrete-jar-candle-24.svg",
-        "altText": "Plumeria Concrete Jar Candle - Product Image Coming Soon",
+        "url": "/images/concrete-jar-yellow-plumeria.webp",
+        "altText": "Plumeria Concrete Jar Candle - Fluted White Concrete Jar with Yellow Plumeria Wax",
         "isPrimary": true,
         "sortOrder": 1
       }
@@ -1714,7 +1714,7 @@ export const PRODUCTS: Product[] = [
         "price": 399,
         "mrp": 399,
         "stock": 25,
-        "imageUrl": "/placeholders/plumeria-concrete-jar-candle-24.svg"
+        "imageUrl": "/images/concrete-jar-yellow-plumeria.webp"
       }
     ],
     "rating": 4.9,
@@ -2133,8 +2133,8 @@ export const PRODUCTS: Product[] = [
     "images": [
       {
         "id": "img-daisy-concrete-jar-candle-1",
-        "url": "/placeholders/daisy-concrete-jar-candle.svg",
-        "altText": "Daisy Concrete Jar Candle - Product Image Coming Soon",
+        "url": "/images/concrete-jar-pink-daisy-trio.webp",
+        "altText": "Daisy Concrete Jar Candle - Fluted Ribbed Concrete Jar with Pink Daisies",
         "isPrimary": true,
         "sortOrder": 1
       }
@@ -2148,7 +2148,7 @@ export const PRODUCTS: Product[] = [
         "price": 399,
         "mrp": 399,
         "stock": 25,
-        "imageUrl": "/placeholders/daisy-concrete-jar-candle.svg"
+        "imageUrl": "/images/concrete-jar-pink-daisy-trio.webp"
       }
     ],
     "rating": 4.9,
@@ -2567,21 +2567,21 @@ export const PRODUCTS: Product[] = [
     "images": [
       {
         "id": "img-concrete-jar-with-pink-plumeria-candle-1",
-        "url": "/images/concrete-jar-with-pink-plumeria-candle.jpg",
-        "altText": "Concrete Jar With Pink Plumeria Candle - Concrete Bowl Floral Candle",
+        "url": "/images/concrete-bowl-pink-clean.webp",
+        "altText": "Concrete Jar With Pink Plumeria Candle - Concrete Bowl Top View",
         "isPrimary": true,
         "sortOrder": 1
       },
       {
         "id": "img-concrete-jar-with-pink-plumeria-candle-2",
-        "url": "/images/yellow-concrete-tray-and-ribbed-vase-with-lotus-jar-candle.jpg",
-        "altText": "Concrete Bowl Floral Candle - Yellow Blossom Edition",
+        "url": "/images/concrete-bowl-pink-side.webp",
+        "altText": "Concrete Jar With Pink Plumeria Candle - Side Bowl View",
         "isPrimary": false,
         "sortOrder": 2
       }
     ],
     "gallery": [
-      "/images/yellow-concrete-tray-and-ribbed-vase-with-lotus-jar-candle.jpg"
+      "/images/concrete-bowl-pink-side.webp"
     ],
     "variants": [
       {
@@ -2591,7 +2591,7 @@ export const PRODUCTS: Product[] = [
         "price": 449,
         "mrp": 449,
         "stock": 25,
-        "imageUrl": "/images/concrete-jar-with-pink-plumeria-candle.jpg"
+        "imageUrl": "/images/concrete-bowl-pink-clean.webp"
       }
     ],
     "rating": 4.9,
@@ -2779,8 +2779,8 @@ export const PRODUCTS: Product[] = [
     "images": [
       {
         "id": "img-plumeria-concrete-jar-candle-41-1",
-        "url": "/placeholders/plumeria-concrete-jar-candle-41.svg",
-        "altText": "Plumeria Concrete Jar Candle - Product Image Coming Soon",
+        "url": "/images/concrete-jar-yellow-plumeria.webp",
+        "altText": "Plumeria Concrete Jar Candle - Fluted White Concrete Jar with Yellow Plumeria Wax",
         "isPrimary": true,
         "sortOrder": 1
       }
@@ -2794,7 +2794,7 @@ export const PRODUCTS: Product[] = [
         "price": 399,
         "mrp": 399,
         "stock": 25,
-        "imageUrl": "/placeholders/plumeria-concrete-jar-candle-41.svg"
+        "imageUrl": "/images/concrete-jar-yellow-plumeria.webp"
       }
     ],
     "rating": 4.9,
@@ -2965,8 +2965,8 @@ export const PRODUCTS: Product[] = [
     "images": [
       {
         "id": "img-daisy-in-ribbed-white-jar-1",
-        "url": "/placeholders/daisy-in-ribbed-white-jar.svg",
-        "altText": "Daisy In Ribbed White Jar - Product Image Coming Soon",
+        "url": "/images/concrete-jar-pink-daisy-trio.webp",
+        "altText": "Daisy In Ribbed White Jar - Fluted White Concrete Jar with Pink Daisies",
         "isPrimary": true,
         "sortOrder": 1
       }
@@ -2980,7 +2980,7 @@ export const PRODUCTS: Product[] = [
         "price": 0,
         "mrp": 0,
         "stock": 25,
-        "imageUrl": "/placeholders/daisy-in-ribbed-white-jar.svg"
+        "imageUrl": "/images/concrete-jar-pink-daisy-trio.webp"
       }
     ],
     "rating": 4.9,

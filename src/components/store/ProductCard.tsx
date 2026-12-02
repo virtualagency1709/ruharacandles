@@ -51,6 +51,9 @@ export default function ProductCard({ product, priority = false }: ProductCardPr
     toggleItem(product.id);
   };
 
+  const isPrimarySvg = typeof primaryImg === 'string' && primaryImg.endsWith('.svg');
+  const isHoverSvg = typeof hoverImg === 'string' && hoverImg.endsWith('.svg');
+
   return (
     <div
       className="group relative flex flex-col bg-ivory rounded-2xl border border-gold/25 p-3 sm:p-3.5 shadow-warm-sm hover:shadow-warm-hover transition-all duration-500 ease-out"
@@ -58,7 +61,7 @@ export default function ProductCard({ product, priority = false }: ProductCardPr
       onMouseLeave={() => setIsHovered(false)}
     >
       {/* Image Container with 4:5 Aspect Ratio */}
-      <div className="relative aspect-[4/5] w-full rounded-xl overflow-hidden bg-cream-200/60 shadow-inner">
+      <div className="relative aspect-[4/5] w-full rounded-xl overflow-hidden bg-cream-50 border border-gold/15">
         <Link href={`/product/${product.slug}`} className="block w-full h-full">
           {/* Primary Image */}
           <Image
@@ -66,12 +69,12 @@ export default function ProductCard({ product, priority = false }: ProductCardPr
             alt={product.title}
             fill
             priority={priority}
-            unoptimized={Boolean(typeof primaryImg === 'string' && primaryImg.endsWith('.svg'))}
+            unoptimized={isPrimarySvg}
             sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 25vw"
-            className={`object-cover transition-all duration-700 ease-out ${
+            className={`${isPrimarySvg ? 'object-contain p-2' : 'object-cover'} transition-all duration-700 ease-out ${
               isHovered && hoverImg !== primaryImg
-                ? 'opacity-0 scale-105'
-                : 'opacity-100 group-hover:scale-105'
+                ? 'opacity-0 scale-[1.03]'
+                : 'opacity-100 group-hover:scale-[1.03]'
             }`}
           />
 
@@ -81,10 +84,10 @@ export default function ProductCard({ product, priority = false }: ProductCardPr
               src={hoverImg}
               alt={`${product.title} lifestyle view`}
               fill
-              unoptimized={Boolean(typeof hoverImg === 'string' && hoverImg.endsWith('.svg'))}
+              unoptimized={isHoverSvg}
               sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 25vw"
-              className={`object-cover transition-all duration-700 ease-out absolute inset-0 ${
-                isHovered ? 'opacity-100 scale-105' : 'opacity-0 scale-100'
+              className={`${isHoverSvg ? 'object-contain p-2' : 'object-cover'} transition-all duration-700 ease-out absolute inset-0 ${
+                isHovered ? 'opacity-100 scale-[1.03]' : 'opacity-0 scale-100'
               }`}
             />
           )}
@@ -197,7 +200,8 @@ export default function ProductCard({ product, priority = false }: ProductCardPr
           {/* Product Title */}
           <Link
             href={`/product/${product.slug}`}
-            className="block font-serif text-sm sm:text-base font-bold text-deep hover:text-primary transition-colors line-clamp-1 leading-snug"
+            title={product.title}
+            className="block font-serif text-sm sm:text-base font-bold text-deep hover:text-primary transition-colors line-clamp-2 min-h-[2.35rem] sm:min-h-[2.75rem] leading-snug"
           >
             {product.title}
           </Link>

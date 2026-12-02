@@ -57,12 +57,12 @@ export default function CollectionPage({ params }: CollectionPageProps) {
 
   const isComingSoon = isCategoryComingSoon(currentSlug, categoryComingSoonOverrides);
 
-  // Filter & Sort State (Default A to Z)
+  // Filter & Sort State (Default Featured Photography First)
   const [minPrice, setMinPrice] = useState<number>(0);
   const [maxPrice, setMaxPrice] = useState<number>(3000);
   const [selectedScents, setSelectedScents] = useState<string[]>([]);
   const [inStockOnly, setInStockOnly] = useState<boolean>(false);
-  const [sortBy, setSortBy] = useState<string>('a-z');
+  const [sortBy, setSortBy] = useState<string>('featured');
   const [isMobileFilterOpen, setIsMobileFilterOpen] = useState<boolean>(false);
   const [gridCols, setGridCols] = useState<'3' | '4'>('3');
 
@@ -126,8 +126,23 @@ export default function CollectionPage({ params }: CollectionPageProps) {
       list = list.filter((p) => p.variants.some((v) => v.stock > 0));
     }
 
-    // Sorting: Default A to Z
-    if (sortBy === 'a-z') {
+    // Sorting: Featured Photography First (default) or user selection
+    const hasRealPhoto = (p: (typeof list)[number]) => {
+      const url = p.images?.[0]?.url;
+      return Boolean(url && !url.endsWith('.svg'));
+    };
+
+    if (sortBy === 'featured') {
+      list.sort((a, b) => {
+        const photoDiff = (hasRealPhoto(b) ? 1 : 0) - (hasRealPhoto(a) ? 1 : 0);
+        if (photoDiff !== 0) return photoDiff;
+        const pricedDiff = (b.isPricePending ? 0 : 1) - (a.isPricePending ? 0 : 1);
+        if (pricedDiff !== 0) return pricedDiff;
+        const featDiff = ((b.isFeatured ? 1 : 0) + (b.isBestseller ? 1 : 0)) - ((a.isFeatured ? 1 : 0) + (a.isBestseller ? 1 : 0));
+        if (featDiff !== 0) return featDiff;
+        return a.title.localeCompare(b.title);
+      });
+    } else if (sortBy === 'a-z') {
       list.sort((a, b) => a.title.localeCompare(b.title));
     } else if (sortBy === 'z-a') {
       list.sort((a, b) => b.title.localeCompare(a.title));
@@ -339,6 +354,7 @@ export default function CollectionPage({ params }: CollectionPageProps) {
                 onChange={(e) => setSortBy(e.target.value)}
                 className="appearance-none bg-ivory border border-gold/35 text-deep text-xs font-semibold rounded-xl pl-3 pr-8 py-2.5 shadow-warm-sm focus:outline-none focus:border-gold cursor-pointer"
               >
+                <option value="featured">Featured (Studio First)</option>
                 <option value="a-z">A to Z (Alphabetical)</option>
                 <option value="z-a">Z to A (Reverse Alphabetical)</option>
                 <option value="price-low">Price: Low to High</option>
