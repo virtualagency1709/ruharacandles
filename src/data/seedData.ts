@@ -256,68 +256,6 @@ export const PRODUCTS: Product[] = [
     "createdAt": "2026-11-16T12:00:00.000Z"
   },
   {
-    "id": "prod-ruh-03",
-    "title": "Daisy Floating Candles Soy Wax Smokeless Long Lasting Decorati…",
-    "name": "Daisy Floating Candles Soy Wax Smokeless Long Lasting Decorati…",
-    "slug": "daisy-floating-candles-soy-wax-smokeless-long-lasting-decorati",
-    "subtitle": "Floral Candles · 100% Pure Soy Wax",
-    "description": "Handcrafted with meticulous artisanal care in India, the Daisy Floating Candles Soy Wax Smokeless Long Lasting Decorati… is hand-poured using 100% pure botanical soy wax infused with delicate natural essential oils. Features a clean-burning lead-free cotton wick that casts a warm, soothing radiance.",
-    "burnTime": "30-45 Hours",
-    "waxType": "100% Pure Natural Soy Wax",
-    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Allow wax to melt evenly to the rim on first burn. Keep out of drafts.",
-    "shippingDetails": "Safely packed in sustainable honeycomb paper. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
-    "basePrice": 249,
-    "salePrice": 249,
-    "baseMrp": 249,
-    "price": 249,
-    "isPricePending": false,
-    "isFlaggedForReview": false,
-    "sku": "RUH-03-FLO",
-    "stock": 25,
-    "availability": "in_stock",
-    "status": "active",
-    "tags": [
-      "100% Soy Wax",
-      "Handcrafted",
-      "Indian Home Decor",
-      "Floral Candles"
-    ],
-    "weightInGrams": 350,
-    "dimensions": "3.5 x 3.5 x 4.0 inches",
-    "isActive": true,
-    "isFeatured": false,
-    "isBestseller": true,
-    "isNewArrival": false,
-    "categoryId": "cat-1",
-    "categoryName": "Floral Candles",
-    "categorySlug": "floral-candles",
-    "images": [
-      {
-        "id": "img-daisy-floating-candles-soy-wax-smokeless-long-lasting-decorati-1",
-        "url": "/placeholders/daisy-floating-candles-soy-wax-smokeless-long-lasting-decorati.svg",
-        "altText": "Daisy Floating Candles Soy Wax Smokeless Long Lasting Decorati… - Product Image Coming Soon",
-        "isPrimary": true,
-        "sortOrder": 1
-      }
-    ],
-    "gallery": [],
-    "variants": [
-      {
-        "id": "var-daisy-floating-candles-soy-wax-smokeless-long-lasting-decorati-std",
-        "sku": "RUH-03-FLO-STD",
-        "name": "Standard Edition",
-        "price": 249,
-        "mrp": 249,
-        "stock": 25,
-        "imageUrl": "/placeholders/daisy-floating-candles-soy-wax-smokeless-long-lasting-decorati.svg"
-      }
-    ],
-    "rating": 4.9,
-    "reviewCount": 19,
-    "sortOrder": 3,
-    "createdAt": "2026-11-16T12:00:00.000Z"
-  },
-  {
     "id": "prod-ruh-04",
     "title": "Yellow Concrete Tray And Ribbed Vase With Lotus Jar Candle",
     "name": "Yellow Concrete Tray And Ribbed Vase With Lotus Jar Candle",

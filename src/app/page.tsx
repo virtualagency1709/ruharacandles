@@ -649,7 +649,7 @@ export default function LuxuryHomePage() {
           {[
             '/images/concrete-tray-lotus-clean.webp',
             '/images/red-tulip-candle-in-glass.jpg',
-            '/placeholders/daisy-floating-candles-soy-wax-smokeless-long-lasting-decorati.svg',
+            '/images/daisy-jar-candle.webp',
             '/images/concrete-bowl-yellow-clean.webp',
             '/images/peacock-urli-candle-yellow.jpg',
             '/placeholders/wine-rose-bear-shaped-decorative-candle.svg',
