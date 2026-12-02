@@ -3225,6 +3225,112 @@ export const PRODUCTS: Product[] = [
     "reviewCount": 19,
     "sortOrder": 57,
     "createdAt": "2026-12-02T16:45:00.000Z"
+  },
+  {
+    "id": "prod-ruh-58",
+    "title": "Daisy Flower Concrete Jar Candle",
+    "name": "Daisy Flower Concrete Jar Candle",
+    "slug": "daisy-flower-concrete-jar-candle",
+    "subtitle": "Concrete Jar Candles · 100% Pure Soy Wax",
+    "description": "Handcrafted with meticulous artisanal care in India, the Daisy Flower Concrete Jar Candle is hand-poured in a fluted white concrete vessel topped with a sculpted daisy blossom in pastel pink, lavender, or sky blue wax. Features a clean-burning lead-free cotton wick that casts a warm, soothing radiance.",
+    "burnTime": "30-45 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Allow wax to melt evenly to the rim on first burn. Keep out of drafts.",
+    "shippingDetails": "Safely packed in sustainable honeycomb paper. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 449,
+    "salePrice": 449,
+    "baseMrp": 449,
+    "price": 449,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-58-CON",
+    "stock": 25,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Indian Home Decor",
+      "Concrete Jar Candles",
+      "Daisy"
+    ],
+    "weightInGrams": 350,
+    "dimensions": "3.5 x 3.5 x 2.5 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": false,
+    "isNewArrival": true,
+    "categoryId": "cat-3",
+    "categoryName": "Concrete Jar Candles",
+    "categorySlug": "concrete-jar-candles",
+    "images": [
+      {
+        "id": "img-daisy-flower-concrete-jar-candle-1",
+        "url": "/images/daisy-flower-concrete-jar-trio.webp",
+        "altText": "Daisy Flower Concrete Jar Candle - Fluted White Concrete Jar Trio",
+        "isPrimary": true,
+        "sortOrder": 1
+      },
+      {
+        "id": "img-daisy-flower-concrete-jar-candle-2",
+        "url": "/images/concrete-jar-pink-daisy.webp",
+        "altText": "Daisy Flower Concrete Jar Candle - Pink Edition",
+        "isPrimary": false,
+        "sortOrder": 2
+      },
+      {
+        "id": "img-daisy-flower-concrete-jar-candle-3",
+        "url": "/images/concrete-jar-lavender-daisy.webp",
+        "altText": "Daisy Flower Concrete Jar Candle - Lavender Edition",
+        "isPrimary": false,
+        "sortOrder": 3
+      },
+      {
+        "id": "img-daisy-flower-concrete-jar-candle-4",
+        "url": "/images/concrete-jar-blue-daisy.webp",
+        "altText": "Daisy Flower Concrete Jar Candle - Blue Edition",
+        "isPrimary": false,
+        "sortOrder": 4
+      }
+    ],
+    "gallery": [
+      "/images/concrete-jar-pink-daisy.webp",
+      "/images/concrete-jar-lavender-daisy.webp",
+      "/images/concrete-jar-blue-daisy.webp"
+    ],
+    "variants": [
+      {
+        "id": "var-daisy-flower-concrete-jar-candle-pink",
+        "sku": "RUH-58-CON-PNK",
+        "name": "Pink",
+        "price": 449,
+        "mrp": 449,
+        "stock": 25,
+        "imageUrl": "/images/concrete-jar-pink-daisy.webp"
+      },
+      {
+        "id": "var-daisy-flower-concrete-jar-candle-lav",
+        "sku": "RUH-58-CON-LAV",
+        "name": "Lavender",
+        "price": 449,
+        "mrp": 449,
+        "stock": 25,
+        "imageUrl": "/images/concrete-jar-lavender-daisy.webp"
+      },
+      {
+        "id": "var-daisy-flower-concrete-jar-candle-blu",
+        "sku": "RUH-58-CON-BLU",
+        "name": "Blue",
+        "price": 449,
+        "mrp": 449,
+        "stock": 25,
+        "imageUrl": "/images/concrete-jar-blue-daisy.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 24,
+    "sortOrder": 58,
+    "createdAt": "2026-12-02T16:50:00.000Z"
   }
 ];
 
