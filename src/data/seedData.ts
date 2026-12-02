@@ -86,7 +86,7 @@ export const CATEGORIES: Category[] = [
     name: 'Home Decor',
     slug: 'home-decor',
     description: 'Handcrafted concrete vessels, trays, and artisanal candle accessories.',
-    imageUrl: '/placeholders/concrete-tray-and-ribbed-vase-with-peony-candle.svg',
+    imageUrl: '/images/couple-decor-wax-candle-ivory.webp',
     sortOrder: 8,
     isFeatured: true,
     subcategories: [
@@ -3034,6 +3034,129 @@ export const PRODUCTS: Product[] = [
     "reviewCount": 21,
     "sortOrder": 61,
     "createdAt": "2026-12-02T17:40:00.000Z"
+  },
+  {
+    "id": "prod-ruh-62",
+    "title": "Couple Decor Wax Candle",
+    "name": "Couple Decor Wax Candle",
+    "slug": "couple-decor-wax-candle",
+    "subtitle": "Home Decor · 100% Pure Soy Wax",
+    "description": "Handcrafted with meticulous artisanal care in India, the Couple Decor Wax Candle is a minimalist sculptural embracing couple figure hand-poured using 100% pure soy wax. Available in Ivory White, Blush Pink, Sage Green, and Terracotta color finishes with a clean-burning lead-free cotton wick.",
+    "burnTime": "30-45 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Place on a heat-safe marble or ceramic tray before burning. Keep out of drafts.",
+    "shippingDetails": "Safely packed in sustainable honeycomb paper. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 349,
+    "salePrice": 349,
+    "baseMrp": 349,
+    "price": 349,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-62-DEC",
+    "stock": 25,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Indian Home Decor",
+      "Home Decor",
+      "Couple Candle"
+    ],
+    "weightInGrams": 280,
+    "dimensions": "3.0 x 2.5 x 5.2 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": false,
+    "isNewArrival": true,
+    "categoryId": "cat-8",
+    "categoryName": "Home Decor",
+    "categorySlug": "home-decor",
+    "images": [
+      {
+        "id": "img-couple-decor-wax-candle-1",
+        "url": "/images/couple-decor-wax-candle-ivory.webp",
+        "altText": "Couple Decor Wax Candle - Ivory White Edition",
+        "isPrimary": true,
+        "sortOrder": 1
+      },
+      {
+        "id": "img-couple-decor-wax-candle-2",
+        "url": "/images/couple-decor-wax-candle-pink.webp",
+        "altText": "Couple Decor Wax Candle - Blush Pink Edition",
+        "isPrimary": false,
+        "sortOrder": 2
+      },
+      {
+        "id": "img-couple-decor-wax-candle-3",
+        "url": "/images/couple-decor-wax-candle-sage.webp",
+        "altText": "Couple Decor Wax Candle - Sage Green Edition",
+        "isPrimary": false,
+        "sortOrder": 3
+      },
+      {
+        "id": "img-couple-decor-wax-candle-4",
+        "url": "/images/couple-decor-wax-candle-terracotta.webp",
+        "altText": "Couple Decor Wax Candle - Terracotta Edition",
+        "isPrimary": false,
+        "sortOrder": 4
+      },
+      {
+        "id": "img-couple-decor-wax-candle-5",
+        "url": "/images/couple-decor-wax-candle-lit.webp",
+        "altText": "Couple Decor Wax Candle - Lit Ambient View",
+        "isPrimary": false,
+        "sortOrder": 5
+      }
+    ],
+    "gallery": [
+      "/images/couple-decor-wax-candle-pink.webp",
+      "/images/couple-decor-wax-candle-sage.webp",
+      "/images/couple-decor-wax-candle-terracotta.webp",
+      "/images/couple-decor-wax-candle-lit.webp"
+    ],
+    "variants": [
+      {
+        "id": "var-couple-decor-wax-candle-ivory",
+        "sku": "RUH-62-DEC-IVR",
+        "name": "Ivory White",
+        "price": 349,
+        "mrp": 349,
+        "stock": 25,
+        "imageUrl": "/images/couple-decor-wax-candle-ivory.webp"
+      },
+      {
+        "id": "var-couple-decor-wax-candle-pink",
+        "sku": "RUH-62-DEC-PNK",
+        "name": "Blush Pink",
+        "price": 349,
+        "mrp": 349,
+        "stock": 25,
+        "imageUrl": "/images/couple-decor-wax-candle-pink.webp"
+      },
+      {
+        "id": "var-couple-decor-wax-candle-sage",
+        "sku": "RUH-62-DEC-SAG",
+        "name": "Sage Green",
+        "price": 349,
+        "mrp": 349,
+        "stock": 25,
+        "imageUrl": "/images/couple-decor-wax-candle-sage.webp"
+      },
+      {
+        "id": "var-couple-decor-wax-candle-terracotta",
+        "sku": "RUH-62-DEC-TER",
+        "name": "Terracotta",
+        "price": 349,
+        "mrp": 349,
+        "stock": 25,
+        "imageUrl": "/images/couple-decor-wax-candle-terracotta.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 23,
+    "sortOrder": 62,
+    "createdAt": "2026-12-02T18:05:00.000Z"
   }
 ];
 

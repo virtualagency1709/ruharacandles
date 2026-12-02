@@ -329,7 +329,13 @@ export default function ProductDetailPage({ params }: ProductDetailPageProps) {
                     return (
                       <button
                         key={v.id}
-                        onClick={() => setSelectedVariantIndex(idx)}
+                        onClick={() => {
+                          setSelectedVariantIndex(idx);
+                          if (v.imageUrl) {
+                            const matchedImgIdx = images.findIndex((img) => img.url === v.imageUrl);
+                            if (matchedImgIdx !== -1) setSelectedImageIndex(matchedImgIdx);
+                          }
+                        }}
                         className={`px-4 py-2.5 rounded-xl text-xs font-semibold border transition-all text-left shadow-sm ${
                           isSelected
                             ? 'bg-deep text-cream-50 border-deep shadow-warm-md'
