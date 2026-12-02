@@ -3331,6 +3331,79 @@ export const PRODUCTS: Product[] = [
     "reviewCount": 24,
     "sortOrder": 58,
     "createdAt": "2026-12-02T16:50:00.000Z"
+  },
+  {
+    "id": "prod-ruh-59",
+    "title": "Handmade Peony Candle",
+    "name": "Handmade Peony Candle",
+    "slug": "handmade-peony-candle",
+    "subtitle": "Floral Candles · 100% Pure Soy Wax",
+    "description": "Handcrafted with meticulous artisanal care in India, the Handmade Peony Candle is hand-poured using 100% pure botanical soy wax into richly layered rose and peony bud silhouettes in red, blush pink, creamy ivory, yellow, and terracotta hues. Features a clean-burning lead-free cotton wick.",
+    "burnTime": "25-35 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Place on a heat-safe dish or coaster before burning. Keep out of drafts.",
+    "shippingDetails": "Safely packed in sustainable honeycomb paper. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 199,
+    "salePrice": 199,
+    "baseMrp": 199,
+    "price": 199,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-59-FLO",
+    "stock": 25,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Indian Home Decor",
+      "Floral Candles",
+      "Peony",
+      "Rose"
+    ],
+    "weightInGrams": 180,
+    "dimensions": "2.5 x 2.5 x 3.0 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": false,
+    "isNewArrival": true,
+    "categoryId": "cat-1",
+    "categoryName": "Floral Candles",
+    "categorySlug": "floral-candles",
+    "images": [
+      {
+        "id": "img-handmade-peony-candle-1",
+        "url": "/images/handmade-peony-candle-1.webp",
+        "altText": "Handmade Peony Candle - Red, Pink & Ivory Rose Peony Soy Candles",
+        "isPrimary": true,
+        "sortOrder": 1
+      },
+      {
+        "id": "img-handmade-peony-candle-2",
+        "url": "/images/handmade-peony-candle-2.webp",
+        "altText": "Handmade Peony Candle - Assorted Botanical Hues on Ceramic Tray",
+        "isPrimary": false,
+        "sortOrder": 2
+      }
+    ],
+    "gallery": [
+      "/images/handmade-peony-candle-2.webp"
+    ],
+    "variants": [
+      {
+        "id": "var-handmade-peony-candle-std",
+        "sku": "RUH-59-FLO-STD",
+        "name": "Standard Edition",
+        "price": 199,
+        "mrp": 199,
+        "stock": 25,
+        "imageUrl": "/images/handmade-peony-candle-1.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 20,
+    "sortOrder": 59,
+    "createdAt": "2026-12-02T17:00:00.000Z"
   }
 ];
 
