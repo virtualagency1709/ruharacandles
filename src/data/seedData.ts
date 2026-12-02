@@ -2811,6 +2811,222 @@ export const PRODUCTS: Product[] = [
     "reviewCount": 16,
     "sortOrder": 51,
     "createdAt": "2026-12-01T16:00:00.000Z"
+  },
+  {
+    "id": "prod-ruh-52",
+    "title": "Tulip Bouquet Candle - Pink",
+    "name": "Tulip Bouquet Candle - Pink",
+    "slug": "tulip-bouquet-candle-pink",
+    "subtitle": "Floral Candles · 100% Pure Soy Wax",
+    "description": "Handcrafted with meticulous artisanal care in India, the Tulip Bouquet Candle - Pink is hand-poured using 100% pure botanical soy wax with sculpted pink tulip blooms on a fresh green stem base. Features a clean-burning lead-free cotton wick that casts a warm, soothing radiance.",
+    "burnTime": "30-45 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Place on a heat-safe coaster before lighting. Keep out of drafts.",
+    "shippingDetails": "Safely packed in sustainable honeycomb paper. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 199,
+    "salePrice": 199,
+    "baseMrp": 199,
+    "price": 199,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-52-FLO",
+    "stock": 25,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Indian Home Decor",
+      "Floral Candles",
+      "Pink"
+    ],
+    "weightInGrams": 250,
+    "dimensions": "3.0 x 3.0 x 4.5 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": false,
+    "isNewArrival": true,
+    "categoryId": "cat-1",
+    "categoryName": "Floral Candles",
+    "categorySlug": "floral-candles",
+    "images": [
+      {
+        "id": "img-tulip-bouquet-candle-pink-1",
+        "url": "/images/tulip-bouquet-pink.webp",
+        "altText": "Tulip Bouquet Candle - Pink Edition",
+        "isPrimary": true,
+        "sortOrder": 1
+      },
+      {
+        "id": "img-tulip-bouquet-candle-pink-2",
+        "url": "/images/tulip-bouquet-trio.webp",
+        "altText": "Tulip Bouquet Candles - Pink, Red and White Collection",
+        "isPrimary": false,
+        "sortOrder": 2
+      }
+    ],
+    "gallery": [
+      "/images/tulip-bouquet-trio.webp"
+    ],
+    "variants": [
+      {
+        "id": "var-tulip-bouquet-candle-pink-std",
+        "sku": "RUH-52-FLO-STD",
+        "name": "Pink",
+        "price": 199,
+        "mrp": 199,
+        "stock": 25,
+        "imageUrl": "/images/tulip-bouquet-pink.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 19,
+    "sortOrder": 52,
+    "createdAt": "2026-12-02T16:00:00.000Z"
+  },
+  {
+    "id": "prod-ruh-53",
+    "title": "Tulip Bouquet Candle - Red",
+    "name": "Tulip Bouquet Candle - Red",
+    "slug": "tulip-bouquet-candle-red",
+    "subtitle": "Floral Candles · 100% Pure Soy Wax",
+    "description": "Handcrafted with meticulous artisanal care in India, the Tulip Bouquet Candle - Red is hand-poured using 100% pure botanical soy wax with sculpted crimson red tulip blooms on a fresh green stem base. Features a clean-burning lead-free cotton wick that casts a warm, soothing radiance.",
+    "burnTime": "30-45 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Place on a heat-safe coaster before lighting. Keep out of drafts.",
+    "shippingDetails": "Safely packed in sustainable honeycomb paper. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 199,
+    "salePrice": 199,
+    "baseMrp": 199,
+    "price": 199,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-53-FLO",
+    "stock": 25,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Indian Home Decor",
+      "Floral Candles",
+      "Red"
+    ],
+    "weightInGrams": 250,
+    "dimensions": "3.0 x 3.0 x 4.5 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": false,
+    "isNewArrival": true,
+    "categoryId": "cat-1",
+    "categoryName": "Floral Candles",
+    "categorySlug": "floral-candles",
+    "images": [
+      {
+        "id": "img-tulip-bouquet-candle-red-1",
+        "url": "/images/tulip-bouquet-red.webp",
+        "altText": "Tulip Bouquet Candle - Red Edition",
+        "isPrimary": true,
+        "sortOrder": 1
+      },
+      {
+        "id": "img-tulip-bouquet-candle-red-2",
+        "url": "/images/tulip-bouquet-trio.webp",
+        "altText": "Tulip Bouquet Candles - Pink, Red and White Collection",
+        "isPrimary": false,
+        "sortOrder": 2
+      }
+    ],
+    "gallery": [
+      "/images/tulip-bouquet-trio.webp"
+    ],
+    "variants": [
+      {
+        "id": "var-tulip-bouquet-candle-red-std",
+        "sku": "RUH-53-FLO-STD",
+        "name": "Red",
+        "price": 199,
+        "mrp": 199,
+        "stock": 25,
+        "imageUrl": "/images/tulip-bouquet-red.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 18,
+    "sortOrder": 53,
+    "createdAt": "2026-12-02T16:00:00.000Z"
+  },
+  {
+    "id": "prod-ruh-54",
+    "title": "Tulip Bouquet Candle - White",
+    "name": "Tulip Bouquet Candle - White",
+    "slug": "tulip-bouquet-candle-white",
+    "subtitle": "Floral Candles · 100% Pure Soy Wax",
+    "description": "Handcrafted with meticulous artisanal care in India, the Tulip Bouquet Candle - White is hand-poured using 100% pure botanical soy wax with sculpted ivory white tulip blooms on a fresh green stem base. Features a clean-burning lead-free cotton wick that casts a warm, soothing radiance.",
+    "burnTime": "30-45 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Place on a heat-safe coaster before lighting. Keep out of drafts.",
+    "shippingDetails": "Safely packed in sustainable honeycomb paper. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 199,
+    "salePrice": 199,
+    "baseMrp": 199,
+    "price": 199,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-54-FLO",
+    "stock": 25,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Indian Home Decor",
+      "Floral Candles",
+      "White"
+    ],
+    "weightInGrams": 250,
+    "dimensions": "3.0 x 3.0 x 4.5 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": false,
+    "isNewArrival": true,
+    "categoryId": "cat-1",
+    "categoryName": "Floral Candles",
+    "categorySlug": "floral-candles",
+    "images": [
+      {
+        "id": "img-tulip-bouquet-candle-white-1",
+        "url": "/images/tulip-bouquet-white.webp",
+        "altText": "Tulip Bouquet Candle - White Edition",
+        "isPrimary": true,
+        "sortOrder": 1
+      },
+      {
+        "id": "img-tulip-bouquet-candle-white-2",
+        "url": "/images/tulip-bouquet-trio.webp",
+        "altText": "Tulip Bouquet Candles - Pink, Red and White Collection",
+        "isPrimary": false,
+        "sortOrder": 2
+      }
+    ],
+    "gallery": [
+      "/images/tulip-bouquet-trio.webp"
+    ],
+    "variants": [
+      {
+        "id": "var-tulip-bouquet-candle-white-std",
+        "sku": "RUH-54-FLO-STD",
+        "name": "Ivory White",
+        "price": 199,
+        "mrp": 199,
+        "stock": 25,
+        "imageUrl": "/images/tulip-bouquet-white.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 20,
+    "sortOrder": 54,
+    "createdAt": "2026-12-02T16:00:00.000Z"
   }
 ];
 
