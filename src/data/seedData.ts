@@ -2971,6 +2971,69 @@ export const PRODUCTS: Product[] = [
     "reviewCount": 19,
     "sortOrder": 60,
     "createdAt": "2026-12-02T17:30:00.000Z"
+  },
+  {
+    "id": "prod-ruh-61",
+    "title": "Soy Wax Decorative Glass Jar Candles",
+    "name": "Soy Wax Decorative Glass Jar Candles",
+    "slug": "soy-wax-decorative-glass-jar-candles",
+    "subtitle": "Glass Jar Candles · 100% Pure Soy Wax",
+    "description": "Handcrafted with meticulous artisanal care in India, the Soy Wax Decorative Glass Jar Candles (Set of 2) are hand-poured in clear glass votives with creamy ivory soy wax topped by sculpted geometric crimson red and blush pink hearts. Features clean-burning lead-free cotton wicks.",
+    "burnTime": "30-45 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Allow wax to melt evenly to the rim on first burn. Keep out of drafts.",
+    "shippingDetails": "Safely packed in sustainable honeycomb paper. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 399,
+    "salePrice": 399,
+    "baseMrp": 399,
+    "price": 399,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-61-GLA",
+    "stock": 25,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Indian Home Decor",
+      "Glass Jar Candles",
+      "Heart"
+    ],
+    "weightInGrams": 450,
+    "dimensions": "3.0 x 3.0 x 3.2 inches (each)",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": false,
+    "isNewArrival": true,
+    "categoryId": "cat-2",
+    "categoryName": "Glass Jar Candles",
+    "categorySlug": "glass-jar-candles",
+    "images": [
+      {
+        "id": "img-soy-wax-decorative-glass-jar-candles-1",
+        "url": "/images/soy-wax-decorative-glass-jar-candles.webp",
+        "altText": "Soy Wax Decorative Glass Jar Candles - Geometric Red & Pink Heart Toppers",
+        "isPrimary": true,
+        "sortOrder": 1
+      }
+    ],
+    "gallery": [],
+    "variants": [
+      {
+        "id": "var-soy-wax-decorative-glass-jar-candles-std",
+        "sku": "RUH-61-GLA-STD",
+        "name": "Set of 2",
+        "price": 399,
+        "mrp": 399,
+        "stock": 25,
+        "imageUrl": "/images/soy-wax-decorative-glass-jar-candles.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 21,
+    "sortOrder": 61,
+    "createdAt": "2026-12-02T17:40:00.000Z"
   }
 ];
 
