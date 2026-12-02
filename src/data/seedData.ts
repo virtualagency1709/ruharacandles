@@ -2908,6 +2908,69 @@ export const PRODUCTS: Product[] = [
     "reviewCount": 20,
     "sortOrder": 59,
     "createdAt": "2026-12-02T17:00:00.000Z"
+  },
+  {
+    "id": "prod-ruh-60",
+    "title": "Velvet Rose Glow Scented Candles",
+    "name": "Velvet Rose Glow Scented Candles",
+    "slug": "velvet-rose-glow-scented-candles",
+    "subtitle": "Glass Jar Candles · 100% Pure Soy Wax",
+    "description": "Handcrafted with meticulous artisanal care in India, the Velvet Rose Glow Scented Candles (Set of 2) pair rich crimson wax with a creamy ivory soy top accented by a sculpted red rose motif and delicate gold shimmer. Features clean-burning lead-free cotton wicks.",
+    "burnTime": "30-45 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Allow wax to melt evenly to the rim on first burn. Keep out of drafts.",
+    "shippingDetails": "Safely packed in sustainable honeycomb paper. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 399,
+    "salePrice": 399,
+    "baseMrp": 399,
+    "price": 399,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-60-GLA",
+    "stock": 25,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Indian Home Decor",
+      "Glass Jar Candles",
+      "Velvet Rose"
+    ],
+    "weightInGrams": 450,
+    "dimensions": "3.0 x 3.0 x 3.2 inches (each)",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": false,
+    "isNewArrival": true,
+    "categoryId": "cat-2",
+    "categoryName": "Glass Jar Candles",
+    "categorySlug": "glass-jar-candles",
+    "images": [
+      {
+        "id": "img-velvet-rose-glow-scented-candles-1",
+        "url": "/images/velvet-rose-glow-scented-candles.webp",
+        "altText": "Velvet Rose Glow Scented Candles - Layered Crimson & Ivory Glass Jars",
+        "isPrimary": true,
+        "sortOrder": 1
+      }
+    ],
+    "gallery": [],
+    "variants": [
+      {
+        "id": "var-velvet-rose-glow-scented-candles-std",
+        "sku": "RUH-60-GLA-STD",
+        "name": "Set of 2",
+        "price": 399,
+        "mrp": 399,
+        "stock": 25,
+        "imageUrl": "/images/velvet-rose-glow-scented-candles.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 19,
+    "sortOrder": 60,
+    "createdAt": "2026-12-02T17:30:00.000Z"
   }
 ];
 
