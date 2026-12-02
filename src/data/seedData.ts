@@ -2381,8 +2381,8 @@ export const PRODUCTS: Product[] = [
     "images": [
       {
         "id": "img-transparent-glass-jar-with-decorative-candle-1",
-        "url": "/placeholders/transparent-glass-jar-with-decorative-candle.svg",
-        "altText": "Transparent Glass Jar With Decorative Candle - Product Image Coming Soon",
+        "url": "/images/transparent-glass-jar-decorative-candle.webp",
+        "altText": "Transparent Glass Jar With Decorative Candle - Lavender Layered Soy Wax & Sculpted Flower",
         "isPrimary": true,
         "sortOrder": 1
       }
@@ -2396,7 +2396,7 @@ export const PRODUCTS: Product[] = [
         "price": 299,
         "mrp": 299,
         "stock": 25,
-        "imageUrl": "/placeholders/transparent-glass-jar-with-decorative-candle.svg"
+        "imageUrl": "/images/transparent-glass-jar-decorative-candle.webp"
       }
     ],
     "rating": 4.9,
