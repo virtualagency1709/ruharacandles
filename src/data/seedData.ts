@@ -3099,6 +3099,69 @@ export const PRODUCTS: Product[] = [
     "reviewCount": 22,
     "sortOrder": 55,
     "createdAt": "2026-12-02T16:20:00.000Z"
+  },
+  {
+    "id": "prod-ruh-56",
+    "title": "Daisy Jar Candle",
+    "name": "Daisy Jar Candle",
+    "slug": "daisy-jar-candle",
+    "subtitle": "Glass Jar Candles · 100% Pure Soy Wax",
+    "description": "Handcrafted with meticulous artisanal care in India, the Daisy Jar Candle is hand-poured in a clear glass votive jar with sunny yellow soy wax topped by a sculpted white-and-yellow daisy bloom. Features a clean-burning lead-free cotton wick that casts a warm, soothing radiance.",
+    "burnTime": "30-45 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Allow wax to melt evenly to the rim on first burn. Keep out of drafts.",
+    "shippingDetails": "Safely packed in sustainable honeycomb paper. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 299,
+    "salePrice": 299,
+    "baseMrp": 299,
+    "price": 299,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-56-GLA",
+    "stock": 25,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Indian Home Decor",
+      "Glass Jar Candles",
+      "Daisy"
+    ],
+    "weightInGrams": 300,
+    "dimensions": "3.0 x 3.0 x 3.2 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": false,
+    "isNewArrival": true,
+    "categoryId": "cat-2",
+    "categoryName": "Glass Jar Candles",
+    "categorySlug": "glass-jar-candles",
+    "images": [
+      {
+        "id": "img-daisy-jar-candle-1",
+        "url": "/images/daisy-jar-candle.webp",
+        "altText": "Daisy Jar Candle - Clear Glass Jar with Yellow Soy Wax & White Daisy Flower",
+        "isPrimary": true,
+        "sortOrder": 1
+      }
+    ],
+    "gallery": [],
+    "variants": [
+      {
+        "id": "var-daisy-jar-candle-std",
+        "sku": "RUH-56-GLA-STD",
+        "name": "Standard Edition",
+        "price": 299,
+        "mrp": 299,
+        "stock": 25,
+        "imageUrl": "/images/daisy-jar-candle.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 21,
+    "sortOrder": 56,
+    "createdAt": "2026-12-02T16:35:00.000Z"
   }
 ];
 
