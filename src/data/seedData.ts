@@ -3027,6 +3027,78 @@ export const PRODUCTS: Product[] = [
     "reviewCount": 20,
     "sortOrder": 54,
     "createdAt": "2026-12-02T16:00:00.000Z"
+  },
+  {
+    "id": "prod-ruh-55",
+    "title": "Small Bubble Candle",
+    "name": "Small Bubble Candle",
+    "slug": "small-bubble-candle",
+    "subtitle": "Floral Candles · 100% Pure Soy Wax",
+    "description": "Handcrafted with meticulous artisanal care in India, the Small Bubble Candle is hand-poured using 100% pure botanical soy wax in charming mini cube bubble silhouettes. Available in a curated palette of soft pastel and vibrant shades with a clean-burning cotton wick.",
+    "burnTime": "15-25 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Place on a heat-safe tray or coaster before burning. Keep out of drafts.",
+    "shippingDetails": "Safely packed in sustainable honeycomb paper. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 199,
+    "salePrice": 199,
+    "baseMrp": 199,
+    "price": 199,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-55-FLO",
+    "stock": 25,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Indian Home Decor",
+      "Floral Candles",
+      "Bubble Candle"
+    ],
+    "weightInGrams": 120,
+    "dimensions": "2.0 x 2.0 x 2.0 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": false,
+    "isNewArrival": true,
+    "categoryId": "cat-1",
+    "categoryName": "Floral Candles",
+    "categorySlug": "floral-candles",
+    "images": [
+      {
+        "id": "img-small-bubble-candle-1",
+        "url": "/images/small-bubble-candle-assorted.webp",
+        "altText": "Small Bubble Candle - Assorted Pastel & Vibrant Soy Wax Collection",
+        "isPrimary": true,
+        "sortOrder": 1
+      },
+      {
+        "id": "img-small-bubble-candle-2",
+        "url": "/images/small-bubble-candle-pastel.webp",
+        "altText": "Small Bubble Candle - Pastel Pink & Ivory White Editions",
+        "isPrimary": false,
+        "sortOrder": 2
+      }
+    ],
+    "gallery": [
+      "/images/small-bubble-candle-pastel.webp"
+    ],
+    "variants": [
+      {
+        "id": "var-small-bubble-candle-std",
+        "sku": "RUH-55-FLO-STD",
+        "name": "Standard Edition",
+        "price": 199,
+        "mrp": 199,
+        "stock": 25,
+        "imageUrl": "/images/small-bubble-candle-assorted.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 22,
+    "sortOrder": 55,
+    "createdAt": "2026-12-02T16:20:00.000Z"
   }
 ];
 
