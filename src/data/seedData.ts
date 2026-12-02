@@ -3162,6 +3162,69 @@ export const PRODUCTS: Product[] = [
     "reviewCount": 21,
     "sortOrder": 56,
     "createdAt": "2026-12-02T16:35:00.000Z"
+  },
+  {
+    "id": "prod-ruh-57",
+    "title": "Heart Shape Jar Candle",
+    "name": "Heart Shape Jar Candle",
+    "slug": "heart-shape-jar-candle",
+    "subtitle": "Glass Jar Candles · 100% Pure Soy Wax",
+    "description": "Handcrafted with meticulous artisanal care in India, the Heart Shape Jar Candle is hand-poured in a clear glass votive jar with crimson wax hearts suspended at the base beneath a smooth creamy white soy wax layer. Features a clean-burning lead-free cotton wick that casts a warm, romantic radiance.",
+    "burnTime": "30-45 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Allow wax to melt evenly to the rim on first burn. Keep out of drafts.",
+    "shippingDetails": "Safely packed in sustainable honeycomb paper. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 299,
+    "salePrice": 299,
+    "baseMrp": 299,
+    "price": 299,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-57-GLA",
+    "stock": 25,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Indian Home Decor",
+      "Glass Jar Candles",
+      "Heart"
+    ],
+    "weightInGrams": 300,
+    "dimensions": "3.0 x 3.0 x 3.2 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": false,
+    "isNewArrival": true,
+    "categoryId": "cat-2",
+    "categoryName": "Glass Jar Candles",
+    "categorySlug": "glass-jar-candles",
+    "images": [
+      {
+        "id": "img-heart-shape-jar-candle-1",
+        "url": "/images/heart-shape-jar-candle.webp",
+        "altText": "Heart Shape Jar Candle - Clear Glass Jar with Red Hearts & Creamy Soy Wax",
+        "isPrimary": true,
+        "sortOrder": 1
+      }
+    ],
+    "gallery": [],
+    "variants": [
+      {
+        "id": "var-heart-shape-jar-candle-std",
+        "sku": "RUH-57-GLA-STD",
+        "name": "Standard Edition",
+        "price": 299,
+        "mrp": 299,
+        "stock": 25,
+        "imageUrl": "/images/heart-shape-jar-candle.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 19,
+    "sortOrder": 57,
+    "createdAt": "2026-12-02T16:45:00.000Z"
   }
 ];
 
