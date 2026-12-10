@@ -2091,68 +2091,6 @@ export const PRODUCTS: Product[] = [
     "createdAt": "2026-11-16T12:00:00.000Z"
   },
   {
-    "id": "prod-ruh-41",
-    "title": "Plumeria Concrete Jar Candle",
-    "name": "Plumeria Concrete Jar Candle",
-    "slug": "plumeria-concrete-jar-candle-41",
-    "subtitle": "Concrete Jar Candles · 100% Pure Soy Wax",
-    "description": "Handcrafted with meticulous artisanal care in India, the Plumeria Concrete Jar Candle is hand-poured using 100% pure botanical soy wax infused with delicate natural essential oils. Features a clean-burning lead-free cotton wick that casts a warm, soothing radiance.",
-    "burnTime": "30-45 Hours",
-    "waxType": "100% Pure Natural Soy Wax",
-    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Allow wax to melt evenly to the rim on first burn. Keep out of drafts.",
-    "shippingDetails": "Safely packed in sustainable honeycomb paper. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
-    "basePrice": 399,
-    "salePrice": 399,
-    "baseMrp": 399,
-    "price": 399,
-    "isPricePending": false,
-    "isFlaggedForReview": true,
-    "sku": "RUH-41-CON",
-    "stock": 25,
-    "availability": "in_stock",
-    "status": "active",
-    "tags": [
-      "100% Soy Wax",
-      "Handcrafted",
-      "Indian Home Decor",
-      "Concrete Jar Candles"
-    ],
-    "weightInGrams": 350,
-    "dimensions": "3.5 x 3.5 x 4.0 inches",
-    "isActive": true,
-    "isFeatured": false,
-    "isBestseller": false,
-    "isNewArrival": true,
-    "categoryId": "cat-3",
-    "categoryName": "Concrete Jar Candles",
-    "categorySlug": "concrete-jar-candles",
-    "images": [
-      {
-        "id": "img-plumeria-concrete-jar-candle-41-1",
-        "url": "/images/concrete-jar-yellow-plumeria.webp",
-        "altText": "Plumeria Concrete Jar Candle - Fluted White Concrete Jar with Yellow Plumeria Wax",
-        "isPrimary": true,
-        "sortOrder": 1
-      }
-    ],
-    "gallery": [],
-    "variants": [
-      {
-        "id": "var-plumeria-concrete-jar-candle-41-std",
-        "sku": "RUH-41-CON-STD",
-        "name": "Standard Edition",
-        "price": 399,
-        "mrp": 399,
-        "stock": 25,
-        "imageUrl": "/images/concrete-jar-yellow-plumeria.webp"
-      }
-    ],
-    "rating": 4.9,
-    "reviewCount": 21,
-    "sortOrder": 41,
-    "createdAt": "2026-11-16T12:00:00.000Z"
-  },
-  {
     "id": "prod-ruh-43",
     "title": "Santa Claus Candle",
     "name": "Santa Claus Candle",
