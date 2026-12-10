@@ -22,7 +22,7 @@ export const CATEGORIES: Category[] = [
     name: 'Floral Candles',
     slug: 'floral-candles',
     description: 'Delicately handcrafted sculpted floral candles inspired by blossoming gardens.',
-    imageUrl: '/images/peony-candle-set-of-3.jpg',
+    imageUrl: '/images/floral/peony-set3-pastel-pink.webp',
     sortOrder: 1,
     isFeatured: true,
   },
@@ -215,39 +215,108 @@ export const PRODUCTS: Product[] = [
     "images": [
       {
         "id": "img-pink-tulip-bouquet-decorative-candle-with-green-base-1",
-        "url": "/images/pink-tulip-bouquet-candle.jpg",
-        "altText": "Pink Tulip Bouquet Decorative Candle - Handcrafted Botanical Soy Wax",
+        "url": "/images/floral/tulip-bouquet-pink.webp",
+        "altText": "Pink Tulip Bouquet Decorative Candle With Green Base - Blush Pink",
         "isPrimary": true,
         "sortOrder": 1
       },
       {
         "id": "img-pink-tulip-bouquet-decorative-candle-with-green-base-2",
-        "url": "/images/red-tulip-bouquet-candle.jpg",
-        "altText": "Tulip Bouquet Decorative Candle - Red Blossom Edition",
+        "url": "/images/floral/tulip-bouquet-pink-lit.webp",
+        "altText": "Pink Tulip Bouquet Decorative Candle With Green Base - Lit Pink",
         "isPrimary": false,
         "sortOrder": 2
       },
       {
         "id": "img-pink-tulip-bouquet-decorative-candle-with-green-base-3",
-        "url": "/images/yellow-tulip-bouquet-candle.jpg",
-        "altText": "Tulip Bouquet Decorative Candle - Yellow Blossom Edition",
+        "url": "/images/floral/tulip-bouquet-red.webp",
+        "altText": "Pink Tulip Bouquet Decorative Candle With Green Base - Crimson Red",
         "isPrimary": false,
         "sortOrder": 3
+      },
+      {
+        "id": "img-pink-tulip-bouquet-decorative-candle-with-green-base-4",
+        "url": "/images/floral/tulip-bouquet-white.webp",
+        "altText": "Pink Tulip Bouquet Decorative Candle With Green Base - Ivory White",
+        "isPrimary": false,
+        "sortOrder": 4
+      },
+      {
+        "id": "img-pink-tulip-bouquet-decorative-candle-with-green-base-5",
+        "url": "/images/floral/tulip-bouquet-blue.webp",
+        "altText": "Pink Tulip Bouquet Decorative Candle With Green Base - Sky Blue",
+        "isPrimary": false,
+        "sortOrder": 5
+      },
+      {
+        "id": "img-pink-tulip-bouquet-decorative-candle-with-green-base-6",
+        "url": "/images/floral/tulip-bouquet-peach-yellow.webp",
+        "altText": "Pink Tulip Bouquet Decorative Candle With Green Base - Peach & Yellow",
+        "isPrimary": false,
+        "sortOrder": 6
       }
     ],
     "gallery": [
-      "/images/red-tulip-bouquet-candle.jpg",
-      "/images/yellow-tulip-bouquet-candle.jpg"
+      "/images/floral/tulip-bouquet-pink-lit.webp",
+      "/images/floral/tulip-bouquet-red.webp",
+      "/images/floral/tulip-bouquet-white.webp",
+      "/images/floral/tulip-bouquet-blue.webp",
+      "/images/floral/tulip-bouquet-peach-yellow.webp"
     ],
     "variants": [
       {
-        "id": "var-pink-tulip-bouquet-decorative-candle-with-green-base-std",
-        "sku": "RUH-02-FLO-STD",
-        "name": "Standard Edition",
+        "id": "var-pink-tulip-bouquet-decorative-candle-with-green-base-pnk",
+        "sku": "RUH-02-FLO-PNK",
+        "name": "Blush Pink",
         "price": 199,
         "mrp": 199,
         "stock": 25,
-        "imageUrl": "/images/pink-tulip-bouquet-candle.jpg"
+        "imageUrl": "/images/floral/tulip-bouquet-pink.webp"
+      },
+      {
+        "id": "var-pink-tulip-bouquet-decorative-candle-with-green-base-pnkl",
+        "sku": "RUH-02-FLO-PNKL",
+        "name": "Lit Pink",
+        "price": 199,
+        "mrp": 199,
+        "stock": 25,
+        "imageUrl": "/images/floral/tulip-bouquet-pink-lit.webp"
+      },
+      {
+        "id": "var-pink-tulip-bouquet-decorative-candle-with-green-base-red",
+        "sku": "RUH-02-FLO-RED",
+        "name": "Crimson Red",
+        "price": 199,
+        "mrp": 199,
+        "stock": 25,
+        "imageUrl": "/images/floral/tulip-bouquet-red.webp"
+      },
+      {
+        "id": "var-pink-tulip-bouquet-decorative-candle-with-green-base-wht",
+        "sku": "RUH-02-FLO-WHT",
+        "name": "Ivory White",
+        "price": 199,
+        "mrp": 199,
+        "stock": 25,
+        "imageUrl": "/images/floral/tulip-bouquet-white.webp"
+      },
+      {
+        "id": "var-pink-tulip-bouquet-decorative-candle-with-green-base-blu",
+        "sku": "RUH-02-FLO-BLU",
+        "name": "Sky Blue",
+        "price": 199,
+        "mrp": 199,
+        "stock": 25,
+        "imageUrl": "/images/floral/tulip-bouquet-blue.webp"
+      },
+      {
+        "id": "var-pink-tulip-bouquet-decorative-candle-with-green-base-pch",
+        "sku": "RUH-02-FLO-PCH",
+        "name": "Peach & Yellow",
+        "price": 199,
+        "mrp": 199,
+        "stock": 25,
+        "imageUrl": "/images/floral/tulip-bouquet-peach-yellow.webp"
       }
     ],
     "rating": 4.9,
@@ -506,22 +575,108 @@ export const PRODUCTS: Product[] = [
     "images": [
       {
         "id": "img-yellow-tulip-bouquet-decorative-candle-with-green-base-1",
-        "url": "/images/yellow-tulip-bouquet-candle.jpg",
-        "altText": "Yellow Tulip Bouquet Decorative Candle With Green Base - Handcrafted Soy Wax",
+        "url": "/images/floral/tulip-bouquet-peach-yellow.webp",
+        "altText": "Yellow Tulip Bouquet Decorative Candle With Green Base - Peach & Yellow",
         "isPrimary": true,
         "sortOrder": 1
+      },
+      {
+        "id": "img-yellow-tulip-bouquet-decorative-candle-with-green-base-2",
+        "url": "/images/floral/tulip-bouquet-pink.webp",
+        "altText": "Yellow Tulip Bouquet Decorative Candle With Green Base - Blush Pink",
+        "isPrimary": false,
+        "sortOrder": 2
+      },
+      {
+        "id": "img-yellow-tulip-bouquet-decorative-candle-with-green-base-3",
+        "url": "/images/floral/tulip-bouquet-pink-lit.webp",
+        "altText": "Yellow Tulip Bouquet Decorative Candle With Green Base - Lit Pink",
+        "isPrimary": false,
+        "sortOrder": 3
+      },
+      {
+        "id": "img-yellow-tulip-bouquet-decorative-candle-with-green-base-4",
+        "url": "/images/floral/tulip-bouquet-red.webp",
+        "altText": "Yellow Tulip Bouquet Decorative Candle With Green Base - Crimson Red",
+        "isPrimary": false,
+        "sortOrder": 4
+      },
+      {
+        "id": "img-yellow-tulip-bouquet-decorative-candle-with-green-base-5",
+        "url": "/images/floral/tulip-bouquet-white.webp",
+        "altText": "Yellow Tulip Bouquet Decorative Candle With Green Base - Ivory White",
+        "isPrimary": false,
+        "sortOrder": 5
+      },
+      {
+        "id": "img-yellow-tulip-bouquet-decorative-candle-with-green-base-6",
+        "url": "/images/floral/tulip-bouquet-blue.webp",
+        "altText": "Yellow Tulip Bouquet Decorative Candle With Green Base - Sky Blue",
+        "isPrimary": false,
+        "sortOrder": 6
       }
     ],
-    "gallery": [],
+    "gallery": [
+      "/images/floral/tulip-bouquet-pink.webp",
+      "/images/floral/tulip-bouquet-pink-lit.webp",
+      "/images/floral/tulip-bouquet-red.webp",
+      "/images/floral/tulip-bouquet-white.webp",
+      "/images/floral/tulip-bouquet-blue.webp"
+    ],
     "variants": [
       {
-        "id": "var-yellow-tulip-bouquet-decorative-candle-with-green-base-std",
-        "sku": "RUH-08-FLO-STD",
-        "name": "Standard Edition",
+        "id": "var-yellow-tulip-bouquet-decorative-candle-with-green-base-pch",
+        "sku": "RUH-08-FLO-PCH",
+        "name": "Peach & Yellow",
         "price": 199,
         "mrp": 199,
         "stock": 25,
-        "imageUrl": "/images/yellow-tulip-bouquet-candle.jpg"
+        "imageUrl": "/images/floral/tulip-bouquet-peach-yellow.webp"
+      },
+      {
+        "id": "var-yellow-tulip-bouquet-decorative-candle-with-green-base-pnk",
+        "sku": "RUH-08-FLO-PNK",
+        "name": "Blush Pink",
+        "price": 199,
+        "mrp": 199,
+        "stock": 25,
+        "imageUrl": "/images/floral/tulip-bouquet-pink.webp"
+      },
+      {
+        "id": "var-yellow-tulip-bouquet-decorative-candle-with-green-base-pnkl",
+        "sku": "RUH-08-FLO-PNKL",
+        "name": "Lit Pink",
+        "price": 199,
+        "mrp": 199,
+        "stock": 25,
+        "imageUrl": "/images/floral/tulip-bouquet-pink-lit.webp"
+      },
+      {
+        "id": "var-yellow-tulip-bouquet-decorative-candle-with-green-base-red",
+        "sku": "RUH-08-FLO-RED",
+        "name": "Crimson Red",
+        "price": 199,
+        "mrp": 199,
+        "stock": 25,
+        "imageUrl": "/images/floral/tulip-bouquet-red.webp"
+      },
+      {
+        "id": "var-yellow-tulip-bouquet-decorative-candle-with-green-base-wht",
+        "sku": "RUH-08-FLO-WHT",
+        "name": "Ivory White",
+        "price": 199,
+        "mrp": 199,
+        "stock": 25,
+        "imageUrl": "/images/floral/tulip-bouquet-white.webp"
+      },
+      {
+        "id": "var-yellow-tulip-bouquet-decorative-candle-with-green-base-blu",
+        "sku": "RUH-08-FLO-BLU",
+        "name": "Sky Blue",
+        "price": 199,
+        "mrp": 199,
+        "stock": 25,
+        "imageUrl": "/images/floral/tulip-bouquet-blue.webp"
       }
     ],
     "rating": 4.9,
@@ -726,22 +881,116 @@ export const PRODUCTS: Product[] = [
     "images": [
       {
         "id": "img-peony-candle-set-of-3-1",
-        "url": "/images/peony-candle-set-of-3.jpg",
-        "altText": "Peony Candle (Set of 3) - Handcrafted Botanical Soy Wax Candles",
+        "url": "/images/floral/peony-set3-pastel-pink.webp",
+        "altText": "Peony Candle (Set of 3) - Pastel Pink (Set of 3)",
         "isPrimary": true,
         "sortOrder": 1
+      },
+      {
+        "id": "img-peony-candle-set-of-3-2",
+        "url": "/images/floral/peony-set3-red.webp",
+        "altText": "Peony Candle (Set of 3) - Crimson Red (Set of 3)",
+        "isPrimary": false,
+        "sortOrder": 2
+      },
+      {
+        "id": "img-peony-candle-set-of-3-3",
+        "url": "/images/floral/peony-set3-purple.webp",
+        "altText": "Peony Candle (Set of 3) - Lavender Purple (Set of 3)",
+        "isPrimary": false,
+        "sortOrder": 3
+      },
+      {
+        "id": "img-peony-candle-set-of-3-4",
+        "url": "/images/floral/peony-set3-amber-lilac-rose.webp",
+        "altText": "Peony Candle (Set of 3) - Amber, Lilac & Rose Trio",
+        "isPrimary": false,
+        "sortOrder": 4
+      },
+      {
+        "id": "img-peony-candle-set-of-3-5",
+        "url": "/images/floral/peony-set3-teal-yellow-purple.webp",
+        "altText": "Peony Candle (Set of 3) - Teal, Gold & Magenta Trio",
+        "isPrimary": false,
+        "sortOrder": 5
+      },
+      {
+        "id": "img-peony-candle-set-of-3-6",
+        "url": "/images/floral/peony-set3-burgundy-coral-rose.webp",
+        "altText": "Peony Candle (Set of 3) - Burgundy, Coral & Rose Trio",
+        "isPrimary": false,
+        "sortOrder": 6
+      },
+      {
+        "id": "img-peony-candle-set-of-3-extra-1",
+        "url": "/images/floral/peony-set3-grid.webp",
+        "altText": "Peony Candle (Set of 3) - All Color Editions",
+        "isPrimary": false,
+        "sortOrder": 7
       }
     ],
-    "gallery": [],
+    "gallery": [
+      "/images/floral/peony-set3-red.webp",
+      "/images/floral/peony-set3-purple.webp",
+      "/images/floral/peony-set3-amber-lilac-rose.webp",
+      "/images/floral/peony-set3-teal-yellow-purple.webp",
+      "/images/floral/peony-set3-burgundy-coral-rose.webp",
+      "/images/floral/peony-set3-grid.webp"
+    ],
     "variants": [
       {
-        "id": "var-peony-candle-set-of-3-std",
-        "sku": "RUH-15-FLO-STD",
-        "name": "Set of 3 (Pink, Mauve & Ivory)",
+        "id": "var-peony-candle-set-of-3-pnk",
+        "sku": "RUH-15-FLO-PNK",
+        "name": "Pastel Pink (Set of 3)",
         "price": 249,
         "mrp": 249,
         "stock": 25,
-        "imageUrl": "/images/peony-candle-set-of-3.jpg"
+        "imageUrl": "/images/floral/peony-set3-pastel-pink.webp"
+      },
+      {
+        "id": "var-peony-candle-set-of-3-red",
+        "sku": "RUH-15-FLO-RED",
+        "name": "Crimson Red (Set of 3)",
+        "price": 249,
+        "mrp": 249,
+        "stock": 25,
+        "imageUrl": "/images/floral/peony-set3-red.webp"
+      },
+      {
+        "id": "var-peony-candle-set-of-3-prp",
+        "sku": "RUH-15-FLO-PRP",
+        "name": "Lavender Purple (Set of 3)",
+        "price": 249,
+        "mrp": 249,
+        "stock": 25,
+        "imageUrl": "/images/floral/peony-set3-purple.webp"
+      },
+      {
+        "id": "var-peony-candle-set-of-3-amb",
+        "sku": "RUH-15-FLO-AMB",
+        "name": "Amber, Lilac & Rose Trio",
+        "price": 249,
+        "mrp": 249,
+        "stock": 25,
+        "imageUrl": "/images/floral/peony-set3-amber-lilac-rose.webp"
+      },
+      {
+        "id": "var-peony-candle-set-of-3-tel",
+        "sku": "RUH-15-FLO-TEL",
+        "name": "Teal, Gold & Magenta Trio",
+        "price": 249,
+        "mrp": 249,
+        "stock": 25,
+        "imageUrl": "/images/floral/peony-set3-teal-yellow-purple.webp"
+      },
+      {
+        "id": "var-peony-candle-set-of-3-brg",
+        "sku": "RUH-15-FLO-BRG",
+        "name": "Burgundy, Coral & Rose Trio",
+        "price": 249,
+        "mrp": 249,
+        "stock": 25,
+        "imageUrl": "/images/floral/peony-set3-burgundy-coral-rose.webp"
       }
     ],
     "rating": 4.9,
@@ -788,22 +1037,108 @@ export const PRODUCTS: Product[] = [
     "images": [
       {
         "id": "img-red-tulip-bouquet-decorative-candle-1",
-        "url": "/images/red-tulip-bouquet-candle.jpg",
-        "altText": "Red Tulip Bouquet Decorative Candle - Handcrafted Botanical Soy Wax",
+        "url": "/images/floral/tulip-bouquet-red.webp",
+        "altText": "Red Tulip Bouquet Decorative Candle - Crimson Red",
         "isPrimary": true,
         "sortOrder": 1
+      },
+      {
+        "id": "img-red-tulip-bouquet-decorative-candle-2",
+        "url": "/images/floral/tulip-bouquet-pink.webp",
+        "altText": "Red Tulip Bouquet Decorative Candle - Blush Pink",
+        "isPrimary": false,
+        "sortOrder": 2
+      },
+      {
+        "id": "img-red-tulip-bouquet-decorative-candle-3",
+        "url": "/images/floral/tulip-bouquet-pink-lit.webp",
+        "altText": "Red Tulip Bouquet Decorative Candle - Lit Pink",
+        "isPrimary": false,
+        "sortOrder": 3
+      },
+      {
+        "id": "img-red-tulip-bouquet-decorative-candle-4",
+        "url": "/images/floral/tulip-bouquet-white.webp",
+        "altText": "Red Tulip Bouquet Decorative Candle - Ivory White",
+        "isPrimary": false,
+        "sortOrder": 4
+      },
+      {
+        "id": "img-red-tulip-bouquet-decorative-candle-5",
+        "url": "/images/floral/tulip-bouquet-blue.webp",
+        "altText": "Red Tulip Bouquet Decorative Candle - Sky Blue",
+        "isPrimary": false,
+        "sortOrder": 5
+      },
+      {
+        "id": "img-red-tulip-bouquet-decorative-candle-6",
+        "url": "/images/floral/tulip-bouquet-peach-yellow.webp",
+        "altText": "Red Tulip Bouquet Decorative Candle - Peach & Yellow",
+        "isPrimary": false,
+        "sortOrder": 6
       }
     ],
-    "gallery": [],
+    "gallery": [
+      "/images/floral/tulip-bouquet-pink.webp",
+      "/images/floral/tulip-bouquet-pink-lit.webp",
+      "/images/floral/tulip-bouquet-white.webp",
+      "/images/floral/tulip-bouquet-blue.webp",
+      "/images/floral/tulip-bouquet-peach-yellow.webp"
+    ],
     "variants": [
       {
-        "id": "var-red-tulip-bouquet-decorative-candle-std",
-        "sku": "RUH-17-FLO-STD",
-        "name": "Standard Edition",
+        "id": "var-red-tulip-bouquet-decorative-candle-red",
+        "sku": "RUH-17-FLO-RED",
+        "name": "Crimson Red",
         "price": 199,
         "mrp": 199,
         "stock": 25,
-        "imageUrl": "/images/red-tulip-bouquet-candle.jpg"
+        "imageUrl": "/images/floral/tulip-bouquet-red.webp"
+      },
+      {
+        "id": "var-red-tulip-bouquet-decorative-candle-pnk",
+        "sku": "RUH-17-FLO-PNK",
+        "name": "Blush Pink",
+        "price": 199,
+        "mrp": 199,
+        "stock": 25,
+        "imageUrl": "/images/floral/tulip-bouquet-pink.webp"
+      },
+      {
+        "id": "var-red-tulip-bouquet-decorative-candle-pnkl",
+        "sku": "RUH-17-FLO-PNKL",
+        "name": "Lit Pink",
+        "price": 199,
+        "mrp": 199,
+        "stock": 25,
+        "imageUrl": "/images/floral/tulip-bouquet-pink-lit.webp"
+      },
+      {
+        "id": "var-red-tulip-bouquet-decorative-candle-wht",
+        "sku": "RUH-17-FLO-WHT",
+        "name": "Ivory White",
+        "price": 199,
+        "mrp": 199,
+        "stock": 25,
+        "imageUrl": "/images/floral/tulip-bouquet-white.webp"
+      },
+      {
+        "id": "var-red-tulip-bouquet-decorative-candle-blu",
+        "sku": "RUH-17-FLO-BLU",
+        "name": "Sky Blue",
+        "price": 199,
+        "mrp": 199,
+        "stock": 25,
+        "imageUrl": "/images/floral/tulip-bouquet-blue.webp"
+      },
+      {
+        "id": "var-red-tulip-bouquet-decorative-candle-pch",
+        "sku": "RUH-17-FLO-PCH",
+        "name": "Peach & Yellow",
+        "price": 199,
+        "mrp": 199,
+        "stock": 25,
+        "imageUrl": "/images/floral/tulip-bouquet-peach-yellow.webp"
       }
     ],
     "rating": 4.9,
@@ -1327,22 +1662,91 @@ export const PRODUCTS: Product[] = [
     "images": [
       {
         "id": "img-scented-peony-flower-candle-for-home-decor-pink-white-1",
-        "url": "/images/peony-candle-set-of-3.jpg",
-        "altText": "Scented Peony Flower Candle For Home Decor (pink/white) - Handcrafted Botanical Soy Wax",
+        "url": "/images/floral/peony-set3-amber-lilac-rose.webp",
+        "altText": "Scented Peony Flower Candle For Home Decor (pink/white) - Amber, Lilac & Rose",
         "isPrimary": true,
         "sortOrder": 1
+      },
+      {
+        "id": "img-scented-peony-flower-candle-for-home-decor-pink-white-2",
+        "url": "/images/floral/peony-set3-pastel-pink.webp",
+        "altText": "Scented Peony Flower Candle For Home Decor (pink/white) - Pastel Pink",
+        "isPrimary": false,
+        "sortOrder": 2
+      },
+      {
+        "id": "img-scented-peony-flower-candle-for-home-decor-pink-white-3",
+        "url": "/images/floral/peony-set3-red.webp",
+        "altText": "Scented Peony Flower Candle For Home Decor (pink/white) - Crimson Red",
+        "isPrimary": false,
+        "sortOrder": 3
+      },
+      {
+        "id": "img-scented-peony-flower-candle-for-home-decor-pink-white-4",
+        "url": "/images/floral/peony-set3-purple.webp",
+        "altText": "Scented Peony Flower Candle For Home Decor (pink/white) - Lavender Purple",
+        "isPrimary": false,
+        "sortOrder": 4
+      },
+      {
+        "id": "img-scented-peony-flower-candle-for-home-decor-pink-white-5",
+        "url": "/images/floral/peony-set3-burgundy-coral-rose.webp",
+        "altText": "Scented Peony Flower Candle For Home Decor (pink/white) - Burgundy & Coral",
+        "isPrimary": false,
+        "sortOrder": 5
       }
     ],
-    "gallery": [],
+    "gallery": [
+      "/images/floral/peony-set3-pastel-pink.webp",
+      "/images/floral/peony-set3-red.webp",
+      "/images/floral/peony-set3-purple.webp",
+      "/images/floral/peony-set3-burgundy-coral-rose.webp"
+    ],
     "variants": [
       {
-        "id": "var-scented-peony-flower-candle-for-home-decor-pink-white-std",
-        "sku": "RUH-32-FLO-STD",
-        "name": "Standard Edition",
+        "id": "var-scented-peony-flower-candle-for-home-decor-pink-white-amb",
+        "sku": "RUH-32-FLO-AMB",
+        "name": "Amber, Lilac & Rose",
         "price": 199,
         "mrp": 199,
         "stock": 25,
-        "imageUrl": "/images/peony-candle-set-of-3.jpg"
+        "imageUrl": "/images/floral/peony-set3-amber-lilac-rose.webp"
+      },
+      {
+        "id": "var-scented-peony-flower-candle-for-home-decor-pink-white-pnk",
+        "sku": "RUH-32-FLO-PNK",
+        "name": "Pastel Pink",
+        "price": 199,
+        "mrp": 199,
+        "stock": 25,
+        "imageUrl": "/images/floral/peony-set3-pastel-pink.webp"
+      },
+      {
+        "id": "var-scented-peony-flower-candle-for-home-decor-pink-white-red",
+        "sku": "RUH-32-FLO-RED",
+        "name": "Crimson Red",
+        "price": 199,
+        "mrp": 199,
+        "stock": 25,
+        "imageUrl": "/images/floral/peony-set3-red.webp"
+      },
+      {
+        "id": "var-scented-peony-flower-candle-for-home-decor-pink-white-prp",
+        "sku": "RUH-32-FLO-PRP",
+        "name": "Lavender Purple",
+        "price": 199,
+        "mrp": 199,
+        "stock": 25,
+        "imageUrl": "/images/floral/peony-set3-purple.webp"
+      },
+      {
+        "id": "var-scented-peony-flower-candle-for-home-decor-pink-white-brg",
+        "sku": "RUH-32-FLO-BRG",
+        "name": "Burgundy & Coral",
+        "price": 199,
+        "mrp": 199,
+        "stock": 25,
+        "imageUrl": "/images/floral/peony-set3-burgundy-coral-rose.webp"
       }
     ],
     "rating": 4.9,
@@ -2356,31 +2760,108 @@ export const PRODUCTS: Product[] = [
     "images": [
       {
         "id": "img-tulip-bouquet-candle-pink-1",
-        "url": "/images/tulip-bouquet-pink.webp",
-        "altText": "Tulip Bouquet Candle - Pink Edition",
+        "url": "/images/floral/tulip-bouquet-pink.webp",
+        "altText": "Tulip Bouquet Candle - Pink - Blush Pink",
         "isPrimary": true,
         "sortOrder": 1
       },
       {
         "id": "img-tulip-bouquet-candle-pink-2",
-        "url": "/images/tulip-bouquet-trio.webp",
-        "altText": "Tulip Bouquet Candles - Pink, Red and White Collection",
+        "url": "/images/floral/tulip-bouquet-pink-lit.webp",
+        "altText": "Tulip Bouquet Candle - Pink - Lit Pink",
         "isPrimary": false,
         "sortOrder": 2
+      },
+      {
+        "id": "img-tulip-bouquet-candle-pink-3",
+        "url": "/images/floral/tulip-bouquet-red.webp",
+        "altText": "Tulip Bouquet Candle - Pink - Crimson Red",
+        "isPrimary": false,
+        "sortOrder": 3
+      },
+      {
+        "id": "img-tulip-bouquet-candle-pink-4",
+        "url": "/images/floral/tulip-bouquet-white.webp",
+        "altText": "Tulip Bouquet Candle - Pink - Ivory White",
+        "isPrimary": false,
+        "sortOrder": 4
+      },
+      {
+        "id": "img-tulip-bouquet-candle-pink-5",
+        "url": "/images/floral/tulip-bouquet-blue.webp",
+        "altText": "Tulip Bouquet Candle - Pink - Sky Blue",
+        "isPrimary": false,
+        "sortOrder": 5
+      },
+      {
+        "id": "img-tulip-bouquet-candle-pink-6",
+        "url": "/images/floral/tulip-bouquet-peach-yellow.webp",
+        "altText": "Tulip Bouquet Candle - Pink - Peach & Yellow",
+        "isPrimary": false,
+        "sortOrder": 6
       }
     ],
     "gallery": [
-      "/images/tulip-bouquet-trio.webp"
+      "/images/floral/tulip-bouquet-pink-lit.webp",
+      "/images/floral/tulip-bouquet-red.webp",
+      "/images/floral/tulip-bouquet-white.webp",
+      "/images/floral/tulip-bouquet-blue.webp",
+      "/images/floral/tulip-bouquet-peach-yellow.webp"
     ],
     "variants": [
       {
-        "id": "var-tulip-bouquet-candle-pink-std",
-        "sku": "RUH-52-FLO-STD",
-        "name": "Pink",
+        "id": "var-tulip-bouquet-candle-pink-pnk",
+        "sku": "RUH-52-FLO-PNK",
+        "name": "Blush Pink",
         "price": 199,
         "mrp": 199,
         "stock": 25,
-        "imageUrl": "/images/tulip-bouquet-pink.webp"
+        "imageUrl": "/images/floral/tulip-bouquet-pink.webp"
+      },
+      {
+        "id": "var-tulip-bouquet-candle-pink-pnkl",
+        "sku": "RUH-52-FLO-PNKL",
+        "name": "Lit Pink",
+        "price": 199,
+        "mrp": 199,
+        "stock": 25,
+        "imageUrl": "/images/floral/tulip-bouquet-pink-lit.webp"
+      },
+      {
+        "id": "var-tulip-bouquet-candle-pink-red",
+        "sku": "RUH-52-FLO-RED",
+        "name": "Crimson Red",
+        "price": 199,
+        "mrp": 199,
+        "stock": 25,
+        "imageUrl": "/images/floral/tulip-bouquet-red.webp"
+      },
+      {
+        "id": "var-tulip-bouquet-candle-pink-wht",
+        "sku": "RUH-52-FLO-WHT",
+        "name": "Ivory White",
+        "price": 199,
+        "mrp": 199,
+        "stock": 25,
+        "imageUrl": "/images/floral/tulip-bouquet-white.webp"
+      },
+      {
+        "id": "var-tulip-bouquet-candle-pink-blu",
+        "sku": "RUH-52-FLO-BLU",
+        "name": "Sky Blue",
+        "price": 199,
+        "mrp": 199,
+        "stock": 25,
+        "imageUrl": "/images/floral/tulip-bouquet-blue.webp"
+      },
+      {
+        "id": "var-tulip-bouquet-candle-pink-pch",
+        "sku": "RUH-52-FLO-PCH",
+        "name": "Peach & Yellow",
+        "price": 199,
+        "mrp": 199,
+        "stock": 25,
+        "imageUrl": "/images/floral/tulip-bouquet-peach-yellow.webp"
       }
     ],
     "rating": 4.9,
@@ -2428,31 +2909,108 @@ export const PRODUCTS: Product[] = [
     "images": [
       {
         "id": "img-tulip-bouquet-candle-red-1",
-        "url": "/images/tulip-bouquet-red.webp",
-        "altText": "Tulip Bouquet Candle - Red Edition",
+        "url": "/images/floral/tulip-bouquet-red.webp",
+        "altText": "Tulip Bouquet Candle - Red - Crimson Red",
         "isPrimary": true,
         "sortOrder": 1
       },
       {
         "id": "img-tulip-bouquet-candle-red-2",
-        "url": "/images/tulip-bouquet-trio.webp",
-        "altText": "Tulip Bouquet Candles - Pink, Red and White Collection",
+        "url": "/images/floral/tulip-bouquet-pink.webp",
+        "altText": "Tulip Bouquet Candle - Red - Blush Pink",
         "isPrimary": false,
         "sortOrder": 2
+      },
+      {
+        "id": "img-tulip-bouquet-candle-red-3",
+        "url": "/images/floral/tulip-bouquet-pink-lit.webp",
+        "altText": "Tulip Bouquet Candle - Red - Lit Pink",
+        "isPrimary": false,
+        "sortOrder": 3
+      },
+      {
+        "id": "img-tulip-bouquet-candle-red-4",
+        "url": "/images/floral/tulip-bouquet-white.webp",
+        "altText": "Tulip Bouquet Candle - Red - Ivory White",
+        "isPrimary": false,
+        "sortOrder": 4
+      },
+      {
+        "id": "img-tulip-bouquet-candle-red-5",
+        "url": "/images/floral/tulip-bouquet-blue.webp",
+        "altText": "Tulip Bouquet Candle - Red - Sky Blue",
+        "isPrimary": false,
+        "sortOrder": 5
+      },
+      {
+        "id": "img-tulip-bouquet-candle-red-6",
+        "url": "/images/floral/tulip-bouquet-peach-yellow.webp",
+        "altText": "Tulip Bouquet Candle - Red - Peach & Yellow",
+        "isPrimary": false,
+        "sortOrder": 6
       }
     ],
     "gallery": [
-      "/images/tulip-bouquet-trio.webp"
+      "/images/floral/tulip-bouquet-pink.webp",
+      "/images/floral/tulip-bouquet-pink-lit.webp",
+      "/images/floral/tulip-bouquet-white.webp",
+      "/images/floral/tulip-bouquet-blue.webp",
+      "/images/floral/tulip-bouquet-peach-yellow.webp"
     ],
     "variants": [
       {
-        "id": "var-tulip-bouquet-candle-red-std",
-        "sku": "RUH-53-FLO-STD",
-        "name": "Red",
+        "id": "var-tulip-bouquet-candle-red-red",
+        "sku": "RUH-53-FLO-RED",
+        "name": "Crimson Red",
         "price": 199,
         "mrp": 199,
         "stock": 25,
-        "imageUrl": "/images/tulip-bouquet-red.webp"
+        "imageUrl": "/images/floral/tulip-bouquet-red.webp"
+      },
+      {
+        "id": "var-tulip-bouquet-candle-red-pnk",
+        "sku": "RUH-53-FLO-PNK",
+        "name": "Blush Pink",
+        "price": 199,
+        "mrp": 199,
+        "stock": 25,
+        "imageUrl": "/images/floral/tulip-bouquet-pink.webp"
+      },
+      {
+        "id": "var-tulip-bouquet-candle-red-pnkl",
+        "sku": "RUH-53-FLO-PNKL",
+        "name": "Lit Pink",
+        "price": 199,
+        "mrp": 199,
+        "stock": 25,
+        "imageUrl": "/images/floral/tulip-bouquet-pink-lit.webp"
+      },
+      {
+        "id": "var-tulip-bouquet-candle-red-wht",
+        "sku": "RUH-53-FLO-WHT",
+        "name": "Ivory White",
+        "price": 199,
+        "mrp": 199,
+        "stock": 25,
+        "imageUrl": "/images/floral/tulip-bouquet-white.webp"
+      },
+      {
+        "id": "var-tulip-bouquet-candle-red-blu",
+        "sku": "RUH-53-FLO-BLU",
+        "name": "Sky Blue",
+        "price": 199,
+        "mrp": 199,
+        "stock": 25,
+        "imageUrl": "/images/floral/tulip-bouquet-blue.webp"
+      },
+      {
+        "id": "var-tulip-bouquet-candle-red-pch",
+        "sku": "RUH-53-FLO-PCH",
+        "name": "Peach & Yellow",
+        "price": 199,
+        "mrp": 199,
+        "stock": 25,
+        "imageUrl": "/images/floral/tulip-bouquet-peach-yellow.webp"
       }
     ],
     "rating": 4.9,
@@ -2500,31 +3058,108 @@ export const PRODUCTS: Product[] = [
     "images": [
       {
         "id": "img-tulip-bouquet-candle-white-1",
-        "url": "/images/tulip-bouquet-white.webp",
-        "altText": "Tulip Bouquet Candle - White Edition",
+        "url": "/images/floral/tulip-bouquet-white.webp",
+        "altText": "Tulip Bouquet Candle - White - Ivory White",
         "isPrimary": true,
         "sortOrder": 1
       },
       {
         "id": "img-tulip-bouquet-candle-white-2",
-        "url": "/images/tulip-bouquet-trio.webp",
-        "altText": "Tulip Bouquet Candles - Pink, Red and White Collection",
+        "url": "/images/floral/tulip-bouquet-pink.webp",
+        "altText": "Tulip Bouquet Candle - White - Blush Pink",
         "isPrimary": false,
         "sortOrder": 2
+      },
+      {
+        "id": "img-tulip-bouquet-candle-white-3",
+        "url": "/images/floral/tulip-bouquet-pink-lit.webp",
+        "altText": "Tulip Bouquet Candle - White - Lit Pink",
+        "isPrimary": false,
+        "sortOrder": 3
+      },
+      {
+        "id": "img-tulip-bouquet-candle-white-4",
+        "url": "/images/floral/tulip-bouquet-red.webp",
+        "altText": "Tulip Bouquet Candle - White - Crimson Red",
+        "isPrimary": false,
+        "sortOrder": 4
+      },
+      {
+        "id": "img-tulip-bouquet-candle-white-5",
+        "url": "/images/floral/tulip-bouquet-blue.webp",
+        "altText": "Tulip Bouquet Candle - White - Sky Blue",
+        "isPrimary": false,
+        "sortOrder": 5
+      },
+      {
+        "id": "img-tulip-bouquet-candle-white-6",
+        "url": "/images/floral/tulip-bouquet-peach-yellow.webp",
+        "altText": "Tulip Bouquet Candle - White - Peach & Yellow",
+        "isPrimary": false,
+        "sortOrder": 6
       }
     ],
     "gallery": [
-      "/images/tulip-bouquet-trio.webp"
+      "/images/floral/tulip-bouquet-pink.webp",
+      "/images/floral/tulip-bouquet-pink-lit.webp",
+      "/images/floral/tulip-bouquet-red.webp",
+      "/images/floral/tulip-bouquet-blue.webp",
+      "/images/floral/tulip-bouquet-peach-yellow.webp"
     ],
     "variants": [
       {
-        "id": "var-tulip-bouquet-candle-white-std",
-        "sku": "RUH-54-FLO-STD",
+        "id": "var-tulip-bouquet-candle-white-wht",
+        "sku": "RUH-54-FLO-WHT",
         "name": "Ivory White",
         "price": 199,
         "mrp": 199,
         "stock": 25,
-        "imageUrl": "/images/tulip-bouquet-white.webp"
+        "imageUrl": "/images/floral/tulip-bouquet-white.webp"
+      },
+      {
+        "id": "var-tulip-bouquet-candle-white-pnk",
+        "sku": "RUH-54-FLO-PNK",
+        "name": "Blush Pink",
+        "price": 199,
+        "mrp": 199,
+        "stock": 25,
+        "imageUrl": "/images/floral/tulip-bouquet-pink.webp"
+      },
+      {
+        "id": "var-tulip-bouquet-candle-white-pnkl",
+        "sku": "RUH-54-FLO-PNKL",
+        "name": "Lit Pink",
+        "price": 199,
+        "mrp": 199,
+        "stock": 25,
+        "imageUrl": "/images/floral/tulip-bouquet-pink-lit.webp"
+      },
+      {
+        "id": "var-tulip-bouquet-candle-white-red",
+        "sku": "RUH-54-FLO-RED",
+        "name": "Crimson Red",
+        "price": 199,
+        "mrp": 199,
+        "stock": 25,
+        "imageUrl": "/images/floral/tulip-bouquet-red.webp"
+      },
+      {
+        "id": "var-tulip-bouquet-candle-white-blu",
+        "sku": "RUH-54-FLO-BLU",
+        "name": "Sky Blue",
+        "price": 199,
+        "mrp": 199,
+        "stock": 25,
+        "imageUrl": "/images/floral/tulip-bouquet-blue.webp"
+      },
+      {
+        "id": "var-tulip-bouquet-candle-white-pch",
+        "sku": "RUH-54-FLO-PCH",
+        "name": "Peach & Yellow",
+        "price": 199,
+        "mrp": 199,
+        "stock": 25,
+        "imageUrl": "/images/floral/tulip-bouquet-peach-yellow.webp"
       }
     ],
     "rating": 4.9,
@@ -3103,17 +3738,33 @@ export const PRODUCTS: Product[] = [
       },
       {
         "id": "img-couple-decor-wax-candle-5",
-        "url": "/images/couple-decor-wax-candle-lit.webp",
+        "url": "/images/floral/couple-lit.webp",
         "altText": "Couple Decor Wax Candle - Lit Ambient View",
         "isPrimary": false,
         "sortOrder": 5
+      },
+      {
+        "id": "img-couple-decor-wax-candle-floral-1",
+        "url": "/images/floral/couple-pink.webp",
+        "altText": "Couple Decor Wax Candle - Blush Pink Silk",
+        "isPrimary": false,
+        "sortOrder": 6
+      },
+      {
+        "id": "img-couple-decor-wax-candle-floral-2",
+        "url": "/images/floral/couple-red.webp",
+        "altText": "Couple Decor Wax Candle - Deep Red Silk",
+        "isPrimary": false,
+        "sortOrder": 7
       }
     ],
     "gallery": [
       "/images/couple-decor-wax-candle-pink.webp",
       "/images/couple-decor-wax-candle-sage.webp",
       "/images/couple-decor-wax-candle-terracotta.webp",
-      "/images/couple-decor-wax-candle-lit.webp"
+      "/images/floral/couple-lit.webp",
+      "/images/floral/couple-pink.webp",
+      "/images/floral/couple-red.webp"
     ],
     "variants": [
       {
@@ -3151,12 +3802,1237 @@ export const PRODUCTS: Product[] = [
         "mrp": 349,
         "stock": 25,
         "imageUrl": "/images/couple-decor-wax-candle-terracotta.webp"
+      },
+      {
+        "id": "var-couple-decor-wax-candle-pnks",
+        "sku": "RUH-62-DEC-PNKS",
+        "name": "Blush Pink Silk",
+        "price": 349,
+        "mrp": 349,
+        "stock": 25,
+        "imageUrl": "/images/floral/couple-pink.webp"
+      },
+      {
+        "id": "var-couple-decor-wax-candle-reds",
+        "sku": "RUH-62-DEC-REDS",
+        "name": "Deep Red Silk",
+        "price": 349,
+        "mrp": 349,
+        "stock": 25,
+        "imageUrl": "/images/floral/couple-red.webp"
       }
     ],
     "rating": 4.9,
     "reviewCount": 23,
     "sortOrder": 62,
     "createdAt": "2026-12-02T18:05:00.000Z"
+  },
+  {
+    "id": "prod-ruh-63",
+    "title": "Bubble Big Candle",
+    "name": "Bubble Big Candle",
+    "slug": "bubble-big-candle",
+    "subtitle": "Floral Candles · 100% Pure Soy Wax",
+    "description": "Hand-poured in small batches using 100% pure soy wax, the Bubble Big Candle features a sculptural 3×3×3 bubble cube silhouette that elevates coffee tables, bookshelves, and bedside vignettes. Available in seven curated pastel and jewel shades.",
+    "burnTime": "25-40 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Place on a heat-safe tray or coaster before burning. Keep out of drafts.",
+    "shippingDetails": "Safely packed in sustainable honeycomb paper. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 249,
+    "salePrice": 249,
+    "baseMrp": 249,
+    "price": 249,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-63-FLO",
+    "stock": 25,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Indian Home Decor",
+      "Floral Candles",
+      "Bubble Candle",
+      "Sculptural"
+    ],
+    "weightInGrams": 220,
+    "dimensions": "2.5 x 2.5 x 2.5 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": true,
+    "isNewArrival": true,
+    "categoryId": "cat-1",
+    "categoryName": "Floral Candles",
+    "categorySlug": "floral-candles",
+    "images": [
+      {
+        "id": "img-bubble-big-candle-1",
+        "url": "/images/floral/bubble-big-ivory.webp",
+        "altText": "Bubble Big Candle - Ivory White",
+        "isPrimary": true,
+        "sortOrder": 1
+      },
+      {
+        "id": "img-bubble-big-candle-2",
+        "url": "/images/floral/bubble-big-pink-lit.webp",
+        "altText": "Bubble Big Candle - Blush Pink (Lit)",
+        "isPrimary": false,
+        "sortOrder": 2
+      },
+      {
+        "id": "img-bubble-big-candle-3",
+        "url": "/images/floral/bubble-big-pink.webp",
+        "altText": "Bubble Big Candle - Rose Pink",
+        "isPrimary": false,
+        "sortOrder": 3
+      },
+      {
+        "id": "img-bubble-big-candle-4",
+        "url": "/images/floral/bubble-big-lilac.webp",
+        "altText": "Bubble Big Candle - Lilac",
+        "isPrimary": false,
+        "sortOrder": 4
+      },
+      {
+        "id": "img-bubble-big-candle-5",
+        "url": "/images/floral/bubble-big-lavender.webp",
+        "altText": "Bubble Big Candle - Pastel Lavender",
+        "isPrimary": false,
+        "sortOrder": 5
+      },
+      {
+        "id": "img-bubble-big-candle-6",
+        "url": "/images/floral/bubble-big-blue.webp",
+        "altText": "Bubble Big Candle - Royal Blue",
+        "isPrimary": false,
+        "sortOrder": 6
+      },
+      {
+        "id": "img-bubble-big-candle-7",
+        "url": "/images/floral/bubble-big-yellow.webp",
+        "altText": "Bubble Big Candle - Butter Yellow",
+        "isPrimary": false,
+        "sortOrder": 7
+      },
+      {
+        "id": "img-bubble-big-candle-extra-1",
+        "url": "/images/floral/bubble-big-collage.webp",
+        "altText": "Bubble Big Candle - Assorted Color Palette",
+        "isPrimary": false,
+        "sortOrder": 8
+      }
+    ],
+    "gallery": [
+      "/images/floral/bubble-big-pink-lit.webp",
+      "/images/floral/bubble-big-pink.webp",
+      "/images/floral/bubble-big-lilac.webp",
+      "/images/floral/bubble-big-lavender.webp",
+      "/images/floral/bubble-big-blue.webp",
+      "/images/floral/bubble-big-yellow.webp",
+      "/images/floral/bubble-big-collage.webp"
+    ],
+    "variants": [
+      {
+        "id": "var-bubble-big-candle-ivr",
+        "sku": "RUH-63-FLO-IVR",
+        "name": "Ivory White",
+        "price": 249,
+        "mrp": 249,
+        "stock": 25,
+        "imageUrl": "/images/floral/bubble-big-ivory.webp"
+      },
+      {
+        "id": "var-bubble-big-candle-pnk",
+        "sku": "RUH-63-FLO-PNK",
+        "name": "Blush Pink (Lit)",
+        "price": 249,
+        "mrp": 249,
+        "stock": 25,
+        "imageUrl": "/images/floral/bubble-big-pink-lit.webp"
+      },
+      {
+        "id": "var-bubble-big-candle-rse",
+        "sku": "RUH-63-FLO-RSE",
+        "name": "Rose Pink",
+        "price": 249,
+        "mrp": 249,
+        "stock": 25,
+        "imageUrl": "/images/floral/bubble-big-pink.webp"
+      },
+      {
+        "id": "var-bubble-big-candle-llc",
+        "sku": "RUH-63-FLO-LLC",
+        "name": "Lilac",
+        "price": 249,
+        "mrp": 249,
+        "stock": 25,
+        "imageUrl": "/images/floral/bubble-big-lilac.webp"
+      },
+      {
+        "id": "var-bubble-big-candle-lav",
+        "sku": "RUH-63-FLO-LAV",
+        "name": "Pastel Lavender",
+        "price": 249,
+        "mrp": 249,
+        "stock": 25,
+        "imageUrl": "/images/floral/bubble-big-lavender.webp"
+      },
+      {
+        "id": "var-bubble-big-candle-blu",
+        "sku": "RUH-63-FLO-BLU",
+        "name": "Royal Blue",
+        "price": 249,
+        "mrp": 249,
+        "stock": 25,
+        "imageUrl": "/images/floral/bubble-big-blue.webp"
+      },
+      {
+        "id": "var-bubble-big-candle-ylw",
+        "sku": "RUH-63-FLO-YLW",
+        "name": "Butter Yellow",
+        "price": 249,
+        "mrp": 249,
+        "stock": 25,
+        "imageUrl": "/images/floral/bubble-big-yellow.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 18,
+    "sortOrder": 63,
+    "createdAt": "2026-12-10T16:00:00.000Z"
+  },
+  {
+    "id": "prod-ruh-64",
+    "title": "Daisy Floating Candles (Set of 6)",
+    "name": "Daisy Floating Candles (Set of 6)",
+    "slug": "daisy-floating-candles-set-of-6",
+    "subtitle": "Floral Candles · 100% Pure Soy Wax",
+    "description": "Delicate hand-poured soy wax daisy blossoms crafted to float effortlessly in water bowls, glass centerpieces, and festive urli arrangements. Set of 6 assorted joyful colors packed neatly in a gift-ready box.",
+    "burnTime": "12-18 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Place on a heat-safe tray or coaster before burning. Keep out of drafts.",
+    "shippingDetails": "Safely packed in sustainable honeycomb paper. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 199,
+    "salePrice": 199,
+    "baseMrp": 199,
+    "price": 199,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-64-FLO",
+    "stock": 25,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Indian Home Decor",
+      "Floral Candles",
+      "Daisy",
+      "Floating Candle",
+      "Set of 6"
+    ],
+    "weightInGrams": 180,
+    "dimensions": "1.8 x 1.8 x 0.9 inches each",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": false,
+    "isNewArrival": true,
+    "categoryId": "cat-1",
+    "categoryName": "Floral Candles",
+    "categorySlug": "floral-candles",
+    "images": [
+      {
+        "id": "img-daisy-floating-candles-set-of-6-1",
+        "url": "/images/floral/daisy-floating-bowl.webp",
+        "altText": "Daisy Floating Candles (Set of 6) - Floating Bowl View (Set of 6)",
+        "isPrimary": true,
+        "sortOrder": 1
+      },
+      {
+        "id": "img-daisy-floating-candles-set-of-6-2",
+        "url": "/images/floral/daisy-floating-boxed.webp",
+        "altText": "Daisy Floating Candles (Set of 6) - Gift Boxed (Set of 6)",
+        "isPrimary": false,
+        "sortOrder": 2
+      }
+    ],
+    "gallery": [
+      "/images/floral/daisy-floating-boxed.webp"
+    ],
+    "variants": [
+      {
+        "id": "var-daisy-floating-candles-set-of-6-bwl",
+        "sku": "RUH-64-FLO-BWL",
+        "name": "Floating Bowl View (Set of 6)",
+        "price": 199,
+        "mrp": 199,
+        "stock": 25,
+        "imageUrl": "/images/floral/daisy-floating-bowl.webp"
+      },
+      {
+        "id": "var-daisy-floating-candles-set-of-6-box",
+        "sku": "RUH-64-FLO-BOX",
+        "name": "Gift Boxed (Set of 6)",
+        "price": 199,
+        "mrp": 199,
+        "stock": 25,
+        "imageUrl": "/images/floral/daisy-floating-boxed.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 18,
+    "sortOrder": 64,
+    "createdAt": "2026-12-10T16:00:00.000Z"
+  },
+  {
+    "id": "prod-ruh-65",
+    "title": "Heart Candle (Set of 3)",
+    "name": "Heart Candle (Set of 3)",
+    "slug": "heart-candle-set-of-3",
+    "subtitle": "Floral Candles · 100% Pure Soy Wax",
+    "description": "Artisanal knit-textured heart candles poured in 100% pure soy wax and presented in a crisp keepsake box of three. Choose between our Classic Red, Blush & Ivory set or our Pastel Marigold, Dusty Blue & Sage trio.",
+    "burnTime": "25-40 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Place on a heat-safe tray or coaster before burning. Keep out of drafts.",
+    "shippingDetails": "Safely packed in sustainable honeycomb paper. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 249,
+    "salePrice": 249,
+    "baseMrp": 249,
+    "price": 249,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-65-FLO",
+    "stock": 25,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Indian Home Decor",
+      "Floral Candles",
+      "Heart Candle",
+      "Set of 3",
+      "Gifting"
+    ],
+    "weightInGrams": 210,
+    "dimensions": "2.2 x 2.0 x 1.5 inches each",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": false,
+    "isNewArrival": true,
+    "categoryId": "cat-1",
+    "categoryName": "Floral Candles",
+    "categorySlug": "floral-candles",
+    "images": [
+      {
+        "id": "img-heart-candle-set-of-3-1",
+        "url": "/images/floral/heart-set3-classic.webp",
+        "altText": "Heart Candle (Set of 3) - Classic (Red, Blush & Cream)",
+        "isPrimary": true,
+        "sortOrder": 1
+      },
+      {
+        "id": "img-heart-candle-set-of-3-2",
+        "url": "/images/floral/heart-set3-pastel.webp",
+        "altText": "Heart Candle (Set of 3) - Pastel (Marigold, Blue & Sage)",
+        "isPrimary": false,
+        "sortOrder": 2
+      }
+    ],
+    "gallery": [
+      "/images/floral/heart-set3-pastel.webp"
+    ],
+    "variants": [
+      {
+        "id": "var-heart-candle-set-of-3-cls",
+        "sku": "RUH-65-FLO-CLS",
+        "name": "Classic (Red, Blush & Cream)",
+        "price": 249,
+        "mrp": 249,
+        "stock": 25,
+        "imageUrl": "/images/floral/heart-set3-classic.webp"
+      },
+      {
+        "id": "var-heart-candle-set-of-3-pst",
+        "sku": "RUH-65-FLO-PST",
+        "name": "Pastel (Marigold, Blue & Sage)",
+        "price": 249,
+        "mrp": 249,
+        "stock": 25,
+        "imageUrl": "/images/floral/heart-set3-pastel.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 18,
+    "sortOrder": 65,
+    "createdAt": "2026-12-10T16:00:00.000Z"
+  },
+  {
+    "id": "prod-ruh-66",
+    "title": "Heart Rose Candle (Set of 3)",
+    "name": "Heart Rose Candle (Set of 3)",
+    "slug": "heart-rose-candle-set-of-3",
+    "subtitle": "Floral Candles · 100% Pure Soy Wax",
+    "description": "Intricately sculpted heart-shaped rose bouquet candles hand-poured with pure botanical soy wax. Packaged as a curated set of three in your choice of Bubblegum Pink, Deep Red, Cobalt Blue, Sunny Yellow, or Pastel Tray Trio.",
+    "burnTime": "25-40 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Place on a heat-safe tray or coaster before burning. Keep out of drafts.",
+    "shippingDetails": "Safely packed in sustainable honeycomb paper. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 249,
+    "salePrice": 249,
+    "baseMrp": 249,
+    "price": 249,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-66-FLO",
+    "stock": 25,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Indian Home Decor",
+      "Floral Candles",
+      "Heart Rose",
+      "Set of 3",
+      "Romantic"
+    ],
+    "weightInGrams": 240,
+    "dimensions": "2.4 x 2.4 x 1.6 inches each",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": false,
+    "isNewArrival": true,
+    "categoryId": "cat-1",
+    "categoryName": "Floral Candles",
+    "categorySlug": "floral-candles",
+    "images": [
+      {
+        "id": "img-heart-rose-candle-set-of-3-1",
+        "url": "/images/floral/heart-rose-set3-pink.webp",
+        "altText": "Heart Rose Candle (Set of 3) - Bubblegum Pink (Set of 3)",
+        "isPrimary": true,
+        "sortOrder": 1
+      },
+      {
+        "id": "img-heart-rose-candle-set-of-3-2",
+        "url": "/images/floral/heart-rose-set3-red.webp",
+        "altText": "Heart Rose Candle (Set of 3) - Deep Red (Set of 3)",
+        "isPrimary": false,
+        "sortOrder": 2
+      },
+      {
+        "id": "img-heart-rose-candle-set-of-3-3",
+        "url": "/images/floral/heart-rose-set3-blue.webp",
+        "altText": "Heart Rose Candle (Set of 3) - Cobalt Blue (Set of 3)",
+        "isPrimary": false,
+        "sortOrder": 3
+      },
+      {
+        "id": "img-heart-rose-candle-set-of-3-4",
+        "url": "/images/floral/heart-rose-set3-yellow.webp",
+        "altText": "Heart Rose Candle (Set of 3) - Sunny Yellow (Set of 3)",
+        "isPrimary": false,
+        "sortOrder": 4
+      },
+      {
+        "id": "img-heart-rose-candle-set-of-3-5",
+        "url": "/images/floral/heart-rose-set3-tray.webp",
+        "altText": "Heart Rose Candle (Set of 3) - Pastel Ivory, Dusty Rose & Magenta Trio",
+        "isPrimary": false,
+        "sortOrder": 5
+      }
+    ],
+    "gallery": [
+      "/images/floral/heart-rose-set3-red.webp",
+      "/images/floral/heart-rose-set3-blue.webp",
+      "/images/floral/heart-rose-set3-yellow.webp",
+      "/images/floral/heart-rose-set3-tray.webp"
+    ],
+    "variants": [
+      {
+        "id": "var-heart-rose-candle-set-of-3-pnk",
+        "sku": "RUH-66-FLO-PNK",
+        "name": "Bubblegum Pink (Set of 3)",
+        "price": 249,
+        "mrp": 249,
+        "stock": 25,
+        "imageUrl": "/images/floral/heart-rose-set3-pink.webp"
+      },
+      {
+        "id": "var-heart-rose-candle-set-of-3-red",
+        "sku": "RUH-66-FLO-RED",
+        "name": "Deep Red (Set of 3)",
+        "price": 249,
+        "mrp": 249,
+        "stock": 25,
+        "imageUrl": "/images/floral/heart-rose-set3-red.webp"
+      },
+      {
+        "id": "var-heart-rose-candle-set-of-3-blu",
+        "sku": "RUH-66-FLO-BLU",
+        "name": "Cobalt Blue (Set of 3)",
+        "price": 249,
+        "mrp": 249,
+        "stock": 25,
+        "imageUrl": "/images/floral/heart-rose-set3-blue.webp"
+      },
+      {
+        "id": "var-heart-rose-candle-set-of-3-ylw",
+        "sku": "RUH-66-FLO-YLW",
+        "name": "Sunny Yellow (Set of 3)",
+        "price": 249,
+        "mrp": 249,
+        "stock": 25,
+        "imageUrl": "/images/floral/heart-rose-set3-yellow.webp"
+      },
+      {
+        "id": "var-heart-rose-candle-set-of-3-try",
+        "sku": "RUH-66-FLO-TRY",
+        "name": "Pastel Ivory, Dusty Rose & Magenta Trio",
+        "price": 249,
+        "mrp": 249,
+        "stock": 25,
+        "imageUrl": "/images/floral/heart-rose-set3-tray.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 18,
+    "sortOrder": 66,
+    "createdAt": "2026-12-10T16:00:00.000Z"
+  },
+  {
+    "id": "prod-ruh-67",
+    "title": "Heart Rose Candles (Set of 4)",
+    "name": "Heart Rose Candles (Set of 4)",
+    "slug": "heart-rose-candles-set-of-4",
+    "subtitle": "Floral Candles · 100% Pure Soy Wax",
+    "description": "A romantic keepsake box of four sculpted heart-rose candles (two Soft Blush Pink and two Creamy Ivory White) hand-poured in 100% natural soy wax with clean-burning cotton wicks.",
+    "burnTime": "25-40 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Place on a heat-safe tray or coaster before burning. Keep out of drafts.",
+    "shippingDetails": "Safely packed in sustainable honeycomb paper. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 299,
+    "salePrice": 299,
+    "baseMrp": 299,
+    "price": 299,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-67-FLO",
+    "stock": 25,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Indian Home Decor",
+      "Floral Candles",
+      "Heart Rose",
+      "Set of 4",
+      "Gift Box"
+    ],
+    "weightInGrams": 300,
+    "dimensions": "2.4 x 2.4 x 1.6 inches each",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": false,
+    "isNewArrival": true,
+    "categoryId": "cat-1",
+    "categoryName": "Floral Candles",
+    "categorySlug": "floral-candles",
+    "images": [
+      {
+        "id": "img-heart-rose-candles-set-of-4-1",
+        "url": "/images/floral/heart-rose-set4.webp",
+        "altText": "Heart Rose Candles (Set of 4) - Soft Pink & Ivory White (Set of 4)",
+        "isPrimary": true,
+        "sortOrder": 1
+      }
+    ],
+    "gallery": [],
+    "variants": [
+      {
+        "id": "var-heart-rose-candles-set-of-4-pnki",
+        "sku": "RUH-67-FLO-PNKI",
+        "name": "Soft Pink & Ivory White (Set of 4)",
+        "price": 299,
+        "mrp": 299,
+        "stock": 25,
+        "imageUrl": "/images/floral/heart-rose-set4.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 18,
+    "sortOrder": 67,
+    "createdAt": "2026-12-10T16:00:00.000Z"
+  },
+  {
+    "id": "prod-ruh-68",
+    "title": "Lotus Candle (Set of 3)",
+    "name": "Lotus Candle (Set of 3)",
+    "slug": "lotus-candle-set-of-3",
+    "subtitle": "Floral Candles · 100% Pure Soy Wax",
+    "description": "Layered multi-petal lotus bloom candles crafted in pure soy wax, radiating calm serenity and warm glow for table centerpieces, meditation corners, and festive decor.",
+    "burnTime": "25-40 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Place on a heat-safe tray or coaster before burning. Keep out of drafts.",
+    "shippingDetails": "Safely packed in sustainable honeycomb paper. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 249,
+    "salePrice": 249,
+    "baseMrp": 249,
+    "price": 249,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-68-FLO",
+    "stock": 25,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Indian Home Decor",
+      "Floral Candles",
+      "Lotus Candle",
+      "Set of 3"
+    ],
+    "weightInGrams": 240,
+    "dimensions": "2.8 x 2.8 x 1.8 inches each",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": false,
+    "isNewArrival": true,
+    "categoryId": "cat-1",
+    "categoryName": "Floral Candles",
+    "categorySlug": "floral-candles",
+    "images": [
+      {
+        "id": "img-lotus-candle-set-of-3-1",
+        "url": "/images/floral/lotus-set3-trio.webp",
+        "altText": "Lotus Candle (Set of 3) - Sunny Yellow, Cobalt Blue & Hot Pink",
+        "isPrimary": true,
+        "sortOrder": 1
+      }
+    ],
+    "gallery": [],
+    "variants": [
+      {
+        "id": "var-lotus-candle-set-of-3-tri",
+        "sku": "RUH-68-FLO-TRI",
+        "name": "Sunny Yellow, Cobalt Blue & Hot Pink",
+        "price": 249,
+        "mrp": 249,
+        "stock": 25,
+        "imageUrl": "/images/floral/lotus-set3-trio.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 18,
+    "sortOrder": 68,
+    "createdAt": "2026-12-10T16:00:00.000Z"
+  },
+  {
+    "id": "prod-ruh-69",
+    "title": "Rose Candle (Set of 3)",
+    "name": "Rose Candle (Set of 3)",
+    "slug": "rose-candle-set-of-3",
+    "subtitle": "Floral Candles · 100% Pure Soy Wax",
+    "description": "Full-petal sculpted rose blossom candles hand-poured with 100% pure soy wax. Choose our Classic Red, Pink & Yellow trio, All-Red, All-Yellow, or Vibrant Purple, Coral & Yellow edition.",
+    "burnTime": "25-40 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Place on a heat-safe tray or coaster before burning. Keep out of drafts.",
+    "shippingDetails": "Safely packed in sustainable honeycomb paper. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 249,
+    "salePrice": 249,
+    "baseMrp": 249,
+    "price": 249,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-69-FLO",
+    "stock": 25,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Indian Home Decor",
+      "Floral Candles",
+      "Rose Candle",
+      "Set of 3"
+    ],
+    "weightInGrams": 240,
+    "dimensions": "2.5 x 2.5 x 2.0 inches each",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": false,
+    "isNewArrival": true,
+    "categoryId": "cat-1",
+    "categoryName": "Floral Candles",
+    "categorySlug": "floral-candles",
+    "images": [
+      {
+        "id": "img-rose-candle-set-of-3-1",
+        "url": "/images/floral/rose-set3-classic-trio.webp",
+        "altText": "Rose Candle (Set of 3) - Classic Trio (Red, Pink & Yellow)",
+        "isPrimary": true,
+        "sortOrder": 1
+      },
+      {
+        "id": "img-rose-candle-set-of-3-2",
+        "url": "/images/floral/rose-set3-red.webp",
+        "altText": "Rose Candle (Set of 3) - Crimson Red (Set of 3)",
+        "isPrimary": false,
+        "sortOrder": 2
+      },
+      {
+        "id": "img-rose-candle-set-of-3-3",
+        "url": "/images/floral/rose-set3-yellow.webp",
+        "altText": "Rose Candle (Set of 3) - Sunny Yellow (Set of 3)",
+        "isPrimary": false,
+        "sortOrder": 3
+      },
+      {
+        "id": "img-rose-candle-set-of-3-4",
+        "url": "/images/floral/rose-set3-vibrant-trio.webp",
+        "altText": "Rose Candle (Set of 3) - Vibrant Trio (Purple, Coral & Yellow)",
+        "isPrimary": false,
+        "sortOrder": 4
+      }
+    ],
+    "gallery": [
+      "/images/floral/rose-set3-red.webp",
+      "/images/floral/rose-set3-yellow.webp",
+      "/images/floral/rose-set3-vibrant-trio.webp"
+    ],
+    "variants": [
+      {
+        "id": "var-rose-candle-set-of-3-cls",
+        "sku": "RUH-69-FLO-CLS",
+        "name": "Classic Trio (Red, Pink & Yellow)",
+        "price": 249,
+        "mrp": 249,
+        "stock": 25,
+        "imageUrl": "/images/floral/rose-set3-classic-trio.webp"
+      },
+      {
+        "id": "var-rose-candle-set-of-3-red",
+        "sku": "RUH-69-FLO-RED",
+        "name": "Crimson Red (Set of 3)",
+        "price": 249,
+        "mrp": 249,
+        "stock": 25,
+        "imageUrl": "/images/floral/rose-set3-red.webp"
+      },
+      {
+        "id": "var-rose-candle-set-of-3-ylw",
+        "sku": "RUH-69-FLO-YLW",
+        "name": "Sunny Yellow (Set of 3)",
+        "price": 249,
+        "mrp": 249,
+        "stock": 25,
+        "imageUrl": "/images/floral/rose-set3-yellow.webp"
+      },
+      {
+        "id": "var-rose-candle-set-of-3-vbr",
+        "sku": "RUH-69-FLO-VBR",
+        "name": "Vibrant Trio (Purple, Coral & Yellow)",
+        "price": 249,
+        "mrp": 249,
+        "stock": 25,
+        "imageUrl": "/images/floral/rose-set3-vibrant-trio.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 18,
+    "sortOrder": 69,
+    "createdAt": "2026-12-10T16:00:00.000Z"
+  },
+  {
+    "id": "prod-ruh-70",
+    "title": "Seashell Candle",
+    "name": "Seashell Candle",
+    "slug": "seashell-candle",
+    "subtitle": "Floral Candles · 100% Pure Soy Wax",
+    "description": "Coastal-inspired sculptural scallop seashell candle poured in 100% pure soy wax. Minimalist, serene, and crafted to bring beachside warmth in Ivory White, Sage Green, or Sky Blue.",
+    "burnTime": "20-30 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Place on a heat-safe tray or coaster before burning. Keep out of drafts.",
+    "shippingDetails": "Safely packed in sustainable honeycomb paper. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 199,
+    "salePrice": 199,
+    "baseMrp": 199,
+    "price": 199,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-70-FLO",
+    "stock": 25,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Indian Home Decor",
+      "Floral Candles",
+      "Seashell",
+      "Coastal Decor"
+    ],
+    "weightInGrams": 170,
+    "dimensions": "3.2 x 2.8 x 2.4 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": false,
+    "isNewArrival": true,
+    "categoryId": "cat-1",
+    "categoryName": "Floral Candles",
+    "categorySlug": "floral-candles",
+    "images": [
+      {
+        "id": "img-seashell-candle-1",
+        "url": "/images/floral/seashell-ivory.webp",
+        "altText": "Seashell Candle - Ivory White",
+        "isPrimary": true,
+        "sortOrder": 1
+      },
+      {
+        "id": "img-seashell-candle-2",
+        "url": "/images/floral/seashell-sage.webp",
+        "altText": "Seashell Candle - Sage Green",
+        "isPrimary": false,
+        "sortOrder": 2
+      },
+      {
+        "id": "img-seashell-candle-3",
+        "url": "/images/floral/seashell-blue.webp",
+        "altText": "Seashell Candle - Sky Blue",
+        "isPrimary": false,
+        "sortOrder": 3
+      }
+    ],
+    "gallery": [
+      "/images/floral/seashell-sage.webp",
+      "/images/floral/seashell-blue.webp"
+    ],
+    "variants": [
+      {
+        "id": "var-seashell-candle-ivr",
+        "sku": "RUH-70-FLO-IVR",
+        "name": "Ivory White",
+        "price": 199,
+        "mrp": 199,
+        "stock": 25,
+        "imageUrl": "/images/floral/seashell-ivory.webp"
+      },
+      {
+        "id": "var-seashell-candle-sge",
+        "sku": "RUH-70-FLO-SGE",
+        "name": "Sage Green",
+        "price": 199,
+        "mrp": 199,
+        "stock": 25,
+        "imageUrl": "/images/floral/seashell-sage.webp"
+      },
+      {
+        "id": "var-seashell-candle-blu",
+        "sku": "RUH-70-FLO-BLU",
+        "name": "Sky Blue",
+        "price": 199,
+        "mrp": 199,
+        "stock": 25,
+        "imageUrl": "/images/floral/seashell-blue.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 18,
+    "sortOrder": 70,
+    "createdAt": "2026-12-10T16:00:00.000Z"
+  },
+  {
+    "id": "prod-ruh-71",
+    "title": "Seashell Candle (Set of 2)",
+    "name": "Seashell Candle (Set of 2)",
+    "slug": "seashell-candle-set-of-2",
+    "subtitle": "Floral Candles · 100% Pure Soy Wax",
+    "description": "A harmonious duo of ribbed seashell soy wax candles paired in complementary pastel and vibrant hues. Available in Red & Blush Pink or Lilac Lavender & Butter Yellow.",
+    "burnTime": "25-35 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Place on a heat-safe tray or coaster before burning. Keep out of drafts.",
+    "shippingDetails": "Safely packed in sustainable honeycomb paper. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 299,
+    "salePrice": 299,
+    "baseMrp": 299,
+    "price": 299,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-71-FLO",
+    "stock": 25,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Indian Home Decor",
+      "Floral Candles",
+      "Seashell",
+      "Set of 2"
+    ],
+    "weightInGrams": 320,
+    "dimensions": "3.2 x 2.8 x 2.4 inches each",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": false,
+    "isNewArrival": true,
+    "categoryId": "cat-1",
+    "categoryName": "Floral Candles",
+    "categorySlug": "floral-candles",
+    "images": [
+      {
+        "id": "img-seashell-candle-set-of-2-1",
+        "url": "/images/floral/seashell-set2-red-pink.webp",
+        "altText": "Seashell Candle (Set of 2) - Red & Blush Pink (Set of 2)",
+        "isPrimary": true,
+        "sortOrder": 1
+      },
+      {
+        "id": "img-seashell-candle-set-of-2-2",
+        "url": "/images/floral/seashell-set2-lilac-yellow.webp",
+        "altText": "Seashell Candle (Set of 2) - Lilac & Butter Yellow (Set of 2)",
+        "isPrimary": false,
+        "sortOrder": 2
+      }
+    ],
+    "gallery": [
+      "/images/floral/seashell-set2-lilac-yellow.webp"
+    ],
+    "variants": [
+      {
+        "id": "var-seashell-candle-set-of-2-rpk",
+        "sku": "RUH-71-FLO-RPK",
+        "name": "Red & Blush Pink (Set of 2)",
+        "price": 299,
+        "mrp": 299,
+        "stock": 25,
+        "imageUrl": "/images/floral/seashell-set2-red-pink.webp"
+      },
+      {
+        "id": "var-seashell-candle-set-of-2-lyl",
+        "sku": "RUH-71-FLO-LYL",
+        "name": "Lilac & Butter Yellow (Set of 2)",
+        "price": 299,
+        "mrp": 299,
+        "stock": 25,
+        "imageUrl": "/images/floral/seashell-set2-lilac-yellow.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 18,
+    "sortOrder": 71,
+    "createdAt": "2026-12-10T16:00:00.000Z"
+  },
+  {
+    "id": "prod-ruh-72",
+    "title": "Teddy Rose Candle",
+    "name": "Teddy Rose Candle",
+    "slug": "teddy-rose-candle",
+    "subtitle": "Floral Candles · 100% Pure Soy Wax",
+    "description": "Adorable keepsake teddy bear sculpted entirely from miniature soy wax roses, cradling a heart. A charming gift for birthdays, anniversaries, and Valentine's celebrations.",
+    "burnTime": "25-40 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Place on a heat-safe tray or coaster before burning. Keep out of drafts.",
+    "shippingDetails": "Safely packed in sustainable honeycomb paper. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 299,
+    "salePrice": 299,
+    "baseMrp": 299,
+    "price": 299,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-72-FLO",
+    "stock": 25,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Indian Home Decor",
+      "Floral Candles",
+      "Teddy Candle",
+      "Rose Bear",
+      "Gifting"
+    ],
+    "weightInGrams": 260,
+    "dimensions": "3.2 x 3.0 x 4.2 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": false,
+    "isNewArrival": true,
+    "categoryId": "cat-1",
+    "categoryName": "Floral Candles",
+    "categorySlug": "floral-candles",
+    "images": [
+      {
+        "id": "img-teddy-rose-candle-1",
+        "url": "/images/floral/teddy-pink.webp",
+        "altText": "Teddy Rose Candle - Hot Pink",
+        "isPrimary": true,
+        "sortOrder": 1
+      }
+    ],
+    "gallery": [],
+    "variants": [
+      {
+        "id": "var-teddy-rose-candle-pnk",
+        "sku": "RUH-72-FLO-PNK",
+        "name": "Hot Pink",
+        "price": 299,
+        "mrp": 299,
+        "stock": 25,
+        "imageUrl": "/images/floral/teddy-pink.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 18,
+    "sortOrder": 72,
+    "createdAt": "2026-12-10T16:00:00.000Z"
+  },
+  {
+    "id": "prod-ruh-73",
+    "title": "Twisted Swirl Candle",
+    "name": "Twisted Swirl Candle",
+    "slug": "twisted-swirl-candle",
+    "subtitle": "Floral Candles · 100% Pure Soy Wax",
+    "description": "Modern architectural ribbed swirl pillar candle hand-poured in 100% natural soy wax. Designed as a statement accent in Butter Yellow, Blush Pink, Pastel Lilac, Deep Purple, or Sky Blue.",
+    "burnTime": "30-45 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Place on a heat-safe tray or coaster before burning. Keep out of drafts.",
+    "shippingDetails": "Safely packed in sustainable honeycomb paper. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 249,
+    "salePrice": 249,
+    "baseMrp": 249,
+    "price": 249,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-73-FLO",
+    "stock": 25,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Indian Home Decor",
+      "Floral Candles",
+      "Swirl Pillar",
+      "Ribbed Candle"
+    ],
+    "weightInGrams": 230,
+    "dimensions": "2.8 x 2.8 x 4.0 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": true,
+    "isNewArrival": true,
+    "categoryId": "cat-1",
+    "categoryName": "Floral Candles",
+    "categorySlug": "floral-candles",
+    "images": [
+      {
+        "id": "img-twisted-swirl-candle-1",
+        "url": "/images/floral/twisted-swirl-yellow.webp",
+        "altText": "Twisted Swirl Candle - Butter Yellow",
+        "isPrimary": true,
+        "sortOrder": 1
+      },
+      {
+        "id": "img-twisted-swirl-candle-2",
+        "url": "/images/floral/twisted-swirl-pink.webp",
+        "altText": "Twisted Swirl Candle - Blush Pink",
+        "isPrimary": false,
+        "sortOrder": 2
+      },
+      {
+        "id": "img-twisted-swirl-candle-3",
+        "url": "/images/floral/twisted-swirl-lilac.webp",
+        "altText": "Twisted Swirl Candle - Pastel Lilac",
+        "isPrimary": false,
+        "sortOrder": 3
+      },
+      {
+        "id": "img-twisted-swirl-candle-4",
+        "url": "/images/floral/twisted-swirl-purple.webp",
+        "altText": "Twisted Swirl Candle - Deep Royal Purple",
+        "isPrimary": false,
+        "sortOrder": 4
+      },
+      {
+        "id": "img-twisted-swirl-candle-5",
+        "url": "/images/floral/twisted-swirl-blue.webp",
+        "altText": "Twisted Swirl Candle - Sky Blue",
+        "isPrimary": false,
+        "sortOrder": 5
+      },
+      {
+        "id": "img-twisted-swirl-candle-extra-1",
+        "url": "/images/floral/twisted-swirl-grid.webp",
+        "altText": "Twisted Swirl Candle - 6 Color Palette",
+        "isPrimary": false,
+        "sortOrder": 6
+      }
+    ],
+    "gallery": [
+      "/images/floral/twisted-swirl-pink.webp",
+      "/images/floral/twisted-swirl-lilac.webp",
+      "/images/floral/twisted-swirl-purple.webp",
+      "/images/floral/twisted-swirl-blue.webp",
+      "/images/floral/twisted-swirl-grid.webp"
+    ],
+    "variants": [
+      {
+        "id": "var-twisted-swirl-candle-ylw",
+        "sku": "RUH-73-FLO-YLW",
+        "name": "Butter Yellow",
+        "price": 249,
+        "mrp": 249,
+        "stock": 25,
+        "imageUrl": "/images/floral/twisted-swirl-yellow.webp"
+      },
+      {
+        "id": "var-twisted-swirl-candle-pnk",
+        "sku": "RUH-73-FLO-PNK",
+        "name": "Blush Pink",
+        "price": 249,
+        "mrp": 249,
+        "stock": 25,
+        "imageUrl": "/images/floral/twisted-swirl-pink.webp"
+      },
+      {
+        "id": "var-twisted-swirl-candle-llc",
+        "sku": "RUH-73-FLO-LLC",
+        "name": "Pastel Lilac",
+        "price": 249,
+        "mrp": 249,
+        "stock": 25,
+        "imageUrl": "/images/floral/twisted-swirl-lilac.webp"
+      },
+      {
+        "id": "var-twisted-swirl-candle-prp",
+        "sku": "RUH-73-FLO-PRP",
+        "name": "Deep Royal Purple",
+        "price": 249,
+        "mrp": 249,
+        "stock": 25,
+        "imageUrl": "/images/floral/twisted-swirl-purple.webp"
+      },
+      {
+        "id": "var-twisted-swirl-candle-blu",
+        "sku": "RUH-73-FLO-BLU",
+        "name": "Sky Blue",
+        "price": 249,
+        "mrp": 249,
+        "stock": 25,
+        "imageUrl": "/images/floral/twisted-swirl-blue.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 18,
+    "sortOrder": 73,
+    "createdAt": "2026-12-10T16:00:00.000Z"
+  },
+  {
+    "id": "prod-ruh-74",
+    "title": "Valentine's Day Rose Ball Candle (Set of 3)",
+    "name": "Valentine's Day Rose Ball Candle (Set of 3)",
+    "slug": "valentines-day-rose-ball-candle-set-of-3",
+    "subtitle": "Floral Candles · 100% Pure Soy Wax",
+    "description": "Three richly detailed spherical rose-bouquet candles poured in pure botanical soy wax. Available in three curated color trios for romantic gifting and festive table styling.",
+    "burnTime": "25-40 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Place on a heat-safe tray or coaster before burning. Keep out of drafts.",
+    "shippingDetails": "Safely packed in sustainable honeycomb paper. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 299,
+    "salePrice": 299,
+    "baseMrp": 299,
+    "price": 299,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-74-FLO",
+    "stock": 25,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Indian Home Decor",
+      "Floral Candles",
+      "Rose Ball",
+      "Set of 3",
+      "Gifting"
+    ],
+    "weightInGrams": 270,
+    "dimensions": "2.6 x 2.6 x 2.6 inches each",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": false,
+    "isNewArrival": true,
+    "categoryId": "cat-1",
+    "categoryName": "Floral Candles",
+    "categorySlug": "floral-candles",
+    "images": [
+      {
+        "id": "img-valentines-day-rose-ball-candle-set-of-3-1",
+        "url": "/images/floral/valentines-set3-red-pink-white.webp",
+        "altText": "Valentine's Day Rose Ball Candle (Set of 3) - Red, Blush Pink & Ivory White",
+        "isPrimary": true,
+        "sortOrder": 1
+      },
+      {
+        "id": "img-valentines-day-rose-ball-candle-set-of-3-2",
+        "url": "/images/floral/valentines-set3-green-coral-lavender.webp",
+        "altText": "Valentine's Day Rose Ball Candle (Set of 3) - Forest Green, Coral & Lavender",
+        "isPrimary": false,
+        "sortOrder": 2
+      },
+      {
+        "id": "img-valentines-day-rose-ball-candle-set-of-3-3",
+        "url": "/images/floral/valentines-set3-yellow-purple-blue.webp",
+        "altText": "Valentine's Day Rose Ball Candle (Set of 3) - Marigold Yellow, Purple & Aqua",
+        "isPrimary": false,
+        "sortOrder": 3
+      }
+    ],
+    "gallery": [
+      "/images/floral/valentines-set3-green-coral-lavender.webp",
+      "/images/floral/valentines-set3-yellow-purple-blue.webp"
+    ],
+    "variants": [
+      {
+        "id": "var-valentines-day-rose-ball-candle-set-of-3-rpw",
+        "sku": "RUH-74-FLO-RPW",
+        "name": "Red, Blush Pink & Ivory White",
+        "price": 299,
+        "mrp": 299,
+        "stock": 25,
+        "imageUrl": "/images/floral/valentines-set3-red-pink-white.webp"
+      },
+      {
+        "id": "var-valentines-day-rose-ball-candle-set-of-3-gcl",
+        "sku": "RUH-74-FLO-GCL",
+        "name": "Forest Green, Coral & Lavender",
+        "price": 299,
+        "mrp": 299,
+        "stock": 25,
+        "imageUrl": "/images/floral/valentines-set3-green-coral-lavender.webp"
+      },
+      {
+        "id": "var-valentines-day-rose-ball-candle-set-of-3-ypb",
+        "sku": "RUH-74-FLO-YPB",
+        "name": "Marigold Yellow, Purple & Aqua",
+        "price": 299,
+        "mrp": 299,
+        "stock": 25,
+        "imageUrl": "/images/floral/valentines-set3-yellow-purple-blue.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 18,
+    "sortOrder": 74,
+    "createdAt": "2026-12-10T16:00:00.000Z"
   }
 ];
 
