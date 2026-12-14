@@ -4117,12 +4117,20 @@ export const PRODUCTS: Product[] = [
         "altText": "Rose Candle (Set of 3) - Vibrant Trio (Purple, Coral & Yellow)",
         "isPrimary": false,
         "sortOrder": 4
+      },
+      {
+        "id": "img-rose-candle-set-of-3-day2-1",
+        "url": "/images/floral/rose-set3-giftbox-pink-ivory.webp",
+        "altText": "Rose Candle (Set of 3) - Gift Boxed (Pink & Ivory Trio)",
+        "isPrimary": false,
+        "sortOrder": 5
       }
     ],
     "gallery": [
       "/images/floral/rose-set3-red.webp",
       "/images/floral/rose-set3-yellow.webp",
-      "/images/floral/rose-set3-vibrant-trio.webp"
+      "/images/floral/rose-set3-vibrant-trio.webp",
+      "/images/floral/rose-set3-giftbox-pink-ivory.webp"
     ],
     "variants": [
       {
@@ -4160,6 +4168,15 @@ export const PRODUCTS: Product[] = [
         "mrp": 249,
         "stock": 25,
         "imageUrl": "/images/floral/rose-set3-vibrant-trio.webp"
+      },
+      {
+        "id": "var-rose-candle-set-of-3-box",
+        "sku": "RUH-69-FLO-BOX",
+        "name": "Gift Boxed (Pink & Ivory Trio)",
+        "price": 249,
+        "mrp": 249,
+        "stock": 25,
+        "imageUrl": "/images/floral/rose-set3-giftbox-pink-ivory.webp"
       }
     ],
     "rating": 4.9,
@@ -4394,9 +4411,34 @@ export const PRODUCTS: Product[] = [
         "altText": "Teddy Rose Candle - Hot Pink",
         "isPrimary": true,
         "sortOrder": 1
+      },
+      {
+        "id": "img-teddy-rose-candle-day2-1",
+        "url": "/images/floral/teddy-blush-pink.webp",
+        "altText": "Teddy Rose Candle - Blush Pink",
+        "isPrimary": false,
+        "sortOrder": 2
+      },
+      {
+        "id": "img-teddy-rose-candle-day2-2",
+        "url": "/images/floral/teddy-ivory.webp",
+        "altText": "Teddy Rose Candle - Ivory White",
+        "isPrimary": false,
+        "sortOrder": 3
+      },
+      {
+        "id": "img-teddy-rose-candle-day2-3",
+        "url": "/images/floral/teddy-red.webp",
+        "altText": "Teddy Rose Candle - Crimson Red",
+        "isPrimary": false,
+        "sortOrder": 4
       }
     ],
-    "gallery": [],
+    "gallery": [
+      "/images/floral/teddy-blush-pink.webp",
+      "/images/floral/teddy-ivory.webp",
+      "/images/floral/teddy-red.webp"
+    ],
     "variants": [
       {
         "id": "var-teddy-rose-candle-pnk",
@@ -4406,6 +4448,33 @@ export const PRODUCTS: Product[] = [
         "mrp": 299,
         "stock": 25,
         "imageUrl": "/images/floral/teddy-pink.webp"
+      },
+      {
+        "id": "var-teddy-rose-candle-bpk",
+        "sku": "RUH-72-FLO-BPK",
+        "name": "Blush Pink",
+        "price": 299,
+        "mrp": 299,
+        "stock": 25,
+        "imageUrl": "/images/floral/teddy-blush-pink.webp"
+      },
+      {
+        "id": "var-teddy-rose-candle-ivr",
+        "sku": "RUH-72-FLO-IVR",
+        "name": "Ivory White",
+        "price": 299,
+        "mrp": 299,
+        "stock": 25,
+        "imageUrl": "/images/floral/teddy-ivory.webp"
+      },
+      {
+        "id": "var-teddy-rose-candle-red",
+        "sku": "RUH-72-FLO-RED",
+        "name": "Crimson Red",
+        "price": 299,
+        "mrp": 299,
+        "stock": 25,
+        "imageUrl": "/images/floral/teddy-red.webp"
       }
     ],
     "rating": 4.9,
@@ -4653,6 +4722,122 @@ export const PRODUCTS: Product[] = [
     "reviewCount": 18,
     "sortOrder": 74,
     "createdAt": "2026-12-10T16:00:00.000Z"
+  },
+  {
+    "id": "prod-ruh-75",
+    "title": "Korean Finger Heart Candle",
+    "name": "Korean Finger Heart Candle",
+    "slug": "korean-finger-heart-candle",
+    "subtitle": "Floral Candles · 100% Pure Soy Wax",
+    "description": "Sculpted artisanal Korean finger-heart hand candle poured with 100% pure natural soy wax. A modern romantic keepsake for gifting, anniversaries, and aesthetic bedside decor, available in Ivory White, Blush Pink, Butter Yellow, and Crimson Red.",
+    "burnTime": "25-35 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Place on a heat-safe marble or ceramic tray before burning. Keep out of drafts.",
+    "shippingDetails": "Safely packed in sustainable honeycomb paper. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 249,
+    "salePrice": 249,
+    "baseMrp": 249,
+    "price": 249,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-75-FLO",
+    "stock": 25,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Indian Home Decor",
+      "Floral Candles",
+      "Korean Heart",
+      "Gifting"
+    ],
+    "weightInGrams": 220,
+    "dimensions": "2.8 x 2.5 x 4.5 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": false,
+    "isNewArrival": true,
+    "categoryId": "cat-1",
+    "categoryName": "Floral Candles",
+    "categorySlug": "floral-candles",
+    "images": [
+      {
+        "id": "img-korean-finger-heart-candle-1",
+        "url": "/images/floral/korean-heart-ivory.webp",
+        "altText": "Korean Finger Heart Candle - Ivory White",
+        "isPrimary": true,
+        "sortOrder": 1
+      },
+      {
+        "id": "img-korean-finger-heart-candle-2",
+        "url": "/images/floral/korean-heart-pink.webp",
+        "altText": "Korean Finger Heart Candle - Blush Pink (Lit)",
+        "isPrimary": false,
+        "sortOrder": 2
+      },
+      {
+        "id": "img-korean-finger-heart-candle-3",
+        "url": "/images/floral/korean-heart-yellow.webp",
+        "altText": "Korean Finger Heart Candle - Butter Yellow",
+        "isPrimary": false,
+        "sortOrder": 3
+      },
+      {
+        "id": "img-korean-finger-heart-candle-4",
+        "url": "/images/floral/korean-heart-red.webp",
+        "altText": "Korean Finger Heart Candle - Crimson Red",
+        "isPrimary": false,
+        "sortOrder": 4
+      }
+    ],
+    "gallery": [
+      "/images/floral/korean-heart-pink.webp",
+      "/images/floral/korean-heart-yellow.webp",
+      "/images/floral/korean-heart-red.webp"
+    ],
+    "variants": [
+      {
+        "id": "var-korean-finger-heart-candle-ivr",
+        "sku": "RUH-75-FLO-IVR",
+        "name": "Ivory White",
+        "price": 249,
+        "mrp": 249,
+        "stock": 25,
+        "imageUrl": "/images/floral/korean-heart-ivory.webp"
+      },
+      {
+        "id": "var-korean-finger-heart-candle-pnk",
+        "sku": "RUH-75-FLO-PNK",
+        "name": "Blush Pink (Lit)",
+        "price": 249,
+        "mrp": 249,
+        "stock": 25,
+        "imageUrl": "/images/floral/korean-heart-pink.webp"
+      },
+      {
+        "id": "var-korean-finger-heart-candle-ylw",
+        "sku": "RUH-75-FLO-YLW",
+        "name": "Butter Yellow",
+        "price": 249,
+        "mrp": 249,
+        "stock": 25,
+        "imageUrl": "/images/floral/korean-heart-yellow.webp"
+      },
+      {
+        "id": "var-korean-finger-heart-candle-red",
+        "sku": "RUH-75-FLO-RED",
+        "name": "Crimson Red",
+        "price": 249,
+        "mrp": 249,
+        "stock": 25,
+        "imageUrl": "/images/floral/korean-heart-red.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 16,
+    "sortOrder": 75,
+    "createdAt": "2026-12-14T15:20:00.000Z"
   }
 ];
 
