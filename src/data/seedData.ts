@@ -2013,11 +2013,11 @@ export const PRODUCTS: Product[] = [
   },
   {
     "id": "prod-ruh-40",
-    "title": "6.5In Metal Urli Candle",
-    "name": "6.5In Metal Urli Candle",
-    "slug": "6-5in-metal-urli-candle",
+    "title": "7 Inch Peacock Urli",
+    "name": "7 Inch Peacock Urli",
+    "slug": "7-inch-peacock-urli",
     "subtitle": "Urli Candles · 100% Pure Soy Wax",
-    "description": "Handcrafted with meticulous artisanal care in India, the 6.5In Metal Urli Candle is hand-poured using 100% pure botanical soy wax infused with delicate natural essential oils. Features a clean-burning lead-free cotton wick that casts a warm, soothing radiance.",
+    "description": "Handcrafted with meticulous artisanal care in India, the 7 Inch Peacock Urli is hand-poured using 100% pure botanical soy wax infused with delicate natural essential oils. Features a clean-burning lead-free cotton wick that casts a warm, soothing radiance.",
     "burnTime": "30-45 Hours",
     "waxType": "100% Pure Natural Soy Wax",
     "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Allow wax to melt evenly to the rim on first burn. Keep out of drafts.",
@@ -2039,7 +2039,7 @@ export const PRODUCTS: Product[] = [
       "Urli Candles"
     ],
     "weightInGrams": 350,
-    "dimensions": "3.5 x 3.5 x 4.0 inches",
+    "dimensions": "7.0 x 7.0 x 2.0 inches",
     "isActive": true,
     "isFeatured": true,
     "isBestseller": false,
@@ -2051,7 +2051,7 @@ export const PRODUCTS: Product[] = [
       {
         "id": "img-6-5in-metal-urli-candle-1",
         "url": "/images/peacock-urli-candle-yellow.jpg",
-        "altText": "6.5In Metal Urli Candle - Peacock Urli (7in) Golden Sunflower Edition",
+        "altText": "7 Inch Peacock Urli - Golden Sunflower Edition",
         "isPrimary": true,
         "sortOrder": 1
       },
@@ -2076,13 +2076,31 @@ export const PRODUCTS: Product[] = [
     ],
     "variants": [
       {
-        "id": "var-6-5in-metal-urli-candle-std",
-        "sku": "RUH-40-URL-STD",
-        "name": "Standard Edition",
+        "id": "var-7-inch-peacock-urli-yellow",
+        "sku": "RUH-40-URL-YLW",
+        "name": "Golden Sunflower",
         "price": 499,
         "mrp": 499,
         "stock": 25,
         "imageUrl": "/images/peacock-urli-candle-yellow.jpg"
+      },
+      {
+        "id": "var-7-inch-peacock-urli-teal",
+        "sku": "RUH-40-URL-TEL",
+        "name": "Teal Lotus",
+        "price": 499,
+        "mrp": 499,
+        "stock": 25,
+        "imageUrl": "/images/peacock-urli-candle-teal.jpg"
+      },
+      {
+        "id": "var-7-inch-peacock-urli-pink",
+        "sku": "RUH-40-URL-PNK",
+        "name": "Pink Daisy",
+        "price": 499,
+        "mrp": 499,
+        "stock": 25,
+        "imageUrl": "/images/peacock-urli-candle-pink.jpg"
       }
     ],
     "rating": 4.9,
