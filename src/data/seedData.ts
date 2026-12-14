@@ -5204,6 +5204,254 @@ export const PRODUCTS: Product[] = [
     "reviewCount": 20,
     "sortOrder": 83,
     "createdAt": "2026-12-14T15:40:00.000Z"
+  },
+  {
+    "id": "prod-ruh-84",
+    "title": "Purple Blossom Glass Jar Candle",
+    "name": "Purple Blossom Glass Jar Candle",
+    "slug": "purple-blossom-glass-jar-candle",
+    "subtitle": "Glass Jar Candles · 100% Pure Soy Wax",
+    "description": "Hand-poured into a crystal-clear glass votive jar, the Purple Blossom Glass Jar Candle pairs a creamy ivory soy wax base with intricately sculpted violet hibiscus blooms for a serene botanical glow.",
+    "burnTime": "30-45 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Allow wax pool to reach the jar edges on first burn. Keep out of drafts.",
+    "shippingDetails": "Safely packed in cushioned honeycomb wrap. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 299,
+    "salePrice": 299,
+    "baseMrp": 299,
+    "price": 299,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-84-GLS",
+    "stock": 25,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Glass Jar Candles",
+      "Botanical Candle"
+    ],
+    "weightInGrams": 280,
+    "dimensions": "3.2 x 3.2 x 3.2 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": true,
+    "isNewArrival": true,
+    "categoryId": "cat-2",
+    "categoryName": "Glass Jar Candles",
+    "categorySlug": "glass-jar-candles",
+    "images": [
+      {
+        "id": "img-purple-blossom-glass-jar-candle-1",
+        "url": "/images/glass/purple-blossom-glass-jar.webp",
+        "altText": "Purple Blossom Glass Jar Candle - Handcrafted Soy Wax Glass Jar Candle",
+        "isPrimary": true,
+        "sortOrder": 1
+      }
+    ],
+    "gallery": [],
+    "variants": [
+      {
+        "id": "var-purple-blossom-glass-jar-candle-std",
+        "sku": "RUH-84-GLS-STD",
+        "name": "Standard Glass Jar",
+        "price": 299,
+        "mrp": 299,
+        "stock": 25,
+        "imageUrl": "/images/glass/purple-blossom-glass-jar.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 19,
+    "sortOrder": 84,
+    "createdAt": "2026-12-14T16:50:00.000Z"
+  },
+  {
+    "id": "prod-ruh-85",
+    "title": "Pink Daisy Glass Jar Candle",
+    "name": "Pink Daisy Glass Jar Candle",
+    "slug": "pink-daisy-glass-jar-candle",
+    "subtitle": "Glass Jar Candles · 100% Pure Soy Wax",
+    "description": "A charming clear glass jar candle featuring a delicate blush-pink sculpted daisy blossom resting atop smooth creamy soy wax. Clean-burning and ideal for bedside tables and gifting.",
+    "burnTime": "30-45 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Allow wax pool to reach the jar edges on first burn. Keep out of drafts.",
+    "shippingDetails": "Safely packed in cushioned honeycomb wrap. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 299,
+    "salePrice": 299,
+    "baseMrp": 299,
+    "price": 299,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-85-GLS",
+    "stock": 25,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Glass Jar Candles",
+      "Botanical Candle"
+    ],
+    "weightInGrams": 280,
+    "dimensions": "3.2 x 3.2 x 3.2 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": false,
+    "isNewArrival": true,
+    "categoryId": "cat-2",
+    "categoryName": "Glass Jar Candles",
+    "categorySlug": "glass-jar-candles",
+    "images": [
+      {
+        "id": "img-pink-daisy-glass-jar-candle-1",
+        "url": "/images/glass/pink-daisy-glass-jar.webp",
+        "altText": "Pink Daisy Glass Jar Candle - Handcrafted Soy Wax Glass Jar Candle",
+        "isPrimary": true,
+        "sortOrder": 1
+      }
+    ],
+    "gallery": [],
+    "variants": [
+      {
+        "id": "var-pink-daisy-glass-jar-candle-std",
+        "sku": "RUH-85-GLS-STD",
+        "name": "Standard Glass Jar",
+        "price": 299,
+        "mrp": 299,
+        "stock": 25,
+        "imageUrl": "/images/glass/pink-daisy-glass-jar.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 19,
+    "sortOrder": 85,
+    "createdAt": "2026-12-14T16:50:00.000Z"
+  },
+  {
+    "id": "prod-ruh-86",
+    "title": "Crimson Heart Layered Gel Glass Jar Candle",
+    "name": "Crimson Heart Layered Gel Glass Jar Candle",
+    "slug": "crimson-heart-layered-gel-glass-jar-candle",
+    "subtitle": "Glass Jar Candles · 100% Pure Soy Wax",
+    "description": "Dual-layered glass jar candle featuring a luminous ruby-red gel wax base topped with creamy white soy wax and sculpted crimson heart embeds for romantic celebrations.",
+    "burnTime": "30-45 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Allow wax pool to reach the jar edges on first burn. Keep out of drafts.",
+    "shippingDetails": "Safely packed in cushioned honeycomb wrap. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 349,
+    "salePrice": 349,
+    "baseMrp": 349,
+    "price": 349,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-86-GLS",
+    "stock": 25,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Glass Jar Candles",
+      "Botanical Candle"
+    ],
+    "weightInGrams": 280,
+    "dimensions": "3.2 x 3.2 x 3.2 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": true,
+    "isNewArrival": true,
+    "categoryId": "cat-2",
+    "categoryName": "Glass Jar Candles",
+    "categorySlug": "glass-jar-candles",
+    "images": [
+      {
+        "id": "img-crimson-heart-layered-gel-glass-jar-candle-1",
+        "url": "/images/glass/red-heart-gel-glass-jar-marble.webp",
+        "altText": "Crimson Heart Layered Gel Glass Jar Candle - Handcrafted Soy Wax Glass Jar Candle",
+        "isPrimary": true,
+        "sortOrder": 1
+      }
+    ],
+    "gallery": [],
+    "variants": [
+      {
+        "id": "var-crimson-heart-layered-gel-glass-jar-candle-std",
+        "sku": "RUH-86-GLS-STD",
+        "name": "Standard Glass Jar",
+        "price": 349,
+        "mrp": 349,
+        "stock": 25,
+        "imageUrl": "/images/glass/red-heart-gel-glass-jar-marble.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 19,
+    "sortOrder": 86,
+    "createdAt": "2026-12-14T16:50:00.000Z"
+  },
+  {
+    "id": "prod-ruh-87",
+    "title": "Red Velvet Heart Layered Glass Jar Candle",
+    "name": "Red Velvet Heart Layered Glass Jar Candle",
+    "slug": "red-velvet-heart-layered-glass-jar-candle",
+    "subtitle": "Glass Jar Candles · 100% Pure Soy Wax",
+    "description": "Artisanal two-tone glass jar candle crafted with a rich crimson base, whipped ivory soy wax layer, fine shimmer, and clustered ruby wax hearts.",
+    "burnTime": "30-45 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Allow wax pool to reach the jar edges on first burn. Keep out of drafts.",
+    "shippingDetails": "Safely packed in cushioned honeycomb wrap. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 349,
+    "salePrice": 349,
+    "baseMrp": 349,
+    "price": 349,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-87-GLS",
+    "stock": 25,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Glass Jar Candles",
+      "Botanical Candle"
+    ],
+    "weightInGrams": 280,
+    "dimensions": "3.2 x 3.2 x 3.2 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": false,
+    "isNewArrival": true,
+    "categoryId": "cat-2",
+    "categoryName": "Glass Jar Candles",
+    "categorySlug": "glass-jar-candles",
+    "images": [
+      {
+        "id": "img-red-velvet-heart-layered-glass-jar-candle-1",
+        "url": "/images/glass/red-heart-layered-glass-jar-satin.webp",
+        "altText": "Red Velvet Heart Layered Glass Jar Candle - Handcrafted Soy Wax Glass Jar Candle",
+        "isPrimary": true,
+        "sortOrder": 1
+      }
+    ],
+    "gallery": [],
+    "variants": [
+      {
+        "id": "var-red-velvet-heart-layered-glass-jar-candle-std",
+        "sku": "RUH-87-GLS-STD",
+        "name": "Standard Glass Jar",
+        "price": 349,
+        "mrp": 349,
+        "stock": 25,
+        "imageUrl": "/images/glass/red-heart-layered-glass-jar-satin.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 19,
+    "sortOrder": 87,
+    "createdAt": "2026-12-14T16:50:00.000Z"
   }
 ];
 
