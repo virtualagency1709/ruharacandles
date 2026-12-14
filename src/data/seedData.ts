@@ -98,7 +98,7 @@ export const CATEGORIES: Category[] = [
     name: 'Gift Hampers',
     slug: 'gift-hampers',
     description: 'Curated luxury gift hampers packed in keepsake boxes with personalized greeting cards.',
-    imageUrl: '/placeholders/scented-peony-flower-candle-with-premiu.svg',
+    imageUrl: '/images/hampers/vase-peony-pink.webp',
     sortOrder: 9,
     isFeatured: true,
   },
@@ -4838,6 +4838,616 @@ export const PRODUCTS: Product[] = [
     "reviewCount": 16,
     "sortOrder": 75,
     "createdAt": "2026-12-14T15:20:00.000Z"
+  },
+  {
+    "id": "prod-ruh-76",
+    "title": "Concrete Vase, Tulip & Lotus Candle Tray Set",
+    "name": "Concrete Vase, Tulip & Lotus Candle Tray Set",
+    "slug": "concrete-vase-tulip-and-lotus-candle-tray-set",
+    "subtitle": "Gift Hampers · Handcrafted Concrete & 100% Soy Wax",
+    "description": "A signature luxury gift tray featuring a ribbed white concrete vase styled with ribbon bow, pampas plumes, three sculpted tulip candles, and a matching lotus concrete candle bowl. Ideal for anniversaries, housewarmings, and festive gifting.",
+    "burnTime": "30-45 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Place tray on a flat heat-safe surface. Wipe concrete vase and tray gently with a dry cloth.",
+    "shippingDetails": "Packed securely in a cushioned gift box with sustainable honeycomb wrap. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 899,
+    "salePrice": 899,
+    "baseMrp": 899,
+    "price": 899,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-76-HMP",
+    "stock": 20,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Gift Hampers",
+      "Home Decor",
+      "Concrete Tray Set"
+    ],
+    "weightInGrams": 650,
+    "dimensions": "9.0 x 5.0 x 6.5 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": true,
+    "isNewArrival": true,
+    "categoryId": "cat-9",
+    "categoryName": "Gift Hampers",
+    "categorySlug": "gift-hampers",
+    "images": [
+      {
+        "id": "img-concrete-vase-tulip-and-lotus-candle-tray-set-1",
+        "url": "/images/hampers/vase-tulip-lotus-red.webp",
+        "altText": "Concrete Vase, Tulip & Lotus Candle Tray Set - Crimson Red Edition",
+        "isPrimary": true,
+        "sortOrder": 1
+      },
+      {
+        "id": "img-concrete-vase-tulip-and-lotus-candle-tray-set-2",
+        "url": "/images/hampers/vase-tulip-lotus-pink-yellow.webp",
+        "altText": "Concrete Vase, Tulip & Lotus Candle Tray Set - Blush Pink & Butter Yellow",
+        "isPrimary": false,
+        "sortOrder": 2
+      }
+    ],
+    "gallery": [
+      "/images/hampers/vase-tulip-lotus-pink-yellow.webp"
+    ],
+    "variants": [
+      {
+        "id": "var-concrete-vase-tulip-and-lotus-candle-tray-set-red",
+        "sku": "RUH-76-HMP-RED",
+        "name": "Crimson Red Edition",
+        "price": 899,
+        "mrp": 899,
+        "stock": 20,
+        "imageUrl": "/images/hampers/vase-tulip-lotus-red.webp"
+      },
+      {
+        "id": "var-concrete-vase-tulip-and-lotus-candle-tray-set-pnk",
+        "sku": "RUH-76-HMP-PNK",
+        "name": "Blush Pink & Butter Yellow",
+        "price": 899,
+        "mrp": 899,
+        "stock": 20,
+        "imageUrl": "/images/hampers/vase-tulip-lotus-pink-yellow.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 20,
+    "sortOrder": 76,
+    "createdAt": "2026-12-14T15:40:00.000Z"
+  },
+  {
+    "id": "prod-ruh-77",
+    "title": "Ribbed Vase & Peony Candle Gift Set",
+    "name": "Ribbed Vase & Peony Candle Gift Set",
+    "slug": "ribbed-vase-and-peony-candle-gift-set",
+    "subtitle": "Gift Hampers · Handcrafted Concrete & 100% Soy Wax",
+    "description": "Handcrafted oval concrete tray paired with a fluted matte concrete vase, dried botanical stems, and a richly layered 100% soy wax peony flower candle. Packed neatly in a gift-ready box.",
+    "burnTime": "30-45 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Place tray on a flat heat-safe surface. Wipe concrete vase and tray gently with a dry cloth.",
+    "shippingDetails": "Packed securely in a cushioned gift box with sustainable honeycomb wrap. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 799,
+    "salePrice": 799,
+    "baseMrp": 799,
+    "price": 799,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-77-HMP",
+    "stock": 20,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Gift Hampers",
+      "Home Decor",
+      "Concrete Tray Set"
+    ],
+    "weightInGrams": 650,
+    "dimensions": "9.0 x 5.0 x 6.5 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": true,
+    "isNewArrival": true,
+    "categoryId": "cat-9",
+    "categoryName": "Gift Hampers",
+    "categorySlug": "gift-hampers",
+    "images": [
+      {
+        "id": "img-ribbed-vase-and-peony-candle-gift-set-1",
+        "url": "/images/hampers/vase-peony-pink.webp",
+        "altText": "Ribbed Vase & Peony Candle Gift Set - Blush Pink Peony",
+        "isPrimary": true,
+        "sortOrder": 1
+      },
+      {
+        "id": "img-ribbed-vase-and-peony-candle-gift-set-2",
+        "url": "/images/hampers/vase-peony-red.webp",
+        "altText": "Ribbed Vase & Peony Candle Gift Set - Crimson Red Peony",
+        "isPrimary": false,
+        "sortOrder": 2
+      },
+      {
+        "id": "img-ribbed-vase-and-peony-candle-gift-set-extra-1",
+        "url": "/images/hampers/vase-peony-boxed.webp",
+        "altText": "Ribbed Vase & Peony Candle Gift Set - Gift Box Packaging",
+        "isPrimary": false,
+        "sortOrder": 3
+      }
+    ],
+    "gallery": [
+      "/images/hampers/vase-peony-red.webp",
+      "/images/hampers/vase-peony-boxed.webp"
+    ],
+    "variants": [
+      {
+        "id": "var-ribbed-vase-and-peony-candle-gift-set-pnk",
+        "sku": "RUH-77-HMP-PNK",
+        "name": "Blush Pink Peony",
+        "price": 799,
+        "mrp": 799,
+        "stock": 20,
+        "imageUrl": "/images/hampers/vase-peony-pink.webp"
+      },
+      {
+        "id": "var-ribbed-vase-and-peony-candle-gift-set-red",
+        "sku": "RUH-77-HMP-RED",
+        "name": "Crimson Red Peony",
+        "price": 799,
+        "mrp": 799,
+        "stock": 20,
+        "imageUrl": "/images/hampers/vase-peony-red.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 20,
+    "sortOrder": 77,
+    "createdAt": "2026-12-14T15:40:00.000Z"
+  },
+  {
+    "id": "prod-ruh-78",
+    "title": "Ribbed Vase & Ribbed Jar Candle Tray Set",
+    "name": "Ribbed Vase & Ribbed Jar Candle Tray Set",
+    "slug": "ribbed-vase-and-ribbed-jar-candle-tray-set",
+    "subtitle": "Gift Hampers · Handcrafted Concrete & 100% Soy Wax",
+    "description": "Minimalist coordinated concrete home decor hamper comprising an oval trinket tray, fluted concrete vase with dried botanicals, and a matching ribbed concrete soy wax jar candle.",
+    "burnTime": "30-45 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Place tray on a flat heat-safe surface. Wipe concrete vase and tray gently with a dry cloth.",
+    "shippingDetails": "Packed securely in a cushioned gift box with sustainable honeycomb wrap. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 849,
+    "salePrice": 849,
+    "baseMrp": 849,
+    "price": 849,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-78-HMP",
+    "stock": 20,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Gift Hampers",
+      "Home Decor",
+      "Concrete Tray Set"
+    ],
+    "weightInGrams": 650,
+    "dimensions": "9.0 x 5.0 x 6.5 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": false,
+    "isNewArrival": true,
+    "categoryId": "cat-9",
+    "categoryName": "Gift Hampers",
+    "categorySlug": "gift-hampers",
+    "images": [
+      {
+        "id": "img-ribbed-vase-and-ribbed-jar-candle-tray-set-1",
+        "url": "/images/hampers/vase-ribbed-candle-pink.webp",
+        "altText": "Ribbed Vase & Ribbed Jar Candle Tray Set - Blush Pink Marble (With Dried Roses)",
+        "isPrimary": true,
+        "sortOrder": 1
+      },
+      {
+        "id": "img-ribbed-vase-and-ribbed-jar-candle-tray-set-2",
+        "url": "/images/hampers/vase-ribbed-candle-white.webp",
+        "altText": "Ribbed Vase & Ribbed Jar Candle Tray Set - Minimalist Ivory White",
+        "isPrimary": false,
+        "sortOrder": 2
+      }
+    ],
+    "gallery": [
+      "/images/hampers/vase-ribbed-candle-white.webp"
+    ],
+    "variants": [
+      {
+        "id": "var-ribbed-vase-and-ribbed-jar-candle-tray-set-pnk",
+        "sku": "RUH-78-HMP-PNK",
+        "name": "Blush Pink Marble (With Dried Roses)",
+        "price": 849,
+        "mrp": 849,
+        "stock": 20,
+        "imageUrl": "/images/hampers/vase-ribbed-candle-pink.webp"
+      },
+      {
+        "id": "var-ribbed-vase-and-ribbed-jar-candle-tray-set-wht",
+        "sku": "RUH-78-HMP-WHT",
+        "name": "Minimalist Ivory White",
+        "price": 849,
+        "mrp": 849,
+        "stock": 20,
+        "imageUrl": "/images/hampers/vase-ribbed-candle-white.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 20,
+    "sortOrder": 78,
+    "createdAt": "2026-12-14T15:40:00.000Z"
+  },
+  {
+    "id": "prod-ruh-79",
+    "title": "Concrete Couple & Ribbed Candle Tray Set",
+    "name": "Concrete Couple & Ribbed Candle Tray Set",
+    "slug": "concrete-couple-and-ribbed-candle-tray-set",
+    "subtitle": "Gift Hampers · Handcrafted Concrete & 100% Soy Wax",
+    "description": "Romantic marbled oval concrete tray set featuring our sculptural embracing couple figure alongside a fluted white soy wax candle topped with dried rose petals.",
+    "burnTime": "30-45 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Place tray on a flat heat-safe surface. Wipe concrete vase and tray gently with a dry cloth.",
+    "shippingDetails": "Packed securely in a cushioned gift box with sustainable honeycomb wrap. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 799,
+    "salePrice": 799,
+    "baseMrp": 799,
+    "price": 799,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-79-HMP",
+    "stock": 20,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Gift Hampers",
+      "Home Decor",
+      "Concrete Tray Set"
+    ],
+    "weightInGrams": 650,
+    "dimensions": "9.0 x 5.0 x 6.5 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": false,
+    "isNewArrival": true,
+    "categoryId": "cat-9",
+    "categoryName": "Gift Hampers",
+    "categorySlug": "gift-hampers",
+    "images": [
+      {
+        "id": "img-concrete-couple-and-ribbed-candle-tray-set-1",
+        "url": "/images/hampers/concrete-couple-ribbed-set.webp",
+        "altText": "Concrete Couple & Ribbed Candle Tray Set - Marble Tray & Ivory Couple Set",
+        "isPrimary": true,
+        "sortOrder": 1
+      }
+    ],
+    "gallery": [],
+    "variants": [
+      {
+        "id": "var-concrete-couple-and-ribbed-candle-tray-set-std",
+        "sku": "RUH-79-HMP-STD",
+        "name": "Marble Tray & Ivory Couple Set",
+        "price": 799,
+        "mrp": 799,
+        "stock": 20,
+        "imageUrl": "/images/hampers/concrete-couple-ribbed-set.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 20,
+    "sortOrder": 79,
+    "createdAt": "2026-12-14T15:40:00.000Z"
+  },
+  {
+    "id": "prod-ruh-80",
+    "title": "Couple & Dual Peony Gift Box Hamper",
+    "name": "Couple & Dual Peony Gift Box Hamper",
+    "slug": "couple-and-dual-peony-gift-box-hamper",
+    "subtitle": "Gift Hampers · Handcrafted Concrete & 100% Soy Wax",
+    "description": "Curated keepsake kraft gift box tied with satin ribbon, housing our Ivory Couple Decor Wax Candle and two full-bloom Ivory Peony soy wax candles nestled in crinkle kraft filler.",
+    "burnTime": "30-45 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Place tray on a flat heat-safe surface. Wipe concrete vase and tray gently with a dry cloth.",
+    "shippingDetails": "Packed securely in a cushioned gift box with sustainable honeycomb wrap. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 799,
+    "salePrice": 799,
+    "baseMrp": 799,
+    "price": 799,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-80-HMP",
+    "stock": 20,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Gift Hampers",
+      "Home Decor",
+      "Concrete Tray Set"
+    ],
+    "weightInGrams": 650,
+    "dimensions": "9.0 x 5.0 x 6.5 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": true,
+    "isNewArrival": true,
+    "categoryId": "cat-9",
+    "categoryName": "Gift Hampers",
+    "categorySlug": "gift-hampers",
+    "images": [
+      {
+        "id": "img-couple-and-dual-peony-gift-box-hamper-1",
+        "url": "/images/hampers/couple-peony-gift-box.webp",
+        "altText": "Couple & Dual Peony Gift Box Hamper - Ivory Gift Box Edition",
+        "isPrimary": true,
+        "sortOrder": 1
+      }
+    ],
+    "gallery": [],
+    "variants": [
+      {
+        "id": "var-couple-and-dual-peony-gift-box-hamper-ivr",
+        "sku": "RUH-80-HMP-IVR",
+        "name": "Ivory Gift Box Edition",
+        "price": 799,
+        "mrp": 799,
+        "stock": 20,
+        "imageUrl": "/images/hampers/couple-peony-gift-box.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 20,
+    "sortOrder": 80,
+    "createdAt": "2026-12-14T15:40:00.000Z"
+  },
+  {
+    "id": "prod-ruh-81",
+    "title": "Concrete Vase & Seashell Candle Tray Set",
+    "name": "Concrete Vase & Seashell Candle Tray Set",
+    "slug": "concrete-vase-and-seashell-candle-tray-set",
+    "subtitle": "Gift Hampers · Handcrafted Concrete & 100% Soy Wax",
+    "description": "Soft coastal-inspired gift tray featuring a fluted white concrete vase adorned with a blush satin ribbon and dried bunny tails, paired with a pastel pink scallop seashell soy candle.",
+    "burnTime": "30-45 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Place tray on a flat heat-safe surface. Wipe concrete vase and tray gently with a dry cloth.",
+    "shippingDetails": "Packed securely in a cushioned gift box with sustainable honeycomb wrap. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 749,
+    "salePrice": 749,
+    "baseMrp": 749,
+    "price": 749,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-81-HMP",
+    "stock": 20,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Gift Hampers",
+      "Home Decor",
+      "Concrete Tray Set"
+    ],
+    "weightInGrams": 650,
+    "dimensions": "9.0 x 5.0 x 6.5 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": false,
+    "isNewArrival": true,
+    "categoryId": "cat-9",
+    "categoryName": "Gift Hampers",
+    "categorySlug": "gift-hampers",
+    "images": [
+      {
+        "id": "img-concrete-vase-and-seashell-candle-tray-set-1",
+        "url": "/images/hampers/concrete-vase-seashell-set.webp",
+        "altText": "Concrete Vase & Seashell Candle Tray Set - Blush Pink Seashell & Ribbon Vase",
+        "isPrimary": true,
+        "sortOrder": 1
+      }
+    ],
+    "gallery": [],
+    "variants": [
+      {
+        "id": "var-concrete-vase-and-seashell-candle-tray-set-pnk",
+        "sku": "RUH-81-HMP-PNK",
+        "name": "Blush Pink Seashell & Ribbon Vase",
+        "price": 749,
+        "mrp": 749,
+        "stock": 20,
+        "imageUrl": "/images/hampers/concrete-vase-seashell-set.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 20,
+    "sortOrder": 81,
+    "createdAt": "2026-12-14T15:40:00.000Z"
+  },
+  {
+    "id": "prod-ruh-82",
+    "title": "Ribbed Vase & Lotus Candle Diffuser Set",
+    "name": "Ribbed Vase & Lotus Candle Diffuser Set",
+    "slug": "ribbed-vase-and-lotus-candle-diffuser-set",
+    "subtitle": "Gift Hampers · Handcrafted Concrete & 100% Soy Wax",
+    "description": "Serene monochrome concrete tray gift hamper combining a fluted concrete reed-diffuser vase and a sculpted white lotus concrete candle.",
+    "burnTime": "30-45 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Place tray on a flat heat-safe surface. Wipe concrete vase and tray gently with a dry cloth.",
+    "shippingDetails": "Packed securely in a cushioned gift box with sustainable honeycomb wrap. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 799,
+    "salePrice": 799,
+    "baseMrp": 799,
+    "price": 799,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-82-HMP",
+    "stock": 20,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Gift Hampers",
+      "Home Decor",
+      "Concrete Tray Set"
+    ],
+    "weightInGrams": 650,
+    "dimensions": "9.0 x 5.0 x 6.5 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": false,
+    "isNewArrival": true,
+    "categoryId": "cat-9",
+    "categoryName": "Gift Hampers",
+    "categorySlug": "gift-hampers",
+    "images": [
+      {
+        "id": "img-ribbed-vase-and-lotus-candle-diffuser-set-1",
+        "url": "/images/hampers/vase-lotus-candle-set-1.webp",
+        "altText": "Ribbed Vase & Lotus Candle Diffuser Set - With Eucalyptus Styling",
+        "isPrimary": true,
+        "sortOrder": 1
+      },
+      {
+        "id": "img-ribbed-vase-and-lotus-candle-diffuser-set-2",
+        "url": "/images/hampers/vase-lotus-candle-set-2.webp",
+        "altText": "Ribbed Vase & Lotus Candle Diffuser Set - With Diffuser Reeds",
+        "isPrimary": false,
+        "sortOrder": 2
+      }
+    ],
+    "gallery": [
+      "/images/hampers/vase-lotus-candle-set-2.webp"
+    ],
+    "variants": [
+      {
+        "id": "var-ribbed-vase-and-lotus-candle-diffuser-set-sty",
+        "sku": "RUH-82-HMP-STY",
+        "name": "With Eucalyptus Styling",
+        "price": 799,
+        "mrp": 799,
+        "stock": 20,
+        "imageUrl": "/images/hampers/vase-lotus-candle-set-1.webp"
+      },
+      {
+        "id": "var-ribbed-vase-and-lotus-candle-diffuser-set-dif",
+        "sku": "RUH-82-HMP-DIF",
+        "name": "With Diffuser Reeds",
+        "price": 799,
+        "mrp": 799,
+        "stock": 20,
+        "imageUrl": "/images/hampers/vase-lotus-candle-set-2.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 20,
+    "sortOrder": 82,
+    "createdAt": "2026-12-14T15:40:00.000Z"
+  },
+  {
+    "id": "prod-ruh-83",
+    "title": "Ribbed Vase & Couple Concrete Tray Set",
+    "name": "Ribbed Vase & Couple Concrete Tray Set",
+    "slug": "ribbed-vase-and-couple-concrete-tray-set",
+    "subtitle": "Gift Hampers · Handcrafted Concrete & 100% Soy Wax",
+    "description": "Elegant white concrete oval tray set pairing our fluted minimalist vase with the embracing couple sculpture—designed for wedding, anniversary, and housewarming gifts.",
+    "burnTime": "30-45 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Place tray on a flat heat-safe surface. Wipe concrete vase and tray gently with a dry cloth.",
+    "shippingDetails": "Packed securely in a cushioned gift box with sustainable honeycomb wrap. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 799,
+    "salePrice": 799,
+    "baseMrp": 799,
+    "price": 799,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-83-HMP",
+    "stock": 20,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Gift Hampers",
+      "Home Decor",
+      "Concrete Tray Set"
+    ],
+    "weightInGrams": 650,
+    "dimensions": "9.0 x 5.0 x 6.5 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": false,
+    "isNewArrival": true,
+    "categoryId": "cat-9",
+    "categoryName": "Gift Hampers",
+    "categorySlug": "gift-hampers",
+    "images": [
+      {
+        "id": "img-ribbed-vase-and-couple-concrete-tray-set-1",
+        "url": "/images/hampers/vase-couple-concrete-set.webp",
+        "altText": "Ribbed Vase & Couple Concrete Tray Set - White Vase & Couple Set",
+        "isPrimary": true,
+        "sortOrder": 1
+      },
+      {
+        "id": "img-ribbed-vase-and-couple-concrete-tray-set-2",
+        "url": "/images/hampers/vase-lotus-concrete-jar-1.webp",
+        "altText": "Ribbed Vase & Couple Concrete Tray Set - White Vase & Lotus Bowl Set",
+        "isPrimary": false,
+        "sortOrder": 2
+      },
+      {
+        "id": "img-ribbed-vase-and-couple-concrete-tray-set-extra-1",
+        "url": "/images/hampers/vase-lotus-concrete-jar-2.webp",
+        "altText": "Boxed Concrete Vase & Lotus Set Packaging",
+        "isPrimary": false,
+        "sortOrder": 3
+      }
+    ],
+    "gallery": [
+      "/images/hampers/vase-lotus-concrete-jar-1.webp",
+      "/images/hampers/vase-lotus-concrete-jar-2.webp"
+    ],
+    "variants": [
+      {
+        "id": "var-ribbed-vase-and-couple-concrete-tray-set-cpl",
+        "sku": "RUH-83-HMP-CPL",
+        "name": "White Vase & Couple Set",
+        "price": 799,
+        "mrp": 799,
+        "stock": 20,
+        "imageUrl": "/images/hampers/vase-couple-concrete-set.webp"
+      },
+      {
+        "id": "var-ribbed-vase-and-couple-concrete-tray-set-lot",
+        "sku": "RUH-83-HMP-LOT",
+        "name": "White Vase & Lotus Bowl Set",
+        "price": 799,
+        "mrp": 799,
+        "stock": 20,
+        "imageUrl": "/images/hampers/vase-lotus-concrete-jar-1.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 20,
+    "sortOrder": 83,
+    "createdAt": "2026-12-14T15:40:00.000Z"
   }
 ];
 
