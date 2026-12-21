@@ -933,13 +933,6 @@ export const PRODUCTS: Product[] = [
         "sortOrder": 5
       },
       {
-        "id": "img-peony-candle-set-of-3-6",
-        "url": "/images/floral/peony-set3-burgundy-coral-rose.webp",
-        "altText": "Peony Candle (Set of 3) - Burgundy, Coral & Rose Trio",
-        "isPrimary": false,
-        "sortOrder": 6
-      },
-      {
         "id": "img-peony-candle-set-of-3-extra-1",
         "url": "/images/floral/peony-set3-grid.webp",
         "altText": "Peony Candle (Set of 3) - All Color Editions",
@@ -952,7 +945,6 @@ export const PRODUCTS: Product[] = [
       "/images/floral/peony-set3-purple.webp",
       "/images/floral/peony-set3-amber-lilac-rose.webp",
       "/images/floral/peony-set3-teal-yellow-purple.webp",
-      "/images/floral/peony-set3-burgundy-coral-rose.webp",
       "/images/floral/peony-set3-grid.webp"
     ],
     "variants": [
@@ -1000,15 +992,6 @@ export const PRODUCTS: Product[] = [
         "mrp": 299,
         "stock": 25,
         "imageUrl": "/images/floral/peony-set3-teal-yellow-purple.webp"
-      },
-      {
-        "id": "var-peony-candle-set-of-3-brg",
-        "sku": "RUH-15-FLO-BRG",
-        "name": "Burgundy, Coral & Rose Trio",
-        "price": 299,
-        "mrp": 299,
-        "stock": 25,
-        "imageUrl": "/images/floral/peony-set3-burgundy-coral-rose.webp"
       }
     ],
     "rating": 4.9,
