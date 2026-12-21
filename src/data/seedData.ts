@@ -251,7 +251,7 @@ export const PRODUCTS: Product[] = [
       {
         "id": "img-pink-tulip-bouquet-decorative-candle-with-green-base-6",
         "url": "/images/floral/tulip-bouquet-peach-yellow.webp",
-        "altText": "Pink Tulip Bouquet Decorative Candle With Green Base - Peach & Yellow",
+        "altText": "Pink Tulip Bouquet Decorative Candle With Green Base - Yellow",
         "isPrimary": false,
         "sortOrder": 6
       }
@@ -312,7 +312,7 @@ export const PRODUCTS: Product[] = [
       {
         "id": "var-pink-tulip-bouquet-decorative-candle-with-green-base-pch",
         "sku": "RUH-02-FLO-PCH",
-        "name": "Peach & Yellow",
+        "name": "Yellow",
         "price": 199,
         "mrp": 199,
         "stock": 25,
@@ -576,7 +576,7 @@ export const PRODUCTS: Product[] = [
       {
         "id": "img-yellow-tulip-bouquet-decorative-candle-with-green-base-1",
         "url": "/images/floral/tulip-bouquet-peach-yellow.webp",
-        "altText": "Yellow Tulip Bouquet Decorative Candle With Green Base - Peach & Yellow",
+        "altText": "Yellow Tulip Bouquet Decorative Candle With Green Base - Yellow",
         "isPrimary": true,
         "sortOrder": 1
       },
@@ -627,7 +627,7 @@ export const PRODUCTS: Product[] = [
       {
         "id": "var-yellow-tulip-bouquet-decorative-candle-with-green-base-pch",
         "sku": "RUH-08-FLO-PCH",
-        "name": "Peach & Yellow",
+        "name": "Yellow",
         "price": 199,
         "mrp": 199,
         "stock": 25,
@@ -1091,7 +1091,7 @@ export const PRODUCTS: Product[] = [
       {
         "id": "img-red-tulip-bouquet-decorative-candle-6",
         "url": "/images/floral/tulip-bouquet-peach-yellow.webp",
-        "altText": "Red Tulip Bouquet Decorative Candle - Peach & Yellow",
+        "altText": "Red Tulip Bouquet Decorative Candle - Yellow",
         "isPrimary": false,
         "sortOrder": 6
       }
@@ -1152,7 +1152,7 @@ export const PRODUCTS: Product[] = [
       {
         "id": "var-red-tulip-bouquet-decorative-candle-pch",
         "sku": "RUH-17-FLO-PCH",
-        "name": "Peach & Yellow",
+        "name": "Yellow",
         "price": 199,
         "mrp": 199,
         "stock": 25,
@@ -2470,7 +2470,7 @@ export const PRODUCTS: Product[] = [
       {
         "id": "img-tulip-bouquet-candle-pink-6",
         "url": "/images/floral/tulip-bouquet-peach-yellow.webp",
-        "altText": "Tulip Bouquet Candle - Pink - Peach & Yellow",
+        "altText": "Tulip Bouquet Candle - Pink - Yellow",
         "isPrimary": false,
         "sortOrder": 6
       }
@@ -2531,7 +2531,7 @@ export const PRODUCTS: Product[] = [
       {
         "id": "var-tulip-bouquet-candle-pink-pch",
         "sku": "RUH-52-FLO-PCH",
-        "name": "Peach & Yellow",
+        "name": "Yellow",
         "price": 199,
         "mrp": 199,
         "stock": 25,
@@ -2619,7 +2619,7 @@ export const PRODUCTS: Product[] = [
       {
         "id": "img-tulip-bouquet-candle-red-6",
         "url": "/images/floral/tulip-bouquet-peach-yellow.webp",
-        "altText": "Tulip Bouquet Candle - Red - Peach & Yellow",
+        "altText": "Tulip Bouquet Candle - Red - Yellow",
         "isPrimary": false,
         "sortOrder": 6
       }
@@ -2680,7 +2680,7 @@ export const PRODUCTS: Product[] = [
       {
         "id": "var-tulip-bouquet-candle-red-pch",
         "sku": "RUH-53-FLO-PCH",
-        "name": "Peach & Yellow",
+        "name": "Yellow",
         "price": 199,
         "mrp": 199,
         "stock": 25,
@@ -2768,7 +2768,7 @@ export const PRODUCTS: Product[] = [
       {
         "id": "img-tulip-bouquet-candle-white-6",
         "url": "/images/floral/tulip-bouquet-peach-yellow.webp",
-        "altText": "Tulip Bouquet Candle - White - Peach & Yellow",
+        "altText": "Tulip Bouquet Candle - White - Yellow",
         "isPrimary": false,
         "sortOrder": 6
       }
@@ -2829,7 +2829,7 @@ export const PRODUCTS: Product[] = [
       {
         "id": "var-tulip-bouquet-candle-white-pch",
         "sku": "RUH-54-FLO-PCH",
-        "name": "Peach & Yellow",
+        "name": "Yellow",
         "price": 199,
         "mrp": 199,
         "stock": 25,
