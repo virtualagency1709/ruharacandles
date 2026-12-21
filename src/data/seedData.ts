@@ -3362,7 +3362,7 @@ export const PRODUCTS: Product[] = [
     "name": "Bubble Big Candle",
     "slug": "bubble-big-candle",
     "subtitle": "Floral Candles · 100% Pure Soy Wax",
-    "description": "Hand-poured in small batches using 100% pure soy wax, the Bubble Big Candle features a sculptural 3×3×3 bubble cube silhouette that elevates coffee tables, bookshelves, and bedside vignettes. Available in seven curated pastel and jewel shades.",
+    "description": "Hand-poured in small batches using 100% pure soy wax, the Bubble Big Candle features a sculptural 3×3×3 bubble cube silhouette that elevates coffee tables, bookshelves, and bedside vignettes. Available in Ivory White and Crimson Red.",
     "burnTime": "25-40 Hours",
     "waxType": "100% Pure Natural Soy Wax",
     "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Place on a heat-safe tray or coaster before burning. Keep out of drafts.",
@@ -3404,62 +3404,14 @@ export const PRODUCTS: Product[] = [
       },
       {
         "id": "img-bubble-big-candle-2",
-        "url": "/images/floral/bubble-big-pink-lit.webp",
-        "altText": "Bubble Big Candle - Blush Pink (Lit)",
+        "url": "/images/floral/bubble-big-red.webp",
+        "altText": "Bubble Big Candle - Crimson Red",
         "isPrimary": false,
         "sortOrder": 2
-      },
-      {
-        "id": "img-bubble-big-candle-3",
-        "url": "/images/floral/bubble-big-pink.webp",
-        "altText": "Bubble Big Candle - Rose Pink",
-        "isPrimary": false,
-        "sortOrder": 3
-      },
-      {
-        "id": "img-bubble-big-candle-4",
-        "url": "/images/floral/bubble-big-lilac.webp",
-        "altText": "Bubble Big Candle - Lilac",
-        "isPrimary": false,
-        "sortOrder": 4
-      },
-      {
-        "id": "img-bubble-big-candle-5",
-        "url": "/images/floral/bubble-big-lavender.webp",
-        "altText": "Bubble Big Candle - Pastel Lavender",
-        "isPrimary": false,
-        "sortOrder": 5
-      },
-      {
-        "id": "img-bubble-big-candle-6",
-        "url": "/images/floral/bubble-big-blue.webp",
-        "altText": "Bubble Big Candle - Royal Blue",
-        "isPrimary": false,
-        "sortOrder": 6
-      },
-      {
-        "id": "img-bubble-big-candle-7",
-        "url": "/images/floral/bubble-big-yellow.webp",
-        "altText": "Bubble Big Candle - Butter Yellow",
-        "isPrimary": false,
-        "sortOrder": 7
-      },
-      {
-        "id": "img-bubble-big-candle-extra-1",
-        "url": "/images/floral/bubble-big-collage.webp",
-        "altText": "Bubble Big Candle - Assorted Color Palette",
-        "isPrimary": false,
-        "sortOrder": 8
       }
     ],
     "gallery": [
-      "/images/floral/bubble-big-pink-lit.webp",
-      "/images/floral/bubble-big-pink.webp",
-      "/images/floral/bubble-big-lilac.webp",
-      "/images/floral/bubble-big-lavender.webp",
-      "/images/floral/bubble-big-blue.webp",
-      "/images/floral/bubble-big-yellow.webp",
-      "/images/floral/bubble-big-collage.webp"
+      "/images/floral/bubble-big-red.webp"
     ],
     "variants": [
       {
@@ -3472,58 +3424,13 @@ export const PRODUCTS: Product[] = [
         "imageUrl": "/images/floral/bubble-big-ivory.webp"
       },
       {
-        "id": "var-bubble-big-candle-pnk",
-        "sku": "RUH-63-FLO-PNK",
-        "name": "Blush Pink (Lit)",
+        "id": "var-bubble-big-candle-red",
+        "sku": "RUH-63-FLO-RED",
+        "name": "Crimson Red",
         "price": 249,
         "mrp": 249,
         "stock": 25,
-        "imageUrl": "/images/floral/bubble-big-pink-lit.webp"
-      },
-      {
-        "id": "var-bubble-big-candle-rse",
-        "sku": "RUH-63-FLO-RSE",
-        "name": "Rose Pink",
-        "price": 249,
-        "mrp": 249,
-        "stock": 25,
-        "imageUrl": "/images/floral/bubble-big-pink.webp"
-      },
-      {
-        "id": "var-bubble-big-candle-llc",
-        "sku": "RUH-63-FLO-LLC",
-        "name": "Lilac",
-        "price": 249,
-        "mrp": 249,
-        "stock": 25,
-        "imageUrl": "/images/floral/bubble-big-lilac.webp"
-      },
-      {
-        "id": "var-bubble-big-candle-lav",
-        "sku": "RUH-63-FLO-LAV",
-        "name": "Pastel Lavender",
-        "price": 249,
-        "mrp": 249,
-        "stock": 25,
-        "imageUrl": "/images/floral/bubble-big-lavender.webp"
-      },
-      {
-        "id": "var-bubble-big-candle-blu",
-        "sku": "RUH-63-FLO-BLU",
-        "name": "Royal Blue",
-        "price": 249,
-        "mrp": 249,
-        "stock": 25,
-        "imageUrl": "/images/floral/bubble-big-blue.webp"
-      },
-      {
-        "id": "var-bubble-big-candle-ylw",
-        "sku": "RUH-63-FLO-YLW",
-        "name": "Butter Yellow",
-        "price": 249,
-        "mrp": 249,
-        "stock": 25,
-        "imageUrl": "/images/floral/bubble-big-yellow.webp"
+        "imageUrl": "/images/floral/bubble-big-red.webp"
       }
     ],
     "rating": 4.9,
