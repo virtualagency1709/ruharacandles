@@ -4279,6 +4279,34 @@ export const PRODUCTS: Product[] = [
         "altText": "Twisted Swirl Candle - 6 Color Palette",
         "isPrimary": false,
         "sortOrder": 6
+      },
+      {
+        "id": "img-twisted-swirl-candle-new-1",
+        "url": "/images/floral/twisted-swirl-ivory.webp",
+        "altText": "Twisted Swirl Candle - Ivory White",
+        "isPrimary": false,
+        "sortOrder": 7
+      },
+      {
+        "id": "img-twisted-swirl-candle-new-2",
+        "url": "/images/floral/twisted-swirl-red.webp",
+        "altText": "Twisted Swirl Candle - Crimson Red",
+        "isPrimary": false,
+        "sortOrder": 8
+      },
+      {
+        "id": "img-twisted-swirl-candle-new-3",
+        "url": "/images/floral/twisted-swirl-sage.webp",
+        "altText": "Twisted Swirl Candle - Sage Green",
+        "isPrimary": false,
+        "sortOrder": 9
+      },
+      {
+        "id": "img-twisted-swirl-candle-new-4",
+        "url": "/images/floral/twisted-swirl-terracotta.webp",
+        "altText": "Twisted Swirl Candle - Terracotta Peach",
+        "isPrimary": false,
+        "sortOrder": 10
       }
     ],
     "gallery": [
@@ -4286,7 +4314,11 @@ export const PRODUCTS: Product[] = [
       "/images/floral/twisted-swirl-lilac.webp",
       "/images/floral/twisted-swirl-purple.webp",
       "/images/floral/twisted-swirl-blue.webp",
-      "/images/floral/twisted-swirl-grid.webp"
+      "/images/floral/twisted-swirl-grid.webp",
+      "/images/floral/twisted-swirl-ivory.webp",
+      "/images/floral/twisted-swirl-red.webp",
+      "/images/floral/twisted-swirl-sage.webp",
+      "/images/floral/twisted-swirl-terracotta.webp"
     ],
     "variants": [
       {
@@ -4333,6 +4365,42 @@ export const PRODUCTS: Product[] = [
         "mrp": 349,
         "stock": 25,
         "imageUrl": "/images/floral/twisted-swirl-blue.webp"
+      },
+      {
+        "id": "var-twisted-swirl-candle-ivr",
+        "sku": "RUH-73-FLO-IVR",
+        "name": "Ivory White",
+        "price": 349,
+        "mrp": 349,
+        "stock": 25,
+        "imageUrl": "/images/floral/twisted-swirl-ivory.webp"
+      },
+      {
+        "id": "var-twisted-swirl-candle-red",
+        "sku": "RUH-73-FLO-RED",
+        "name": "Crimson Red",
+        "price": 349,
+        "mrp": 349,
+        "stock": 25,
+        "imageUrl": "/images/floral/twisted-swirl-red.webp"
+      },
+      {
+        "id": "var-twisted-swirl-candle-sge",
+        "sku": "RUH-73-FLO-SGE",
+        "name": "Sage Green",
+        "price": 349,
+        "mrp": 349,
+        "stock": 25,
+        "imageUrl": "/images/floral/twisted-swirl-sage.webp"
+      },
+      {
+        "id": "var-twisted-swirl-candle-ter",
+        "sku": "RUH-73-FLO-TER",
+        "name": "Terracotta Peach",
+        "price": 349,
+        "mrp": 349,
+        "stock": 25,
+        "imageUrl": "/images/floral/twisted-swirl-terracotta.webp"
       }
     ],
     "rating": 4.9,
