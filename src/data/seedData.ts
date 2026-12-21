@@ -3844,22 +3844,65 @@ export const PRODUCTS: Product[] = [
     "images": [
       {
         "id": "img-lotus-candle-set-of-3-1",
-        "url": "/images/floral/lotus-set3-trio.webp",
-        "altText": "Lotus Candle (Set of 3) - Sunny Yellow, Cobalt Blue & Hot Pink",
+        "url": "/images/floral/lotus-set3-yellow.webp",
+        "altText": "Lotus Candle (Set of 3) - Sunny Yellow (Set of 3)",
         "isPrimary": true,
         "sortOrder": 1
+      },
+      {
+        "id": "img-lotus-candle-set-of-3-2",
+        "url": "/images/floral/lotus-set3-blue.webp",
+        "altText": "Lotus Candle (Set of 3) - Cobalt Blue (Set of 3)",
+        "isPrimary": false,
+        "sortOrder": 2
+      },
+      {
+        "id": "img-lotus-candle-set-of-3-3",
+        "url": "/images/floral/lotus-set3-pink.webp",
+        "altText": "Lotus Candle (Set of 3) - Hot Pink (Set of 3)",
+        "isPrimary": false,
+        "sortOrder": 3
+      },
+      {
+        "id": "img-lotus-candle-set-of-3-trio",
+        "url": "/images/floral/lotus-set3-trio.webp",
+        "altText": "Lotus Candle (Set of 3) - All Colors Collection",
+        "isPrimary": false,
+        "sortOrder": 4
       }
     ],
-    "gallery": [],
+    "gallery": [
+      "/images/floral/lotus-set3-blue.webp",
+      "/images/floral/lotus-set3-pink.webp",
+      "/images/floral/lotus-set3-trio.webp"
+    ],
     "variants": [
       {
-        "id": "var-lotus-candle-set-of-3-tri",
-        "sku": "RUH-68-FLO-TRI",
-        "name": "Sunny Yellow, Cobalt Blue & Hot Pink",
+        "id": "var-lotus-candle-set-of-3-ylw",
+        "sku": "RUH-68-FLO-YLW",
+        "name": "Sunny Yellow (Set of 3)",
         "price": 299,
         "mrp": 299,
         "stock": 25,
-        "imageUrl": "/images/floral/lotus-set3-trio.webp"
+        "imageUrl": "/images/floral/lotus-set3-yellow.webp"
+      },
+      {
+        "id": "var-lotus-candle-set-of-3-blu",
+        "sku": "RUH-68-FLO-BLU",
+        "name": "Cobalt Blue (Set of 3)",
+        "price": 299,
+        "mrp": 299,
+        "stock": 25,
+        "imageUrl": "/images/floral/lotus-set3-blue.webp"
+      },
+      {
+        "id": "var-lotus-candle-set-of-3-pnk",
+        "sku": "RUH-68-FLO-PNK",
+        "name": "Hot Pink (Set of 3)",
+        "price": 299,
+        "mrp": 299,
+        "stock": 25,
+        "imageUrl": "/images/floral/lotus-set3-pink.webp"
       }
     ],
     "rating": 4.9,
