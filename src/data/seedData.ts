@@ -4912,10 +4912,10 @@ export const PRODUCTS: Product[] = [
     "waxType": "100% Pure Natural Soy Wax",
     "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Place tray on a flat heat-safe surface. Wipe concrete vase and tray gently with a dry cloth.",
     "shippingDetails": "Packed securely in a cushioned gift box with sustainable honeycomb wrap. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
-    "basePrice": 799,
-    "salePrice": 799,
-    "baseMrp": 799,
-    "price": 799,
+    "basePrice": 449,
+    "salePrice": 449,
+    "baseMrp": 449,
+    "price": 449,
     "isPricePending": false,
     "isFlaggedForReview": false,
     "sku": "RUH-80-HMP",
@@ -4941,22 +4941,108 @@ export const PRODUCTS: Product[] = [
     "images": [
       {
         "id": "img-couple-and-dual-peony-gift-box-hamper-1",
-        "url": "/images/hampers/couple-peony-gift-box.webp",
-        "altText": "Couple & Dual Peony Gift Box Hamper - Ivory Gift Box Edition",
+        "url": "/images/hampers/couple-peony-ivory.webp",
+        "altText": "Couple & Dual Peony Gift Box Hamper - Ivory White",
         "isPrimary": true,
         "sortOrder": 1
+      },
+      {
+        "id": "img-couple-and-dual-peony-gift-box-hamper-2",
+        "url": "/images/hampers/couple-peony-pink.webp",
+        "altText": "Couple & Dual Peony Gift Box Hamper - Blush Rose Pink",
+        "isPrimary": false,
+        "sortOrder": 2
+      },
+      {
+        "id": "img-couple-and-dual-peony-gift-box-hamper-3",
+        "url": "/images/hampers/couple-peony-red.webp",
+        "altText": "Couple & Dual Peony Gift Box Hamper - Crimson Red",
+        "isPrimary": false,
+        "sortOrder": 3
+      },
+      {
+        "id": "img-couple-and-dual-peony-gift-box-hamper-4",
+        "url": "/images/hampers/couple-peony-yellow.webp",
+        "altText": "Couple & Dual Peony Gift Box Hamper - Butter Yellow",
+        "isPrimary": false,
+        "sortOrder": 4
+      },
+      {
+        "id": "img-couple-and-dual-peony-gift-box-hamper-5",
+        "url": "/images/hampers/couple-peony-orange.webp",
+        "altText": "Couple & Dual Peony Gift Box Hamper - Tangerine Orange",
+        "isPrimary": false,
+        "sortOrder": 5
+      },
+      {
+        "id": "img-couple-and-dual-peony-gift-box-hamper-6",
+        "url": "/images/hampers/couple-peony-black.webp",
+        "altText": "Couple & Dual Peony Gift Box Hamper - Midnight Black",
+        "isPrimary": false,
+        "sortOrder": 6
       }
     ],
-    "gallery": [],
+    "gallery": [
+      "/images/hampers/couple-peony-pink.webp",
+      "/images/hampers/couple-peony-red.webp",
+      "/images/hampers/couple-peony-yellow.webp",
+      "/images/hampers/couple-peony-orange.webp",
+      "/images/hampers/couple-peony-black.webp"
+    ],
     "variants": [
       {
         "id": "var-couple-and-dual-peony-gift-box-hamper-ivr",
         "sku": "RUH-80-HMP-IVR",
-        "name": "Ivory Gift Box Edition",
-        "price": 799,
-        "mrp": 799,
-        "stock": 20,
-        "imageUrl": "/images/hampers/couple-peony-gift-box.webp"
+        "name": "Ivory White",
+        "price": 449,
+        "mrp": 449,
+        "stock": 25,
+        "imageUrl": "/images/hampers/couple-peony-ivory.webp"
+      },
+      {
+        "id": "var-couple-and-dual-peony-gift-box-hamper-pnk",
+        "sku": "RUH-80-HMP-PNK",
+        "name": "Blush Rose Pink",
+        "price": 449,
+        "mrp": 449,
+        "stock": 25,
+        "imageUrl": "/images/hampers/couple-peony-pink.webp"
+      },
+      {
+        "id": "var-couple-and-dual-peony-gift-box-hamper-red",
+        "sku": "RUH-80-HMP-RED",
+        "name": "Crimson Red",
+        "price": 449,
+        "mrp": 449,
+        "stock": 25,
+        "imageUrl": "/images/hampers/couple-peony-red.webp"
+      },
+      {
+        "id": "var-couple-and-dual-peony-gift-box-hamper-ylw",
+        "sku": "RUH-80-HMP-YLW",
+        "name": "Butter Yellow",
+        "price": 449,
+        "mrp": 449,
+        "stock": 25,
+        "imageUrl": "/images/hampers/couple-peony-yellow.webp"
+      },
+      {
+        "id": "var-couple-and-dual-peony-gift-box-hamper-org",
+        "sku": "RUH-80-HMP-ORG",
+        "name": "Tangerine Orange",
+        "price": 449,
+        "mrp": 449,
+        "stock": 25,
+        "imageUrl": "/images/hampers/couple-peony-orange.webp"
+      },
+      {
+        "id": "var-couple-and-dual-peony-gift-box-hamper-blk",
+        "sku": "RUH-80-HMP-BLK",
+        "name": "Midnight Black",
+        "price": 449,
+        "mrp": 449,
+        "stock": 25,
+        "imageUrl": "/images/hampers/couple-peony-black.webp"
       }
     ],
     "rating": 4.9,
@@ -6988,6 +7074,1157 @@ export const PRODUCTS: Product[] = [
     "reviewCount": 20,
     "sortOrder": 103,
     "createdAt": "2026-12-27T07:50:00.000Z"
+  },
+  {
+    "id": "prod-ruh-104",
+    "title": "Couple & Ribbed Jar Gift Box Set",
+    "name": "Couple & Ribbed Jar Gift Box Set",
+    "slug": "couple-and-ribbed-jar-gift-box-set",
+    "subtitle": "Gift Hampers · Handcrafted 100% Soy Wax",
+    "description": "Luxury keepsake gift box pairing our Ivory Couple Decor Candle, a fluted ribbed jar candle, and three sculpted peony blossoms.",
+    "burnTime": "30-45 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Place candle on a heat-safe tray or coaster before burning. Keep out of drafts.",
+    "shippingDetails": "Packed securely in a cushioned gift box with sustainable honeycomb wrap. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 599,
+    "salePrice": 599,
+    "baseMrp": 599,
+    "price": 599,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-104-HMP",
+    "stock": 25,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Gift Hampers",
+      "Gifting"
+    ],
+    "weightInGrams": 550,
+    "dimensions": "8.0 x 6.0 x 4.5 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": false,
+    "isNewArrival": true,
+    "categoryId": "cat-9",
+    "categoryName": "Gift Hampers",
+    "categorySlug": "gift-hampers",
+    "images": [
+      {
+        "id": "img-couple-and-ribbed-jar-gift-box-set-1",
+        "url": "/images/hampers/couple-ribbed-box-red.webp",
+        "altText": "Couple & Ribbed Jar Gift Box Set - Crimson Red & Ivory",
+        "isPrimary": true,
+        "sortOrder": 1
+      },
+      {
+        "id": "img-couple-and-ribbed-jar-gift-box-set-2",
+        "url": "/images/hampers/couple-ribbed-box-purple.webp",
+        "altText": "Couple & Ribbed Jar Gift Box Set - Royal Purple & Ivory",
+        "isPrimary": false,
+        "sortOrder": 2
+      }
+    ],
+    "gallery": [
+      "/images/hampers/couple-ribbed-box-purple.webp"
+    ],
+    "variants": [
+      {
+        "id": "var-couple-and-ribbed-jar-gift-box-set-red",
+        "sku": "RUH-104-HMP-RED",
+        "name": "Crimson Red & Ivory",
+        "price": 599,
+        "mrp": 599,
+        "stock": 25,
+        "imageUrl": "/images/hampers/couple-ribbed-box-red.webp"
+      },
+      {
+        "id": "var-couple-and-ribbed-jar-gift-box-set-prp",
+        "sku": "RUH-104-HMP-PRP",
+        "name": "Royal Purple & Ivory",
+        "price": 599,
+        "mrp": 599,
+        "stock": 25,
+        "imageUrl": "/images/hampers/couple-ribbed-box-purple.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 21,
+    "sortOrder": 104,
+    "createdAt": "2026-12-27T08:00:00.000Z"
+  },
+  {
+    "id": "prod-ruh-105",
+    "title": "Daisy & Peony Vase Tray Set",
+    "name": "Daisy & Peony Vase Tray Set",
+    "slug": "daisy-and-peony-vase-tray-set",
+    "subtitle": "Gift Hampers · Handcrafted 100% Soy Wax",
+    "description": "Handcrafted oval concrete tray set with a fluted white vase styled with sculpted daisy stems and a matching soy wax peony candle.",
+    "burnTime": "30-45 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Place candle on a heat-safe tray or coaster before burning. Keep out of drafts.",
+    "shippingDetails": "Packed securely in a cushioned gift box with sustainable honeycomb wrap. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 799,
+    "salePrice": 799,
+    "baseMrp": 799,
+    "price": 799,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-105-HMP",
+    "stock": 25,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Gift Hampers",
+      "Gifting"
+    ],
+    "weightInGrams": 550,
+    "dimensions": "8.0 x 6.0 x 4.5 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": true,
+    "isNewArrival": true,
+    "categoryId": "cat-9",
+    "categoryName": "Gift Hampers",
+    "categorySlug": "gift-hampers",
+    "images": [
+      {
+        "id": "img-daisy-and-peony-vase-tray-set-1",
+        "url": "/images/hampers/daisy-peony-vase-pink.webp",
+        "altText": "Daisy & Peony Vase Tray Set - Blush Pink",
+        "isPrimary": true,
+        "sortOrder": 1
+      },
+      {
+        "id": "img-daisy-and-peony-vase-tray-set-2",
+        "url": "/images/hampers/daisy-peony-vase-red.webp",
+        "altText": "Daisy & Peony Vase Tray Set - Crimson Red",
+        "isPrimary": false,
+        "sortOrder": 2
+      },
+      {
+        "id": "img-daisy-and-peony-vase-tray-set-3",
+        "url": "/images/hampers/daisy-peony-vase-lavender.webp",
+        "altText": "Daisy & Peony Vase Tray Set - Lavender Purple",
+        "isPrimary": false,
+        "sortOrder": 3
+      },
+      {
+        "id": "img-daisy-and-peony-vase-tray-set-4",
+        "url": "/images/hampers/daisy-peony-vase-yellow.webp",
+        "altText": "Daisy & Peony Vase Tray Set - Butter Yellow",
+        "isPrimary": false,
+        "sortOrder": 4
+      }
+    ],
+    "gallery": [
+      "/images/hampers/daisy-peony-vase-red.webp",
+      "/images/hampers/daisy-peony-vase-lavender.webp",
+      "/images/hampers/daisy-peony-vase-yellow.webp"
+    ],
+    "variants": [
+      {
+        "id": "var-daisy-and-peony-vase-tray-set-pnk",
+        "sku": "RUH-105-HMP-PNK",
+        "name": "Blush Pink",
+        "price": 799,
+        "mrp": 799,
+        "stock": 25,
+        "imageUrl": "/images/hampers/daisy-peony-vase-pink.webp"
+      },
+      {
+        "id": "var-daisy-and-peony-vase-tray-set-red",
+        "sku": "RUH-105-HMP-RED",
+        "name": "Crimson Red",
+        "price": 799,
+        "mrp": 799,
+        "stock": 25,
+        "imageUrl": "/images/hampers/daisy-peony-vase-red.webp"
+      },
+      {
+        "id": "var-daisy-and-peony-vase-tray-set-lav",
+        "sku": "RUH-105-HMP-LAV",
+        "name": "Lavender Purple",
+        "price": 799,
+        "mrp": 799,
+        "stock": 25,
+        "imageUrl": "/images/hampers/daisy-peony-vase-lavender.webp"
+      },
+      {
+        "id": "var-daisy-and-peony-vase-tray-set-ylw",
+        "sku": "RUH-105-HMP-YLW",
+        "name": "Butter Yellow",
+        "price": 799,
+        "mrp": 799,
+        "stock": 25,
+        "imageUrl": "/images/hampers/daisy-peony-vase-yellow.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 21,
+    "sortOrder": 105,
+    "createdAt": "2026-12-27T08:00:00.000Z"
+  },
+  {
+    "id": "prod-ruh-106",
+    "title": "Daisy Flower Gift Box Set",
+    "name": "Daisy Flower Gift Box Set",
+    "slug": "daisy-flower-gift-box-set",
+    "subtitle": "Gift Hampers · Handcrafted 100% Soy Wax",
+    "description": "Joyful 5-piece daisy candle hamper combining one large daisy urli centerpiece and four matching floating daisy blooms in a crisp white gift box.",
+    "burnTime": "30-45 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Place candle on a heat-safe tray or coaster before burning. Keep out of drafts.",
+    "shippingDetails": "Packed securely in a cushioned gift box with sustainable honeycomb wrap. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 399,
+    "salePrice": 399,
+    "baseMrp": 399,
+    "price": 399,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-106-HMP",
+    "stock": 25,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Gift Hampers",
+      "Gifting"
+    ],
+    "weightInGrams": 550,
+    "dimensions": "8.0 x 6.0 x 4.5 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": true,
+    "isNewArrival": true,
+    "categoryId": "cat-9",
+    "categoryName": "Gift Hampers",
+    "categorySlug": "gift-hampers",
+    "images": [
+      {
+        "id": "img-daisy-flower-gift-box-set-1",
+        "url": "/images/hampers/daisy-box-yellow.webp",
+        "altText": "Daisy Flower Gift Box Set - Sunny Yellow & White",
+        "isPrimary": true,
+        "sortOrder": 1
+      },
+      {
+        "id": "img-daisy-flower-gift-box-set-2",
+        "url": "/images/hampers/daisy-box-crimson.webp",
+        "altText": "Daisy Flower Gift Box Set - Crimson & Blush Pink",
+        "isPrimary": false,
+        "sortOrder": 2
+      },
+      {
+        "id": "img-daisy-flower-gift-box-set-3",
+        "url": "/images/hampers/daisy-box-blue.webp",
+        "altText": "Daisy Flower Gift Box Set - Cobalt & Sky Blue",
+        "isPrimary": false,
+        "sortOrder": 3
+      },
+      {
+        "id": "img-daisy-flower-gift-box-set-4",
+        "url": "/images/hampers/daisy-box-sage.webp",
+        "altText": "Daisy Flower Gift Box Set - Sage Green & Ivory",
+        "isPrimary": false,
+        "sortOrder": 4
+      },
+      {
+        "id": "img-daisy-flower-gift-box-set-5",
+        "url": "/images/hampers/daisy-box-purple.webp",
+        "altText": "Daisy Flower Gift Box Set - Violet & Lavender",
+        "isPrimary": false,
+        "sortOrder": 5
+      },
+      {
+        "id": "img-daisy-flower-gift-box-set-6",
+        "url": "/images/hampers/daisy-box-mauve.webp",
+        "altText": "Daisy Flower Gift Box Set - Dusty Mauve & Blue",
+        "isPrimary": false,
+        "sortOrder": 6
+      }
+    ],
+    "gallery": [
+      "/images/hampers/daisy-box-crimson.webp",
+      "/images/hampers/daisy-box-blue.webp",
+      "/images/hampers/daisy-box-sage.webp",
+      "/images/hampers/daisy-box-purple.webp",
+      "/images/hampers/daisy-box-mauve.webp"
+    ],
+    "variants": [
+      {
+        "id": "var-daisy-flower-gift-box-set-ylw",
+        "sku": "RUH-106-HMP-YLW",
+        "name": "Sunny Yellow & White",
+        "price": 399,
+        "mrp": 399,
+        "stock": 25,
+        "imageUrl": "/images/hampers/daisy-box-yellow.webp"
+      },
+      {
+        "id": "var-daisy-flower-gift-box-set-crm",
+        "sku": "RUH-106-HMP-CRM",
+        "name": "Crimson & Blush Pink",
+        "price": 399,
+        "mrp": 399,
+        "stock": 25,
+        "imageUrl": "/images/hampers/daisy-box-crimson.webp"
+      },
+      {
+        "id": "var-daisy-flower-gift-box-set-blu",
+        "sku": "RUH-106-HMP-BLU",
+        "name": "Cobalt & Sky Blue",
+        "price": 399,
+        "mrp": 399,
+        "stock": 25,
+        "imageUrl": "/images/hampers/daisy-box-blue.webp"
+      },
+      {
+        "id": "var-daisy-flower-gift-box-set-sge",
+        "sku": "RUH-106-HMP-SGE",
+        "name": "Sage Green & Ivory",
+        "price": 399,
+        "mrp": 399,
+        "stock": 25,
+        "imageUrl": "/images/hampers/daisy-box-sage.webp"
+      },
+      {
+        "id": "var-daisy-flower-gift-box-set-prp",
+        "sku": "RUH-106-HMP-PRP",
+        "name": "Violet & Lavender",
+        "price": 399,
+        "mrp": 399,
+        "stock": 25,
+        "imageUrl": "/images/hampers/daisy-box-purple.webp"
+      },
+      {
+        "id": "var-daisy-flower-gift-box-set-mav",
+        "sku": "RUH-106-HMP-MAV",
+        "name": "Dusty Mauve & Blue",
+        "price": 399,
+        "mrp": 399,
+        "stock": 25,
+        "imageUrl": "/images/hampers/daisy-box-mauve.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 21,
+    "sortOrder": 106,
+    "createdAt": "2026-12-27T08:00:00.000Z"
+  },
+  {
+    "id": "prod-ruh-107",
+    "title": "Heart & Peony Gift Box Set",
+    "name": "Heart & Peony Gift Box Set",
+    "slug": "heart-and-peony-gift-box-set",
+    "subtitle": "Gift Hampers · Handcrafted 100% Soy Wax",
+    "description": "Four-piece romantic soy wax gift box featuring two knit-textured heart candles and two sculpted peony blossoms nestled in tissue.",
+    "burnTime": "30-45 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Place candle on a heat-safe tray or coaster before burning. Keep out of drafts.",
+    "shippingDetails": "Packed securely in a cushioned gift box with sustainable honeycomb wrap. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 349,
+    "salePrice": 349,
+    "baseMrp": 349,
+    "price": 349,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-107-HMP",
+    "stock": 25,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Gift Hampers",
+      "Gifting"
+    ],
+    "weightInGrams": 550,
+    "dimensions": "8.0 x 6.0 x 4.5 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": false,
+    "isNewArrival": true,
+    "categoryId": "cat-9",
+    "categoryName": "Gift Hampers",
+    "categorySlug": "gift-hampers",
+    "images": [
+      {
+        "id": "img-heart-and-peony-gift-box-set-1",
+        "url": "/images/hampers/heart-peony-box-rose.webp",
+        "altText": "Heart & Peony Gift Box Set - Dusty Rose & Ivory",
+        "isPrimary": true,
+        "sortOrder": 1
+      },
+      {
+        "id": "img-heart-and-peony-gift-box-set-2",
+        "url": "/images/hampers/heart-peony-box-blue.webp",
+        "altText": "Heart & Peony Gift Box Set - Royal Blue & Sky Blue",
+        "isPrimary": false,
+        "sortOrder": 2
+      },
+      {
+        "id": "img-heart-and-peony-gift-box-set-3",
+        "url": "/images/hampers/heart-peony-box-purple.webp",
+        "altText": "Heart & Peony Gift Box Set - Deep Purple & Lilac",
+        "isPrimary": false,
+        "sortOrder": 3
+      },
+      {
+        "id": "img-heart-and-peony-gift-box-set-4",
+        "url": "/images/hampers/heart-peony-box-red-pink.webp",
+        "altText": "Heart & Peony Gift Box Set - Crimson Red & Blush Pink",
+        "isPrimary": false,
+        "sortOrder": 4
+      },
+      {
+        "id": "img-heart-and-peony-gift-box-set-5",
+        "url": "/images/hampers/heart-peony-box-red-ivory.webp",
+        "altText": "Heart & Peony Gift Box Set - Crimson Red & Ivory",
+        "isPrimary": false,
+        "sortOrder": 5
+      }
+    ],
+    "gallery": [
+      "/images/hampers/heart-peony-box-blue.webp",
+      "/images/hampers/heart-peony-box-purple.webp",
+      "/images/hampers/heart-peony-box-red-pink.webp",
+      "/images/hampers/heart-peony-box-red-ivory.webp"
+    ],
+    "variants": [
+      {
+        "id": "var-heart-and-peony-gift-box-set-rse",
+        "sku": "RUH-107-HMP-RSE",
+        "name": "Dusty Rose & Ivory",
+        "price": 349,
+        "mrp": 349,
+        "stock": 25,
+        "imageUrl": "/images/hampers/heart-peony-box-rose.webp"
+      },
+      {
+        "id": "var-heart-and-peony-gift-box-set-blu",
+        "sku": "RUH-107-HMP-BLU",
+        "name": "Royal Blue & Sky Blue",
+        "price": 349,
+        "mrp": 349,
+        "stock": 25,
+        "imageUrl": "/images/hampers/heart-peony-box-blue.webp"
+      },
+      {
+        "id": "var-heart-and-peony-gift-box-set-prp",
+        "sku": "RUH-107-HMP-PRP",
+        "name": "Deep Purple & Lilac",
+        "price": 349,
+        "mrp": 349,
+        "stock": 25,
+        "imageUrl": "/images/hampers/heart-peony-box-purple.webp"
+      },
+      {
+        "id": "var-heart-and-peony-gift-box-set-rpk",
+        "sku": "RUH-107-HMP-RPK",
+        "name": "Crimson Red & Blush Pink",
+        "price": 349,
+        "mrp": 349,
+        "stock": 25,
+        "imageUrl": "/images/hampers/heart-peony-box-red-pink.webp"
+      },
+      {
+        "id": "var-heart-and-peony-gift-box-set-riv",
+        "sku": "RUH-107-HMP-RIV",
+        "name": "Crimson Red & Ivory",
+        "price": 349,
+        "mrp": 349,
+        "stock": 25,
+        "imageUrl": "/images/hampers/heart-peony-box-red-ivory.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 21,
+    "sortOrder": 107,
+    "createdAt": "2026-12-27T08:00:00.000Z"
+  },
+  {
+    "id": "prod-ruh-108",
+    "title": "Love Couple & Rose Gift Box Hamper",
+    "name": "Love Couple & Rose Gift Box Hamper",
+    "slug": "love-couple-and-rose-gift-box-hamper",
+    "subtitle": "Gift Hampers · Handcrafted 100% Soy Wax",
+    "description": "Window-top luxury gift box housing our embracing couple candle, fluted ribbed candle, and two sculpted rose blooms.",
+    "burnTime": "30-45 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Place candle on a heat-safe tray or coaster before burning. Keep out of drafts.",
+    "shippingDetails": "Packed securely in a cushioned gift box with sustainable honeycomb wrap. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 599,
+    "salePrice": 599,
+    "baseMrp": 599,
+    "price": 599,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-108-HMP",
+    "stock": 25,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Gift Hampers",
+      "Gifting"
+    ],
+    "weightInGrams": 550,
+    "dimensions": "8.0 x 6.0 x 4.5 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": false,
+    "isNewArrival": true,
+    "categoryId": "cat-9",
+    "categoryName": "Gift Hampers",
+    "categorySlug": "gift-hampers",
+    "images": [
+      {
+        "id": "img-love-couple-and-rose-gift-box-hamper-1",
+        "url": "/images/hampers/love-couple-box-pink.webp",
+        "altText": "Love Couple & Rose Gift Box Hamper - Dusty Rose & Ivory",
+        "isPrimary": true,
+        "sortOrder": 1
+      },
+      {
+        "id": "img-love-couple-and-rose-gift-box-hamper-2",
+        "url": "/images/hampers/love-couple-box-red.webp",
+        "altText": "Love Couple & Rose Gift Box Hamper - Crimson Red & Ivory",
+        "isPrimary": false,
+        "sortOrder": 2
+      }
+    ],
+    "gallery": [
+      "/images/hampers/love-couple-box-red.webp"
+    ],
+    "variants": [
+      {
+        "id": "var-love-couple-and-rose-gift-box-hamper-pnk",
+        "sku": "RUH-108-HMP-PNK",
+        "name": "Dusty Rose & Ivory",
+        "price": 599,
+        "mrp": 599,
+        "stock": 25,
+        "imageUrl": "/images/hampers/love-couple-box-pink.webp"
+      },
+      {
+        "id": "var-love-couple-and-rose-gift-box-hamper-red",
+        "sku": "RUH-108-HMP-RED",
+        "name": "Crimson Red & Ivory",
+        "price": 599,
+        "mrp": 599,
+        "stock": 25,
+        "imageUrl": "/images/hampers/love-couple-box-red.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 21,
+    "sortOrder": 108,
+    "createdAt": "2026-12-27T08:00:00.000Z"
+  },
+  {
+    "id": "prod-ruh-109",
+    "title": "Couple & Knit Heart Gift Box",
+    "name": "Couple & Knit Heart Gift Box",
+    "slug": "couple-and-knit-heart-gift-box",
+    "subtitle": "Gift Hampers · Handcrafted 100% Soy Wax",
+    "description": "Anniversary keepsake box pairing a satin-ribboned Ivory Couple Candle with a crimson knit-textured soy wax heart candle.",
+    "burnTime": "30-45 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Place candle on a heat-safe tray or coaster before burning. Keep out of drafts.",
+    "shippingDetails": "Packed securely in a cushioned gift box with sustainable honeycomb wrap. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 399,
+    "salePrice": 399,
+    "baseMrp": 399,
+    "price": 399,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-109-HMP",
+    "stock": 25,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Gift Hampers",
+      "Gifting"
+    ],
+    "weightInGrams": 550,
+    "dimensions": "8.0 x 6.0 x 4.5 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": false,
+    "isNewArrival": true,
+    "categoryId": "cat-9",
+    "categoryName": "Gift Hampers",
+    "categorySlug": "gift-hampers",
+    "images": [
+      {
+        "id": "img-couple-and-knit-heart-gift-box-1",
+        "url": "/images/hampers/couple-knit-heart-box.webp",
+        "altText": "Couple & Knit Heart Gift Box - Crimson Heart & Ivory Couple",
+        "isPrimary": true,
+        "sortOrder": 1
+      }
+    ],
+    "gallery": [],
+    "variants": [
+      {
+        "id": "var-couple-and-knit-heart-gift-box-red",
+        "sku": "RUH-109-HMP-RED",
+        "name": "Crimson Heart & Ivory Couple",
+        "price": 399,
+        "mrp": 399,
+        "stock": 25,
+        "imageUrl": "/images/hampers/couple-knit-heart-box.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 21,
+    "sortOrder": 109,
+    "createdAt": "2026-12-27T08:00:00.000Z"
+  },
+  {
+    "id": "prod-ruh-110",
+    "title": "Mini Flower Bouquet Cupcake Candle",
+    "name": "Mini Flower Bouquet Cupcake Candle",
+    "slug": "mini-flower-bouquet-cupcake-candle",
+    "subtitle": "Gift Hampers · Handcrafted 100% Soy Wax",
+    "description": "Handcrafted fluted cupcake-style soy wax bouquet overflowing with miniature roses, ranunculus buds, and delicate dried florals.",
+    "burnTime": "30-45 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Place candle on a heat-safe tray or coaster before burning. Keep out of drafts.",
+    "shippingDetails": "Packed securely in a cushioned gift box with sustainable honeycomb wrap. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 999,
+    "salePrice": 999,
+    "baseMrp": 999,
+    "price": 999,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-110-HMP",
+    "stock": 25,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Gift Hampers",
+      "Gifting"
+    ],
+    "weightInGrams": 550,
+    "dimensions": "8.0 x 6.0 x 4.5 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": true,
+    "isNewArrival": true,
+    "categoryId": "cat-9",
+    "categoryName": "Gift Hampers",
+    "categorySlug": "gift-hampers",
+    "images": [
+      {
+        "id": "img-mini-flower-bouquet-cupcake-candle-1",
+        "url": "/images/hampers/mini-bouquet-pink.webp",
+        "altText": "Mini Flower Bouquet Cupcake Candle - Blush Pink & Ivory",
+        "isPrimary": true,
+        "sortOrder": 1
+      },
+      {
+        "id": "img-mini-flower-bouquet-cupcake-candle-2",
+        "url": "/images/hampers/mini-bouquet-lavender.webp",
+        "altText": "Mini Flower Bouquet Cupcake Candle - Lilac Lavender & Ivory",
+        "isPrimary": false,
+        "sortOrder": 2
+      }
+    ],
+    "gallery": [
+      "/images/hampers/mini-bouquet-lavender.webp"
+    ],
+    "variants": [
+      {
+        "id": "var-mini-flower-bouquet-cupcake-candle-pnk",
+        "sku": "RUH-110-HMP-PNK",
+        "name": "Blush Pink & Ivory",
+        "price": 999,
+        "mrp": 999,
+        "stock": 25,
+        "imageUrl": "/images/hampers/mini-bouquet-pink.webp"
+      },
+      {
+        "id": "var-mini-flower-bouquet-cupcake-candle-lav",
+        "sku": "RUH-110-HMP-LAV",
+        "name": "Lilac Lavender & Ivory",
+        "price": 999,
+        "mrp": 999,
+        "stock": 25,
+        "imageUrl": "/images/hampers/mini-bouquet-lavender.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 21,
+    "sortOrder": 110,
+    "createdAt": "2026-12-27T08:00:00.000Z"
+  },
+  {
+    "id": "prod-ruh-111",
+    "title": "Mini Flower Assorted Gift Box Set",
+    "name": "Mini Flower Assorted Gift Box Set",
+    "slug": "mini-flower-assorted-gift-box-set",
+    "subtitle": "Gift Hampers · Handcrafted 100% Soy Wax",
+    "description": "Curated 4-candle botanical gift box featuring a bubble cube, daisy bloom, peony flower, and sculpted rose with mini heart accents.",
+    "burnTime": "30-45 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Place candle on a heat-safe tray or coaster before burning. Keep out of drafts.",
+    "shippingDetails": "Packed securely in a cushioned gift box with sustainable honeycomb wrap. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 349,
+    "salePrice": 349,
+    "baseMrp": 349,
+    "price": 349,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-111-HMP",
+    "stock": 25,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Gift Hampers",
+      "Gifting"
+    ],
+    "weightInGrams": 550,
+    "dimensions": "8.0 x 6.0 x 4.5 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": false,
+    "isNewArrival": true,
+    "categoryId": "cat-9",
+    "categoryName": "Gift Hampers",
+    "categorySlug": "gift-hampers",
+    "images": [
+      {
+        "id": "img-mini-flower-assorted-gift-box-set-1",
+        "url": "/images/hampers/mini-flower-box-ivory.webp",
+        "altText": "Mini Flower Assorted Gift Box Set - Cream Ivory & Blush",
+        "isPrimary": true,
+        "sortOrder": 1
+      },
+      {
+        "id": "img-mini-flower-assorted-gift-box-set-2",
+        "url": "/images/hampers/mini-flower-box-red.webp",
+        "altText": "Mini Flower Assorted Gift Box Set - Crimson & Coral Red",
+        "isPrimary": false,
+        "sortOrder": 2
+      },
+      {
+        "id": "img-mini-flower-assorted-gift-box-set-3",
+        "url": "/images/hampers/mini-flower-box-peach.webp",
+        "altText": "Mini Flower Assorted Gift Box Set - Blush Peach & Ivory",
+        "isPrimary": false,
+        "sortOrder": 3
+      },
+      {
+        "id": "img-mini-flower-assorted-gift-box-set-4",
+        "url": "/images/hampers/mini-flower-box-ruby.webp",
+        "altText": "Mini Flower Assorted Gift Box Set - Ruby Red & Ivory",
+        "isPrimary": false,
+        "sortOrder": 4
+      },
+      {
+        "id": "img-mini-flower-assorted-gift-box-set-5",
+        "url": "/images/hampers/mini-flower-box-rose.webp",
+        "altText": "Mini Flower Assorted Gift Box Set - Dusty Rose & Coral",
+        "isPrimary": false,
+        "sortOrder": 5
+      }
+    ],
+    "gallery": [
+      "/images/hampers/mini-flower-box-red.webp",
+      "/images/hampers/mini-flower-box-peach.webp",
+      "/images/hampers/mini-flower-box-ruby.webp",
+      "/images/hampers/mini-flower-box-rose.webp"
+    ],
+    "variants": [
+      {
+        "id": "var-mini-flower-assorted-gift-box-set-ivr",
+        "sku": "RUH-111-HMP-IVR",
+        "name": "Cream Ivory & Blush",
+        "price": 349,
+        "mrp": 349,
+        "stock": 25,
+        "imageUrl": "/images/hampers/mini-flower-box-ivory.webp"
+      },
+      {
+        "id": "var-mini-flower-assorted-gift-box-set-red",
+        "sku": "RUH-111-HMP-RED",
+        "name": "Crimson & Coral Red",
+        "price": 349,
+        "mrp": 349,
+        "stock": 25,
+        "imageUrl": "/images/hampers/mini-flower-box-red.webp"
+      },
+      {
+        "id": "var-mini-flower-assorted-gift-box-set-pch",
+        "sku": "RUH-111-HMP-PCH",
+        "name": "Blush Peach & Ivory",
+        "price": 349,
+        "mrp": 349,
+        "stock": 25,
+        "imageUrl": "/images/hampers/mini-flower-box-peach.webp"
+      },
+      {
+        "id": "var-mini-flower-assorted-gift-box-set-rby",
+        "sku": "RUH-111-HMP-RBY",
+        "name": "Ruby Red & Ivory",
+        "price": 349,
+        "mrp": 349,
+        "stock": 25,
+        "imageUrl": "/images/hampers/mini-flower-box-ruby.webp"
+      },
+      {
+        "id": "var-mini-flower-assorted-gift-box-set-rse",
+        "sku": "RUH-111-HMP-RSE",
+        "name": "Dusty Rose & Coral",
+        "price": 349,
+        "mrp": 349,
+        "stock": 25,
+        "imageUrl": "/images/hampers/mini-flower-box-rose.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 21,
+    "sortOrder": 111,
+    "createdAt": "2026-12-27T08:00:00.000Z"
+  },
+  {
+    "id": "prod-ruh-112",
+    "title": "Romantic Bear & Rose Greeting Gift Hamper",
+    "name": "Romantic Bear & Rose Greeting Gift Hamper",
+    "slug": "romantic-bear-and-rose-greeting-gift-hamper",
+    "subtitle": "Gift Hampers · Handcrafted 100% Soy Wax",
+    "description": "Valentine & anniversary special box featuring a rose-sculpted teddy bear, two full-bloom rose candles, knit heart candle, and a keepsake love card.",
+    "burnTime": "30-45 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Place candle on a heat-safe tray or coaster before burning. Keep out of drafts.",
+    "shippingDetails": "Packed securely in a cushioned gift box with sustainable honeycomb wrap. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 399,
+    "salePrice": 399,
+    "baseMrp": 399,
+    "price": 399,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-112-HMP",
+    "stock": 25,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Gift Hampers",
+      "Gifting"
+    ],
+    "weightInGrams": 550,
+    "dimensions": "8.0 x 6.0 x 4.5 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": false,
+    "isNewArrival": true,
+    "categoryId": "cat-9",
+    "categoryName": "Gift Hampers",
+    "categorySlug": "gift-hampers",
+    "images": [
+      {
+        "id": "img-romantic-bear-and-rose-greeting-gift-hamper-1",
+        "url": "/images/hampers/romantic-bear-hamper-magenta.webp",
+        "altText": "Romantic Bear & Rose Greeting Gift Hamper - Magenta Rose & Bear",
+        "isPrimary": true,
+        "sortOrder": 1
+      },
+      {
+        "id": "img-romantic-bear-and-rose-greeting-gift-hamper-2",
+        "url": "/images/hampers/romantic-bear-hamper-red.webp",
+        "altText": "Romantic Bear & Rose Greeting Gift Hamper - Crimson Red Rose & Bear",
+        "isPrimary": false,
+        "sortOrder": 2
+      }
+    ],
+    "gallery": [
+      "/images/hampers/romantic-bear-hamper-red.webp"
+    ],
+    "variants": [
+      {
+        "id": "var-romantic-bear-and-rose-greeting-gift-hamper-mag",
+        "sku": "RUH-112-HMP-MAG",
+        "name": "Magenta Rose & Bear",
+        "price": 399,
+        "mrp": 399,
+        "stock": 25,
+        "imageUrl": "/images/hampers/romantic-bear-hamper-magenta.webp"
+      },
+      {
+        "id": "var-romantic-bear-and-rose-greeting-gift-hamper-red",
+        "sku": "RUH-112-HMP-RED",
+        "name": "Crimson Red Rose & Bear",
+        "price": 399,
+        "mrp": 399,
+        "stock": 25,
+        "imageUrl": "/images/hampers/romantic-bear-hamper-red.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 21,
+    "sortOrder": 112,
+    "createdAt": "2026-12-27T08:00:00.000Z"
+  },
+  {
+    "id": "prod-ruh-113",
+    "title": "Teddy & Ribbed Heart Tray Set",
+    "name": "Teddy & Ribbed Heart Tray Set",
+    "slug": "teddy-and-ribbed-heart-tray-set",
+    "subtitle": "Gift Hampers · Handcrafted 100% Soy Wax",
+    "description": "Oval concrete trinket tray styled with satin ribbon, a cute rose-teddy soy candle, and a matching ribbed jar candle topped with wax hearts.",
+    "burnTime": "30-45 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Place candle on a heat-safe tray or coaster before burning. Keep out of drafts.",
+    "shippingDetails": "Packed securely in a cushioned gift box with sustainable honeycomb wrap. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 399,
+    "salePrice": 399,
+    "baseMrp": 399,
+    "price": 399,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-113-HMP",
+    "stock": 25,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Gift Hampers",
+      "Gifting"
+    ],
+    "weightInGrams": 550,
+    "dimensions": "8.0 x 6.0 x 4.5 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": false,
+    "isNewArrival": true,
+    "categoryId": "cat-9",
+    "categoryName": "Gift Hampers",
+    "categorySlug": "gift-hampers",
+    "images": [
+      {
+        "id": "img-teddy-and-ribbed-heart-tray-set-1",
+        "url": "/images/hampers/teddy-tray-pink.webp",
+        "altText": "Teddy & Ribbed Heart Tray Set - Magenta Pink Ribbon",
+        "isPrimary": true,
+        "sortOrder": 1
+      },
+      {
+        "id": "img-teddy-and-ribbed-heart-tray-set-2",
+        "url": "/images/hampers/teddy-tray-purple.webp",
+        "altText": "Teddy & Ribbed Heart Tray Set - Royal Purple Ribbon",
+        "isPrimary": false,
+        "sortOrder": 2
+      },
+      {
+        "id": "img-teddy-and-ribbed-heart-tray-set-3",
+        "url": "/images/hampers/teddy-tray-red.webp",
+        "altText": "Teddy & Ribbed Heart Tray Set - Crimson Red Ribbon",
+        "isPrimary": false,
+        "sortOrder": 3
+      },
+      {
+        "id": "img-teddy-and-ribbed-heart-tray-set-4",
+        "url": "/images/hampers/teddy-tray-violet.webp",
+        "altText": "Teddy & Ribbed Heart Tray Set - Violet Purple (Close-Up)",
+        "isPrimary": false,
+        "sortOrder": 4
+      }
+    ],
+    "gallery": [
+      "/images/hampers/teddy-tray-purple.webp",
+      "/images/hampers/teddy-tray-red.webp",
+      "/images/hampers/teddy-tray-violet.webp"
+    ],
+    "variants": [
+      {
+        "id": "var-teddy-and-ribbed-heart-tray-set-pnk",
+        "sku": "RUH-113-HMP-PNK",
+        "name": "Magenta Pink Ribbon",
+        "price": 399,
+        "mrp": 399,
+        "stock": 25,
+        "imageUrl": "/images/hampers/teddy-tray-pink.webp"
+      },
+      {
+        "id": "var-teddy-and-ribbed-heart-tray-set-prp",
+        "sku": "RUH-113-HMP-PRP",
+        "name": "Royal Purple Ribbon",
+        "price": 399,
+        "mrp": 399,
+        "stock": 25,
+        "imageUrl": "/images/hampers/teddy-tray-purple.webp"
+      },
+      {
+        "id": "var-teddy-and-ribbed-heart-tray-set-red",
+        "sku": "RUH-113-HMP-RED",
+        "name": "Crimson Red Ribbon",
+        "price": 399,
+        "mrp": 399,
+        "stock": 25,
+        "imageUrl": "/images/hampers/teddy-tray-red.webp"
+      },
+      {
+        "id": "var-teddy-and-ribbed-heart-tray-set-vlt",
+        "sku": "RUH-113-HMP-VLT",
+        "name": "Violet Purple (Close-Up)",
+        "price": 399,
+        "mrp": 399,
+        "stock": 25,
+        "imageUrl": "/images/hampers/teddy-tray-violet.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 21,
+    "sortOrder": 113,
+    "createdAt": "2026-12-27T08:00:00.000Z"
+  },
+  {
+    "id": "prod-ruh-114",
+    "title": "Teddy & Knit Heart Gift Box",
+    "name": "Teddy & Knit Heart Gift Box",
+    "slug": "teddy-and-knit-heart-gift-box",
+    "subtitle": "Gift Hampers · Handcrafted 100% Soy Wax",
+    "description": "Adorable kraft gift box pairing a rose-covered teddy bear candle with a matching knit-textured heart candle in five soft pastel & bold shades.",
+    "burnTime": "30-45 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Place candle on a heat-safe tray or coaster before burning. Keep out of drafts.",
+    "shippingDetails": "Packed securely in a cushioned gift box with sustainable honeycomb wrap. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 399,
+    "salePrice": 399,
+    "baseMrp": 399,
+    "price": 399,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-114-HMP",
+    "stock": 25,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Gift Hampers",
+      "Gifting"
+    ],
+    "weightInGrams": 550,
+    "dimensions": "8.0 x 6.0 x 4.5 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": true,
+    "isNewArrival": true,
+    "categoryId": "cat-9",
+    "categoryName": "Gift Hampers",
+    "categorySlug": "gift-hampers",
+    "images": [
+      {
+        "id": "img-teddy-and-knit-heart-gift-box-1",
+        "url": "/images/hampers/teddy-knit-heart-ivory.webp",
+        "altText": "Teddy & Knit Heart Gift Box - Ivory White",
+        "isPrimary": true,
+        "sortOrder": 1
+      },
+      {
+        "id": "img-teddy-and-knit-heart-gift-box-2",
+        "url": "/images/hampers/teddy-knit-heart-pink.webp",
+        "altText": "Teddy & Knit Heart Gift Box - Blush Pink",
+        "isPrimary": false,
+        "sortOrder": 2
+      },
+      {
+        "id": "img-teddy-and-knit-heart-gift-box-3",
+        "url": "/images/hampers/teddy-knit-heart-coral.webp",
+        "altText": "Teddy & Knit Heart Gift Box - Coral Red",
+        "isPrimary": false,
+        "sortOrder": 3
+      },
+      {
+        "id": "img-teddy-and-knit-heart-gift-box-4",
+        "url": "/images/hampers/teddy-knit-heart-yellow.webp",
+        "altText": "Teddy & Knit Heart Gift Box - Butter Yellow",
+        "isPrimary": false,
+        "sortOrder": 4
+      },
+      {
+        "id": "img-teddy-and-knit-heart-gift-box-5",
+        "url": "/images/hampers/teddy-knit-heart-blue.webp",
+        "altText": "Teddy & Knit Heart Gift Box - Dusty Slate Blue",
+        "isPrimary": false,
+        "sortOrder": 5
+      }
+    ],
+    "gallery": [
+      "/images/hampers/teddy-knit-heart-pink.webp",
+      "/images/hampers/teddy-knit-heart-coral.webp",
+      "/images/hampers/teddy-knit-heart-yellow.webp",
+      "/images/hampers/teddy-knit-heart-blue.webp"
+    ],
+    "variants": [
+      {
+        "id": "var-teddy-and-knit-heart-gift-box-ivr",
+        "sku": "RUH-114-HMP-IVR",
+        "name": "Ivory White",
+        "price": 399,
+        "mrp": 399,
+        "stock": 25,
+        "imageUrl": "/images/hampers/teddy-knit-heart-ivory.webp"
+      },
+      {
+        "id": "var-teddy-and-knit-heart-gift-box-pnk",
+        "sku": "RUH-114-HMP-PNK",
+        "name": "Blush Pink",
+        "price": 399,
+        "mrp": 399,
+        "stock": 25,
+        "imageUrl": "/images/hampers/teddy-knit-heart-pink.webp"
+      },
+      {
+        "id": "var-teddy-and-knit-heart-gift-box-crl",
+        "sku": "RUH-114-HMP-CRL",
+        "name": "Coral Red",
+        "price": 399,
+        "mrp": 399,
+        "stock": 25,
+        "imageUrl": "/images/hampers/teddy-knit-heart-coral.webp"
+      },
+      {
+        "id": "var-teddy-and-knit-heart-gift-box-ylw",
+        "sku": "RUH-114-HMP-YLW",
+        "name": "Butter Yellow",
+        "price": 399,
+        "mrp": 399,
+        "stock": 25,
+        "imageUrl": "/images/hampers/teddy-knit-heart-yellow.webp"
+      },
+      {
+        "id": "var-teddy-and-knit-heart-gift-box-blu",
+        "sku": "RUH-114-HMP-BLU",
+        "name": "Dusty Slate Blue",
+        "price": 399,
+        "mrp": 399,
+        "stock": 25,
+        "imageUrl": "/images/hampers/teddy-knit-heart-blue.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 21,
+    "sortOrder": 114,
+    "createdAt": "2026-12-27T08:00:00.000Z"
   }
 ];
 
