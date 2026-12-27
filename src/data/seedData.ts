@@ -49,7 +49,7 @@ export const CATEGORIES: Category[] = [
     name: 'Urli Candles',
     slug: 'urli-candles',
     description: 'Traditional metal & brass urlis filled with slow-burning aromatic wax for festivities.',
-    imageUrl: '/images/peacock-urli-candle-yellow.jpg',
+    imageUrl: '/images/urli/lotus-4-5-pink-sage.webp',
     sortOrder: 4,
     isFeatured: true,
   },
@@ -5444,6 +5444,1550 @@ export const PRODUCTS: Product[] = [
     "reviewCount": 19,
     "sortOrder": 87,
     "createdAt": "2026-12-14T16:50:00.000Z"
+  },
+  {
+    "id": "prod-ruh-88",
+    "title": "3.5 Inch Lotus Floral Urli Candle",
+    "name": "3.5 Inch Lotus Floral Urli Candle",
+    "slug": "3-5-inch-lotus-floral-urli-candle",
+    "subtitle": "Urli Candles · 100% Pure Soy Wax",
+    "description": "Handcrafted 3.5-inch scalloped metal urli filled with pure soy wax and crowned with a sculpted pink lotus bloom in Teal Green or Mustard Gold.",
+    "burnTime": "30-45 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Place brass/metal urli on a heat-safe coaster before burning. Keep out of drafts.",
+    "shippingDetails": "Safely packed in sustainable honeycomb paper. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 249,
+    "salePrice": 249,
+    "baseMrp": 249,
+    "price": 249,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-88-URL",
+    "stock": 25,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Indian Home Decor",
+      "Urli Candles",
+      "Festive Decor"
+    ],
+    "weightInGrams": 200,
+    "dimensions": "3.5 x 3.5 x 1.5 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": false,
+    "isNewArrival": true,
+    "categoryId": "cat-4",
+    "categoryName": "Urli Candles",
+    "categorySlug": "urli-candles",
+    "images": [
+      {
+        "id": "img-3-5-inch-lotus-floral-urli-candle-1",
+        "url": "/images/urli/floral-3-5-teal.webp",
+        "altText": "3.5 Inch Lotus Floral Urli Candle - Teal Green Base",
+        "isPrimary": true,
+        "sortOrder": 1
+      },
+      {
+        "id": "img-3-5-inch-lotus-floral-urli-candle-2",
+        "url": "/images/urli/floral-3-5-gold.webp",
+        "altText": "3.5 Inch Lotus Floral Urli Candle - Mustard Gold Base",
+        "isPrimary": false,
+        "sortOrder": 2
+      }
+    ],
+    "gallery": [
+      "/images/urli/floral-3-5-gold.webp"
+    ],
+    "variants": [
+      {
+        "id": "var-3-5-inch-lotus-floral-urli-candle-tel",
+        "sku": "RUH-88-URL-TEL",
+        "name": "Teal Green Base",
+        "price": 249,
+        "mrp": 249,
+        "stock": 25,
+        "imageUrl": "/images/urli/floral-3-5-teal.webp"
+      },
+      {
+        "id": "var-3-5-inch-lotus-floral-urli-candle-gld",
+        "sku": "RUH-88-URL-GLD",
+        "name": "Mustard Gold Base",
+        "price": 249,
+        "mrp": 249,
+        "stock": 25,
+        "imageUrl": "/images/urli/floral-3-5-gold.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 20,
+    "sortOrder": 88,
+    "createdAt": "2026-12-27T07:50:00.000Z"
+  },
+  {
+    "id": "prod-ruh-89",
+    "title": "3.5 Inch Triple Rose Urli Candle",
+    "name": "3.5 Inch Triple Rose Urli Candle",
+    "slug": "3-5-inch-triple-rose-urli-candle",
+    "subtitle": "Urli Candles · 100% Pure Soy Wax",
+    "description": "Compact 3.5-inch golden brass urli overflowing with three hand-poured soy wax roses, lush green leaves, and delicate pearl accents.",
+    "burnTime": "30-45 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Place brass/metal urli on a heat-safe coaster before burning. Keep out of drafts.",
+    "shippingDetails": "Safely packed in sustainable honeycomb paper. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 249,
+    "salePrice": 249,
+    "baseMrp": 249,
+    "price": 249,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-89-URL",
+    "stock": 25,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Indian Home Decor",
+      "Urli Candles",
+      "Festive Decor"
+    ],
+    "weightInGrams": 210,
+    "dimensions": "3.5 x 3.5 x 1.5 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": false,
+    "isNewArrival": true,
+    "categoryId": "cat-4",
+    "categoryName": "Urli Candles",
+    "categorySlug": "urli-candles",
+    "images": [
+      {
+        "id": "img-3-5-inch-triple-rose-urli-candle-1",
+        "url": "/images/urli/triple-rose-3-5-crimson.webp",
+        "altText": "3.5 Inch Triple Rose Urli Candle - Ivory, Crimson & Rose",
+        "isPrimary": true,
+        "sortOrder": 1
+      },
+      {
+        "id": "img-3-5-inch-triple-rose-urli-candle-2",
+        "url": "/images/urli/triple-rose-3-5-magenta.webp",
+        "altText": "3.5 Inch Triple Rose Urli Candle - Cream, Magenta & Blush",
+        "isPrimary": false,
+        "sortOrder": 2
+      },
+      {
+        "id": "img-3-5-inch-triple-rose-urli-candle-3",
+        "url": "/images/urli/triple-rose-3-5-pink.webp",
+        "altText": "3.5 Inch Triple Rose Urli Candle - Ivory, Hot Pink & Berry",
+        "isPrimary": false,
+        "sortOrder": 3
+      }
+    ],
+    "gallery": [
+      "/images/urli/triple-rose-3-5-magenta.webp",
+      "/images/urli/triple-rose-3-5-pink.webp"
+    ],
+    "variants": [
+      {
+        "id": "var-3-5-inch-triple-rose-urli-candle-crm",
+        "sku": "RUH-89-URL-CRM",
+        "name": "Ivory, Crimson & Rose",
+        "price": 249,
+        "mrp": 249,
+        "stock": 25,
+        "imageUrl": "/images/urli/triple-rose-3-5-crimson.webp"
+      },
+      {
+        "id": "var-3-5-inch-triple-rose-urli-candle-mag",
+        "sku": "RUH-89-URL-MAG",
+        "name": "Cream, Magenta & Blush",
+        "price": 249,
+        "mrp": 249,
+        "stock": 25,
+        "imageUrl": "/images/urli/triple-rose-3-5-magenta.webp"
+      },
+      {
+        "id": "var-3-5-inch-triple-rose-urli-candle-pnk",
+        "sku": "RUH-89-URL-PNK",
+        "name": "Ivory, Hot Pink & Berry",
+        "price": 249,
+        "mrp": 249,
+        "stock": 25,
+        "imageUrl": "/images/urli/triple-rose-3-5-pink.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 20,
+    "sortOrder": 89,
+    "createdAt": "2026-12-27T07:50:00.000Z"
+  },
+  {
+    "id": "prod-ruh-90",
+    "title": "3.5 Inch Pearl & Gold Leaf Urli Candle",
+    "name": "3.5 Inch Pearl & Gold Leaf Urli Candle",
+    "slug": "3-5-inch-pearl-and-gold-leaf-urli-candle",
+    "subtitle": "Urli Candles · 100% Pure Soy Wax",
+    "description": "Minimalist 3.5-inch golden brass urli poured with creamy ivory soy wax, embellished with luminous pearls and edible-style gold foil flakes.",
+    "burnTime": "30-45 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Place brass/metal urli on a heat-safe coaster before burning. Keep out of drafts.",
+    "shippingDetails": "Safely packed in sustainable honeycomb paper. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 249,
+    "salePrice": 249,
+    "baseMrp": 249,
+    "price": 249,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-90-URL",
+    "stock": 25,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Indian Home Decor",
+      "Urli Candles",
+      "Festive Decor"
+    ],
+    "weightInGrams": 190,
+    "dimensions": "3.5 x 3.5 x 1.5 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": false,
+    "isNewArrival": true,
+    "categoryId": "cat-4",
+    "categoryName": "Urli Candles",
+    "categorySlug": "urli-candles",
+    "images": [
+      {
+        "id": "img-3-5-inch-pearl-and-gold-leaf-urli-candle-1",
+        "url": "/images/urli/pearl-gold-3-5.webp",
+        "altText": "3.5 Inch Pearl & Gold Leaf Urli Candle - Ivory Pearl & Gold Leaf",
+        "isPrimary": true,
+        "sortOrder": 1
+      }
+    ],
+    "gallery": [],
+    "variants": [
+      {
+        "id": "var-3-5-inch-pearl-and-gold-leaf-urli-candle-ivr",
+        "sku": "RUH-90-URL-IVR",
+        "name": "Ivory Pearl & Gold Leaf",
+        "price": 249,
+        "mrp": 249,
+        "stock": 25,
+        "imageUrl": "/images/urli/pearl-gold-3-5.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 20,
+    "sortOrder": 90,
+    "createdAt": "2026-12-27T07:50:00.000Z"
+  },
+  {
+    "id": "prod-ruh-91",
+    "title": "3.5 Inch Daisy Blossom Urli Candle",
+    "name": "3.5 Inch Daisy Blossom Urli Candle",
+    "slug": "3-5-inch-daisy-blossom-urli-candle",
+    "subtitle": "Urli Candles · 100% Pure Soy Wax",
+    "description": "Delicate 3.5-inch lotus-shaped metal urli featuring a crisp sculpted daisy flower in pure soy wax across five cheerful pastel and jewel shades.",
+    "burnTime": "30-45 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Place brass/metal urli on a heat-safe coaster before burning. Keep out of drafts.",
+    "shippingDetails": "Safely packed in sustainable honeycomb paper. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 249,
+    "salePrice": 249,
+    "baseMrp": 249,
+    "price": 249,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-91-URL",
+    "stock": 25,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Indian Home Decor",
+      "Urli Candles",
+      "Festive Decor"
+    ],
+    "weightInGrams": 200,
+    "dimensions": "3.5 x 3.5 x 1.5 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": true,
+    "isNewArrival": true,
+    "categoryId": "cat-4",
+    "categoryName": "Urli Candles",
+    "categorySlug": "urli-candles",
+    "images": [
+      {
+        "id": "img-3-5-inch-daisy-blossom-urli-candle-1",
+        "url": "/images/urli/daisy-3-5-pink.webp",
+        "altText": "3.5 Inch Daisy Blossom Urli Candle - Hot Pink Daisy",
+        "isPrimary": true,
+        "sortOrder": 1
+      },
+      {
+        "id": "img-3-5-inch-daisy-blossom-urli-candle-2",
+        "url": "/images/urli/daisy-3-5-lavender.webp",
+        "altText": "3.5 Inch Daisy Blossom Urli Candle - Lavender Daisy",
+        "isPrimary": false,
+        "sortOrder": 2
+      },
+      {
+        "id": "img-3-5-inch-daisy-blossom-urli-candle-3",
+        "url": "/images/urli/daisy-3-5-blue.webp",
+        "altText": "3.5 Inch Daisy Blossom Urli Candle - Sky Blue Daisy",
+        "isPrimary": false,
+        "sortOrder": 3
+      },
+      {
+        "id": "img-3-5-inch-daisy-blossom-urli-candle-4",
+        "url": "/images/urli/daisy-3-5-red.webp",
+        "altText": "3.5 Inch Daisy Blossom Urli Candle - Crimson Red Daisy",
+        "isPrimary": false,
+        "sortOrder": 4
+      },
+      {
+        "id": "img-3-5-inch-daisy-blossom-urli-candle-5",
+        "url": "/images/urli/daisy-3-5-yellow.webp",
+        "altText": "3.5 Inch Daisy Blossom Urli Candle - Butter Yellow Daisy",
+        "isPrimary": false,
+        "sortOrder": 5
+      }
+    ],
+    "gallery": [
+      "/images/urli/daisy-3-5-lavender.webp",
+      "/images/urli/daisy-3-5-blue.webp",
+      "/images/urli/daisy-3-5-red.webp",
+      "/images/urli/daisy-3-5-yellow.webp"
+    ],
+    "variants": [
+      {
+        "id": "var-3-5-inch-daisy-blossom-urli-candle-pnk",
+        "sku": "RUH-91-URL-PNK",
+        "name": "Hot Pink Daisy",
+        "price": 249,
+        "mrp": 249,
+        "stock": 25,
+        "imageUrl": "/images/urli/daisy-3-5-pink.webp"
+      },
+      {
+        "id": "var-3-5-inch-daisy-blossom-urli-candle-lav",
+        "sku": "RUH-91-URL-LAV",
+        "name": "Lavender Daisy",
+        "price": 249,
+        "mrp": 249,
+        "stock": 25,
+        "imageUrl": "/images/urli/daisy-3-5-lavender.webp"
+      },
+      {
+        "id": "var-3-5-inch-daisy-blossom-urli-candle-blu",
+        "sku": "RUH-91-URL-BLU",
+        "name": "Sky Blue Daisy",
+        "price": 249,
+        "mrp": 249,
+        "stock": 25,
+        "imageUrl": "/images/urli/daisy-3-5-blue.webp"
+      },
+      {
+        "id": "var-3-5-inch-daisy-blossom-urli-candle-red",
+        "sku": "RUH-91-URL-RED",
+        "name": "Crimson Red Daisy",
+        "price": 249,
+        "mrp": 249,
+        "stock": 25,
+        "imageUrl": "/images/urli/daisy-3-5-red.webp"
+      },
+      {
+        "id": "var-3-5-inch-daisy-blossom-urli-candle-ylw",
+        "sku": "RUH-91-URL-YLW",
+        "name": "Butter Yellow Daisy",
+        "price": 249,
+        "mrp": 249,
+        "stock": 25,
+        "imageUrl": "/images/urli/daisy-3-5-yellow.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 20,
+    "sortOrder": 91,
+    "createdAt": "2026-12-27T07:50:00.000Z"
+  },
+  {
+    "id": "prod-ruh-92",
+    "title": "3.5 Inch Sunflower Pearl Urli Candle",
+    "name": "3.5 Inch Sunflower Pearl Urli Candle",
+    "slug": "3-5-inch-sunflower-pearl-urli-candle",
+    "subtitle": "Urli Candles · 100% Pure Soy Wax",
+    "description": "Warm 3.5-inch brass urli showcasing a golden-yellow sculpted sunflower centerpiece framed by ivory soy wax and pearlescent accents.",
+    "burnTime": "30-45 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Place brass/metal urli on a heat-safe coaster before burning. Keep out of drafts.",
+    "shippingDetails": "Safely packed in sustainable honeycomb paper. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 249,
+    "salePrice": 249,
+    "baseMrp": 249,
+    "price": 249,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-92-URL",
+    "stock": 25,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Indian Home Decor",
+      "Urli Candles",
+      "Festive Decor"
+    ],
+    "weightInGrams": 200,
+    "dimensions": "3.5 x 3.5 x 1.5 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": false,
+    "isNewArrival": true,
+    "categoryId": "cat-4",
+    "categoryName": "Urli Candles",
+    "categorySlug": "urli-candles",
+    "images": [
+      {
+        "id": "img-3-5-inch-sunflower-pearl-urli-candle-1",
+        "url": "/images/urli/sunflower-3-5.webp",
+        "altText": "3.5 Inch Sunflower Pearl Urli Candle - Golden Sunflower & Pearls",
+        "isPrimary": true,
+        "sortOrder": 1
+      }
+    ],
+    "gallery": [],
+    "variants": [
+      {
+        "id": "var-3-5-inch-sunflower-pearl-urli-candle-sun",
+        "sku": "RUH-92-URL-SUN",
+        "name": "Golden Sunflower & Pearls",
+        "price": 249,
+        "mrp": 249,
+        "stock": 25,
+        "imageUrl": "/images/urli/sunflower-3-5.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 20,
+    "sortOrder": 92,
+    "createdAt": "2026-12-27T07:50:00.000Z"
+  },
+  {
+    "id": "prod-ruh-93",
+    "title": "Daisy Cluster Urli Candle",
+    "name": "Daisy Cluster Urli Candle",
+    "slug": "daisy-cluster-urli-candle",
+    "subtitle": "Urli Candles · 100% Pure Soy Wax",
+    "description": "Richly detailed handcrafted metal urli adorned with a blooming cluster of white and yellow soy wax daisies in Midnight Blue or Sage Green.",
+    "burnTime": "30-45 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Place brass/metal urli on a heat-safe coaster before burning. Keep out of drafts.",
+    "shippingDetails": "Safely packed in sustainable honeycomb paper. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 349,
+    "salePrice": 349,
+    "baseMrp": 349,
+    "price": 349,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-93-URL",
+    "stock": 25,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Indian Home Decor",
+      "Urli Candles",
+      "Festive Decor"
+    ],
+    "weightInGrams": 320,
+    "dimensions": "4.5 x 4.5 x 1.8 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": false,
+    "isNewArrival": true,
+    "categoryId": "cat-4",
+    "categoryName": "Urli Candles",
+    "categorySlug": "urli-candles",
+    "images": [
+      {
+        "id": "img-daisy-cluster-urli-candle-1",
+        "url": "/images/urli/daisy-cluster-blue.webp",
+        "altText": "Daisy Cluster Urli Candle - Midnight Blue",
+        "isPrimary": true,
+        "sortOrder": 1
+      },
+      {
+        "id": "img-daisy-cluster-urli-candle-2",
+        "url": "/images/urli/daisy-cluster-sage.webp",
+        "altText": "Daisy Cluster Urli Candle - Sage Green",
+        "isPrimary": false,
+        "sortOrder": 2
+      }
+    ],
+    "gallery": [
+      "/images/urli/daisy-cluster-sage.webp"
+    ],
+    "variants": [
+      {
+        "id": "var-daisy-cluster-urli-candle-blu",
+        "sku": "RUH-93-URL-BLU",
+        "name": "Midnight Blue",
+        "price": 349,
+        "mrp": 349,
+        "stock": 25,
+        "imageUrl": "/images/urli/daisy-cluster-blue.webp"
+      },
+      {
+        "id": "var-daisy-cluster-urli-candle-sge",
+        "sku": "RUH-93-URL-SGE",
+        "name": "Sage Green",
+        "price": 349,
+        "mrp": 349,
+        "stock": 25,
+        "imageUrl": "/images/urli/daisy-cluster-sage.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 20,
+    "sortOrder": 93,
+    "createdAt": "2026-12-27T07:50:00.000Z"
+  },
+  {
+    "id": "prod-ruh-94",
+    "title": "4.5 Inch Gold Leaf Diwali Urli Candle",
+    "name": "4.5 Inch Gold Leaf Diwali Urli Candle",
+    "slug": "4-5-inch-gold-leaf-diwali-urli-candle",
+    "subtitle": "Urli Candles · 100% Pure Soy Wax",
+    "description": "Multi-wick 4.5-inch hammered brass urli candle infused with pure soy wax and shimmering gold leaf flakes—crafted for Diwali decor and festive gifting.",
+    "burnTime": "30-45 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Place brass/metal urli on a heat-safe coaster before burning. Keep out of drafts.",
+    "shippingDetails": "Safely packed in sustainable honeycomb paper. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 349,
+    "salePrice": 349,
+    "baseMrp": 349,
+    "price": 349,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-94-URL",
+    "stock": 25,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Indian Home Decor",
+      "Urli Candles",
+      "Festive Decor"
+    ],
+    "weightInGrams": 320,
+    "dimensions": "4.5 x 4.5 x 1.8 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": false,
+    "isNewArrival": true,
+    "categoryId": "cat-4",
+    "categoryName": "Urli Candles",
+    "categorySlug": "urli-candles",
+    "images": [
+      {
+        "id": "img-4-5-inch-gold-leaf-diwali-urli-candle-1",
+        "url": "/images/urli/diwali-4-5-gold.webp",
+        "altText": "4.5 Inch Gold Leaf Diwali Urli Candle - Gold Leaf Ivory",
+        "isPrimary": true,
+        "sortOrder": 1
+      }
+    ],
+    "gallery": [],
+    "variants": [
+      {
+        "id": "var-4-5-inch-gold-leaf-diwali-urli-candle-gld",
+        "sku": "RUH-94-URL-GLD",
+        "name": "Gold Leaf Ivory",
+        "price": 349,
+        "mrp": 349,
+        "stock": 25,
+        "imageUrl": "/images/urli/diwali-4-5-gold.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 20,
+    "sortOrder": 94,
+    "createdAt": "2026-12-27T07:50:00.000Z"
+  },
+  {
+    "id": "prod-ruh-95",
+    "title": "4.5 Inch Rose Petal Urli Candle (Rose Fragrance)",
+    "name": "4.5 Inch Rose Petal Urli Candle (Rose Fragrance)",
+    "slug": "4-5-inch-rose-petal-urli-candle",
+    "subtitle": "Urli Candles · 100% Pure Soy Wax",
+    "description": "Multi-wick 4.5-inch decorative brass urli poured with creamy soy wax, topped with real dried crimson rose petals and infused exclusively with pure Rose fragrance.",
+    "burnTime": "30-45 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Place brass/metal urli on a heat-safe coaster before burning. Keep out of drafts.",
+    "shippingDetails": "Safely packed in sustainable honeycomb paper. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 349,
+    "salePrice": 349,
+    "baseMrp": 349,
+    "price": 349,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-95-URL",
+    "stock": 25,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Indian Home Decor",
+      "Urli Candles",
+      "Festive Decor"
+    ],
+    "weightInGrams": 320,
+    "dimensions": "4.5 x 4.5 x 1.8 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": false,
+    "isNewArrival": true,
+    "categoryId": "cat-4",
+    "categoryName": "Urli Candles",
+    "categorySlug": "urli-candles",
+    "images": [
+      {
+        "id": "img-4-5-inch-rose-petal-urli-candle-1",
+        "url": "/images/urli/rose-petal-4-5.webp",
+        "altText": "4.5 Inch Rose Petal Urli Candle (Rose Fragrance) - Dried Rose Petals (Rose Scent)",
+        "isPrimary": true,
+        "sortOrder": 1
+      }
+    ],
+    "gallery": [],
+    "variants": [
+      {
+        "id": "var-4-5-inch-rose-petal-urli-candle-rse",
+        "sku": "RUH-95-URL-RSE",
+        "name": "Dried Rose Petals (Rose Scent)",
+        "price": 349,
+        "mrp": 349,
+        "stock": 25,
+        "imageUrl": "/images/urli/rose-petal-4-5.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 20,
+    "sortOrder": 95,
+    "createdAt": "2026-12-27T07:50:00.000Z"
+  },
+  {
+    "id": "prod-ruh-96",
+    "title": "4.5 Inch Festive Rose Bouquet Urli Candle",
+    "name": "4.5 Inch Festive Rose Bouquet Urli Candle",
+    "slug": "4-5-inch-festive-rose-bouquet-urli-candle",
+    "subtitle": "Urli Candles · 100% Pure Soy Wax",
+    "description": "Vibrant 4.5-inch golden urli encircled by eight sculpted magenta and sunshine-yellow soy wax roses with fresh green leaf accents.",
+    "burnTime": "30-45 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Place brass/metal urli on a heat-safe coaster before burning. Keep out of drafts.",
+    "shippingDetails": "Safely packed in sustainable honeycomb paper. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 399,
+    "salePrice": 399,
+    "baseMrp": 399,
+    "price": 399,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-96-URL",
+    "stock": 25,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Indian Home Decor",
+      "Urli Candles",
+      "Festive Decor"
+    ],
+    "weightInGrams": 320,
+    "dimensions": "4.5 x 4.5 x 1.8 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": false,
+    "isNewArrival": true,
+    "categoryId": "cat-4",
+    "categoryName": "Urli Candles",
+    "categorySlug": "urli-candles",
+    "images": [
+      {
+        "id": "img-4-5-inch-festive-rose-bouquet-urli-candle-1",
+        "url": "/images/urli/festive-4-5-roses.webp",
+        "altText": "4.5 Inch Festive Rose Bouquet Urli Candle - Magenta & Yellow Roses",
+        "isPrimary": true,
+        "sortOrder": 1
+      }
+    ],
+    "gallery": [],
+    "variants": [
+      {
+        "id": "var-4-5-inch-festive-rose-bouquet-urli-candle-myl",
+        "sku": "RUH-96-URL-MYL",
+        "name": "Magenta & Yellow Roses",
+        "price": 399,
+        "mrp": 399,
+        "stock": 25,
+        "imageUrl": "/images/urli/festive-4-5-roses.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 20,
+    "sortOrder": 96,
+    "createdAt": "2026-12-27T07:50:00.000Z"
+  },
+  {
+    "id": "prod-ruh-97",
+    "title": "4.5 Inch Lotus Urli Candle",
+    "name": "4.5 Inch Lotus Urli Candle",
+    "slug": "4-5-inch-lotus-urli-candle",
+    "subtitle": "Urli Candles · 100% Pure Soy Wax",
+    "description": "Our signature 4.5-inch handcrafted metal urli crowned with an intricate sculpted lotus bloom and shimmering botanical accents—available in 14 vibrant color combinations.",
+    "burnTime": "30-45 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Place brass/metal urli on a heat-safe coaster before burning. Keep out of drafts.",
+    "shippingDetails": "Safely packed in sustainable honeycomb paper. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 399,
+    "salePrice": 399,
+    "baseMrp": 399,
+    "price": 399,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-97-URL",
+    "stock": 25,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Indian Home Decor",
+      "Urli Candles",
+      "Festive Decor"
+    ],
+    "weightInGrams": 320,
+    "dimensions": "4.5 x 4.5 x 1.8 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": true,
+    "isNewArrival": true,
+    "categoryId": "cat-4",
+    "categoryName": "Urli Candles",
+    "categorySlug": "urli-candles",
+    "images": [
+      {
+        "id": "img-4-5-inch-lotus-urli-candle-1",
+        "url": "/images/urli/lotus-4-5-pink-sage.webp",
+        "altText": "4.5 Inch Lotus Urli Candle - Pink Peony & Sage Leaves",
+        "isPrimary": true,
+        "sortOrder": 1
+      },
+      {
+        "id": "img-4-5-inch-lotus-urli-candle-2",
+        "url": "/images/urli/lotus-4-5-blue-sage.webp",
+        "altText": "4.5 Inch Lotus Urli Candle - Cobalt Blue & Sage Leaves",
+        "isPrimary": false,
+        "sortOrder": 2
+      },
+      {
+        "id": "img-4-5-inch-lotus-urli-candle-3",
+        "url": "/images/urli/lotus-4-5-gold-sage.webp",
+        "altText": "4.5 Inch Lotus Urli Candle - Mustard Gold & Sage Leaves",
+        "isPrimary": false,
+        "sortOrder": 3
+      },
+      {
+        "id": "img-4-5-inch-lotus-urli-candle-4",
+        "url": "/images/urli/lotus-4-5-coral-sage.webp",
+        "altText": "4.5 Inch Lotus Urli Candle - Blush Coral & Sage Leaves",
+        "isPrimary": false,
+        "sortOrder": 4
+      },
+      {
+        "id": "img-4-5-inch-lotus-urli-candle-5",
+        "url": "/images/urli/lotus-4-5-red-amber.webp",
+        "altText": "4.5 Inch Lotus Urli Candle - Crimson Red & Amber Gold",
+        "isPrimary": false,
+        "sortOrder": 5
+      },
+      {
+        "id": "img-4-5-inch-lotus-urli-candle-6",
+        "url": "/images/urli/lotus-4-5-ruby-glitter.webp",
+        "altText": "4.5 Inch Lotus Urli Candle - Ruby Red & Gold Glitter",
+        "isPrimary": false,
+        "sortOrder": 6
+      },
+      {
+        "id": "img-4-5-inch-lotus-urli-candle-7",
+        "url": "/images/urli/lotus-4-5-orange-glitter.webp",
+        "altText": "4.5 Inch Lotus Urli Candle - Burnt Orange & Gold Glitter",
+        "isPrimary": false,
+        "sortOrder": 7
+      },
+      {
+        "id": "img-4-5-inch-lotus-urli-candle-8",
+        "url": "/images/urli/lotus-4-5-pink-glitter.webp",
+        "altText": "4.5 Inch Lotus Urli Candle - Blush Pink & Gold Glitter",
+        "isPrimary": false,
+        "sortOrder": 8
+      },
+      {
+        "id": "img-4-5-inch-lotus-urli-candle-9",
+        "url": "/images/urli/lotus-4-5-yellow-glitter.webp",
+        "altText": "4.5 Inch Lotus Urli Candle - Sunny Yellow & Gold Glitter",
+        "isPrimary": false,
+        "sortOrder": 9
+      },
+      {
+        "id": "img-4-5-inch-lotus-urli-candle-10",
+        "url": "/images/urli/lotus-4-5-blue-glitter.webp",
+        "altText": "4.5 Inch Lotus Urli Candle - Royal Blue & Gold Glitter",
+        "isPrimary": false,
+        "sortOrder": 10
+      },
+      {
+        "id": "img-4-5-inch-lotus-urli-candle-11",
+        "url": "/images/urli/lotus-4-5-pink-aqua.webp",
+        "altText": "4.5 Inch Lotus Urli Candle - Pink Lotus on Aqua Blue",
+        "isPrimary": false,
+        "sortOrder": 11
+      },
+      {
+        "id": "img-4-5-inch-lotus-urli-candle-12",
+        "url": "/images/urli/lotus-4-5-yellow-aqua.webp",
+        "altText": "4.5 Inch Lotus Urli Candle - Yellow Lotus on Aqua Blue",
+        "isPrimary": false,
+        "sortOrder": 12
+      },
+      {
+        "id": "img-4-5-inch-lotus-urli-candle-13",
+        "url": "/images/urli/lotus-4-5-orange-sky.webp",
+        "altText": "4.5 Inch Lotus Urli Candle - Tangerine Lotus on Sky Blue",
+        "isPrimary": false,
+        "sortOrder": 13
+      },
+      {
+        "id": "img-4-5-inch-lotus-urli-candle-14",
+        "url": "/images/urli/lotus-4-5-red-emerald.webp",
+        "altText": "4.5 Inch Lotus Urli Candle - Red Lotus & Emerald Leaves",
+        "isPrimary": false,
+        "sortOrder": 14
+      }
+    ],
+    "gallery": [
+      "/images/urli/lotus-4-5-blue-sage.webp",
+      "/images/urli/lotus-4-5-gold-sage.webp",
+      "/images/urli/lotus-4-5-coral-sage.webp",
+      "/images/urli/lotus-4-5-red-amber.webp",
+      "/images/urli/lotus-4-5-ruby-glitter.webp",
+      "/images/urli/lotus-4-5-orange-glitter.webp",
+      "/images/urli/lotus-4-5-pink-glitter.webp",
+      "/images/urli/lotus-4-5-yellow-glitter.webp",
+      "/images/urli/lotus-4-5-blue-glitter.webp",
+      "/images/urli/lotus-4-5-pink-aqua.webp",
+      "/images/urli/lotus-4-5-yellow-aqua.webp",
+      "/images/urli/lotus-4-5-orange-sky.webp",
+      "/images/urli/lotus-4-5-red-emerald.webp"
+    ],
+    "variants": [
+      {
+        "id": "var-4-5-inch-lotus-urli-candle-pks",
+        "sku": "RUH-97-URL-PKS",
+        "name": "Pink Peony & Sage Leaves",
+        "price": 399,
+        "mrp": 399,
+        "stock": 25,
+        "imageUrl": "/images/urli/lotus-4-5-pink-sage.webp"
+      },
+      {
+        "id": "var-4-5-inch-lotus-urli-candle-bls",
+        "sku": "RUH-97-URL-BLS",
+        "name": "Cobalt Blue & Sage Leaves",
+        "price": 399,
+        "mrp": 399,
+        "stock": 25,
+        "imageUrl": "/images/urli/lotus-4-5-blue-sage.webp"
+      },
+      {
+        "id": "var-4-5-inch-lotus-urli-candle-gls",
+        "sku": "RUH-97-URL-GLS",
+        "name": "Mustard Gold & Sage Leaves",
+        "price": 399,
+        "mrp": 399,
+        "stock": 25,
+        "imageUrl": "/images/urli/lotus-4-5-gold-sage.webp"
+      },
+      {
+        "id": "var-4-5-inch-lotus-urli-candle-crs",
+        "sku": "RUH-97-URL-CRS",
+        "name": "Blush Coral & Sage Leaves",
+        "price": 399,
+        "mrp": 399,
+        "stock": 25,
+        "imageUrl": "/images/urli/lotus-4-5-coral-sage.webp"
+      },
+      {
+        "id": "var-4-5-inch-lotus-urli-candle-rda",
+        "sku": "RUH-97-URL-RDA",
+        "name": "Crimson Red & Amber Gold",
+        "price": 399,
+        "mrp": 399,
+        "stock": 25,
+        "imageUrl": "/images/urli/lotus-4-5-red-amber.webp"
+      },
+      {
+        "id": "var-4-5-inch-lotus-urli-candle-rbg",
+        "sku": "RUH-97-URL-RBG",
+        "name": "Ruby Red & Gold Glitter",
+        "price": 399,
+        "mrp": 399,
+        "stock": 25,
+        "imageUrl": "/images/urli/lotus-4-5-ruby-glitter.webp"
+      },
+      {
+        "id": "var-4-5-inch-lotus-urli-candle-org",
+        "sku": "RUH-97-URL-ORG",
+        "name": "Burnt Orange & Gold Glitter",
+        "price": 399,
+        "mrp": 399,
+        "stock": 25,
+        "imageUrl": "/images/urli/lotus-4-5-orange-glitter.webp"
+      },
+      {
+        "id": "var-4-5-inch-lotus-urli-candle-pkg",
+        "sku": "RUH-97-URL-PKG",
+        "name": "Blush Pink & Gold Glitter",
+        "price": 399,
+        "mrp": 399,
+        "stock": 25,
+        "imageUrl": "/images/urli/lotus-4-5-pink-glitter.webp"
+      },
+      {
+        "id": "var-4-5-inch-lotus-urli-candle-ylg",
+        "sku": "RUH-97-URL-YLG",
+        "name": "Sunny Yellow & Gold Glitter",
+        "price": 399,
+        "mrp": 399,
+        "stock": 25,
+        "imageUrl": "/images/urli/lotus-4-5-yellow-glitter.webp"
+      },
+      {
+        "id": "var-4-5-inch-lotus-urli-candle-blg",
+        "sku": "RUH-97-URL-BLG",
+        "name": "Royal Blue & Gold Glitter",
+        "price": 399,
+        "mrp": 399,
+        "stock": 25,
+        "imageUrl": "/images/urli/lotus-4-5-blue-glitter.webp"
+      },
+      {
+        "id": "var-4-5-inch-lotus-urli-candle-pka",
+        "sku": "RUH-97-URL-PKA",
+        "name": "Pink Lotus on Aqua Blue",
+        "price": 399,
+        "mrp": 399,
+        "stock": 25,
+        "imageUrl": "/images/urli/lotus-4-5-pink-aqua.webp"
+      },
+      {
+        "id": "var-4-5-inch-lotus-urli-candle-yla",
+        "sku": "RUH-97-URL-YLA",
+        "name": "Yellow Lotus on Aqua Blue",
+        "price": 399,
+        "mrp": 399,
+        "stock": 25,
+        "imageUrl": "/images/urli/lotus-4-5-yellow-aqua.webp"
+      },
+      {
+        "id": "var-4-5-inch-lotus-urli-candle-ors",
+        "sku": "RUH-97-URL-ORS",
+        "name": "Tangerine Lotus on Sky Blue",
+        "price": 399,
+        "mrp": 399,
+        "stock": 25,
+        "imageUrl": "/images/urli/lotus-4-5-orange-sky.webp"
+      },
+      {
+        "id": "var-4-5-inch-lotus-urli-candle-rde",
+        "sku": "RUH-97-URL-RDE",
+        "name": "Red Lotus & Emerald Leaves",
+        "price": 399,
+        "mrp": 399,
+        "stock": 25,
+        "imageUrl": "/images/urli/lotus-4-5-red-emerald.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 20,
+    "sortOrder": 97,
+    "createdAt": "2026-12-27T07:50:00.000Z"
+  },
+  {
+    "id": "prod-ruh-98",
+    "title": "5.5 Inch Festive Floral Mandala Urli Candle",
+    "name": "5.5 Inch Festive Floral Mandala Urli Candle",
+    "slug": "5-5-inch-festive-floral-mandala-urli-candle",
+    "subtitle": "Urli Candles · 100% Pure Soy Wax",
+    "description": "Grand 5.5-inch festive metal urli arranged in a lush floral mandala of sculpted marigold, rose, and dahlia soy wax blooms—designed as a statement Diwali centerpiece.",
+    "burnTime": "30-45 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Place brass/metal urli on a heat-safe coaster before burning. Keep out of drafts.",
+    "shippingDetails": "Safely packed in sustainable honeycomb paper. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 499,
+    "salePrice": 499,
+    "baseMrp": 499,
+    "price": 499,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-98-URL",
+    "stock": 25,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Indian Home Decor",
+      "Urli Candles",
+      "Festive Decor"
+    ],
+    "weightInGrams": 480,
+    "dimensions": "5.5 x 5.5 x 2.0 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": true,
+    "isNewArrival": true,
+    "categoryId": "cat-4",
+    "categoryName": "Urli Candles",
+    "categorySlug": "urli-candles",
+    "images": [
+      {
+        "id": "img-5-5-inch-festive-floral-mandala-urli-candle-1",
+        "url": "/images/urli/festive-5-5-classic.webp",
+        "altText": "5.5 Inch Festive Floral Mandala Urli Candle - Classic Multicolor (Red, Yellow & Peach)",
+        "isPrimary": true,
+        "sortOrder": 1
+      },
+      {
+        "id": "img-5-5-inch-festive-floral-mandala-urli-candle-2",
+        "url": "/images/urli/festive-5-5-blush.webp",
+        "altText": "5.5 Inch Festive Floral Mandala Urli Candle - Blush Pink Base",
+        "isPrimary": false,
+        "sortOrder": 2
+      },
+      {
+        "id": "img-5-5-inch-festive-floral-mandala-urli-candle-3",
+        "url": "/images/urli/festive-5-5-marigold.webp",
+        "altText": "5.5 Inch Festive Floral Mandala Urli Candle - Sunny Marigold & Yellow",
+        "isPrimary": false,
+        "sortOrder": 3
+      },
+      {
+        "id": "img-5-5-inch-festive-floral-mandala-urli-candle-4",
+        "url": "/images/urli/festive-5-5-teal.webp",
+        "altText": "5.5 Inch Festive Floral Mandala Urli Candle - Peacock Teal & Marigold",
+        "isPrimary": false,
+        "sortOrder": 4
+      },
+      {
+        "id": "img-5-5-inch-festive-floral-mandala-urli-candle-5",
+        "url": "/images/urli/festive-5-5-crimson.webp",
+        "altText": "5.5 Inch Festive Floral Mandala Urli Candle - Crimson Red & Ivory",
+        "isPrimary": false,
+        "sortOrder": 5
+      }
+    ],
+    "gallery": [
+      "/images/urli/festive-5-5-blush.webp",
+      "/images/urli/festive-5-5-marigold.webp",
+      "/images/urli/festive-5-5-teal.webp",
+      "/images/urli/festive-5-5-crimson.webp"
+    ],
+    "variants": [
+      {
+        "id": "var-5-5-inch-festive-floral-mandala-urli-candle-cls",
+        "sku": "RUH-98-URL-CLS",
+        "name": "Classic Multicolor (Red, Yellow & Peach)",
+        "price": 499,
+        "mrp": 499,
+        "stock": 25,
+        "imageUrl": "/images/urli/festive-5-5-classic.webp"
+      },
+      {
+        "id": "var-5-5-inch-festive-floral-mandala-urli-candle-bls",
+        "sku": "RUH-98-URL-BLS",
+        "name": "Blush Pink Base",
+        "price": 499,
+        "mrp": 499,
+        "stock": 25,
+        "imageUrl": "/images/urli/festive-5-5-blush.webp"
+      },
+      {
+        "id": "var-5-5-inch-festive-floral-mandala-urli-candle-mrg",
+        "sku": "RUH-98-URL-MRG",
+        "name": "Sunny Marigold & Yellow",
+        "price": 499,
+        "mrp": 499,
+        "stock": 25,
+        "imageUrl": "/images/urli/festive-5-5-marigold.webp"
+      },
+      {
+        "id": "var-5-5-inch-festive-floral-mandala-urli-candle-tel",
+        "sku": "RUH-98-URL-TEL",
+        "name": "Peacock Teal & Marigold",
+        "price": 499,
+        "mrp": 499,
+        "stock": 25,
+        "imageUrl": "/images/urli/festive-5-5-teal.webp"
+      },
+      {
+        "id": "var-5-5-inch-festive-floral-mandala-urli-candle-crm",
+        "sku": "RUH-98-URL-CRM",
+        "name": "Crimson Red & Ivory",
+        "price": 499,
+        "mrp": 499,
+        "stock": 25,
+        "imageUrl": "/images/urli/festive-5-5-crimson.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 20,
+    "sortOrder": 98,
+    "createdAt": "2026-12-27T07:50:00.000Z"
+  },
+  {
+    "id": "prod-ruh-99",
+    "title": "Botanical Cherry Blossom Round Urli Candle",
+    "name": "Botanical Cherry Blossom Round Urli Candle",
+    "slug": "botanical-cherry-blossom-round-urli-candle",
+    "subtitle": "Urli Candles · 100% Pure Soy Wax",
+    "description": "Sleek round golden brass bowl candle topped with sculpted five-petal cherry blossoms and pearl centers in four serene pastel shades.",
+    "burnTime": "30-45 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Place brass/metal urli on a heat-safe coaster before burning. Keep out of drafts.",
+    "shippingDetails": "Safely packed in sustainable honeycomb paper. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 399,
+    "salePrice": 399,
+    "baseMrp": 399,
+    "price": 399,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-99-URL",
+    "stock": 25,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Indian Home Decor",
+      "Urli Candles",
+      "Festive Decor"
+    ],
+    "weightInGrams": 320,
+    "dimensions": "4.5 x 4.5 x 1.8 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": false,
+    "isNewArrival": true,
+    "categoryId": "cat-4",
+    "categoryName": "Urli Candles",
+    "categorySlug": "urli-candles",
+    "images": [
+      {
+        "id": "img-botanical-cherry-blossom-round-urli-candle-1",
+        "url": "/images/urli/blossom-round-pink.webp",
+        "altText": "Botanical Cherry Blossom Round Urli Candle - Blush Pink Blossoms",
+        "isPrimary": true,
+        "sortOrder": 1
+      },
+      {
+        "id": "img-botanical-cherry-blossom-round-urli-candle-2",
+        "url": "/images/urli/blossom-round-blue.webp",
+        "altText": "Botanical Cherry Blossom Round Urli Candle - Periwinkle Blue Blossoms",
+        "isPrimary": false,
+        "sortOrder": 2
+      },
+      {
+        "id": "img-botanical-cherry-blossom-round-urli-candle-3",
+        "url": "/images/urli/blossom-round-yellow.webp",
+        "altText": "Botanical Cherry Blossom Round Urli Candle - Marigold Yellow Blossoms",
+        "isPrimary": false,
+        "sortOrder": 3
+      },
+      {
+        "id": "img-botanical-cherry-blossom-round-urli-candle-4",
+        "url": "/images/urli/blossom-round-red.webp",
+        "altText": "Botanical Cherry Blossom Round Urli Candle - Crimson Red Blossoms",
+        "isPrimary": false,
+        "sortOrder": 4
+      }
+    ],
+    "gallery": [
+      "/images/urli/blossom-round-blue.webp",
+      "/images/urli/blossom-round-yellow.webp",
+      "/images/urli/blossom-round-red.webp"
+    ],
+    "variants": [
+      {
+        "id": "var-botanical-cherry-blossom-round-urli-candle-pnk",
+        "sku": "RUH-99-URL-PNK",
+        "name": "Blush Pink Blossoms",
+        "price": 399,
+        "mrp": 399,
+        "stock": 25,
+        "imageUrl": "/images/urli/blossom-round-pink.webp"
+      },
+      {
+        "id": "var-botanical-cherry-blossom-round-urli-candle-blu",
+        "sku": "RUH-99-URL-BLU",
+        "name": "Periwinkle Blue Blossoms",
+        "price": 399,
+        "mrp": 399,
+        "stock": 25,
+        "imageUrl": "/images/urli/blossom-round-blue.webp"
+      },
+      {
+        "id": "var-botanical-cherry-blossom-round-urli-candle-ylw",
+        "sku": "RUH-99-URL-YLW",
+        "name": "Marigold Yellow Blossoms",
+        "price": 399,
+        "mrp": 399,
+        "stock": 25,
+        "imageUrl": "/images/urli/blossom-round-yellow.webp"
+      },
+      {
+        "id": "var-botanical-cherry-blossom-round-urli-candle-red",
+        "sku": "RUH-99-URL-RED",
+        "name": "Crimson Red Blossoms",
+        "price": 399,
+        "mrp": 399,
+        "stock": 25,
+        "imageUrl": "/images/urli/blossom-round-red.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 20,
+    "sortOrder": 99,
+    "createdAt": "2026-12-27T07:50:00.000Z"
+  },
+  {
+    "id": "prod-ruh-100",
+    "title": "Crescent Blossom Pearl Urli Candle",
+    "name": "Crescent Blossom Pearl Urli Candle",
+    "slug": "crescent-blossom-pearl-urli-candle",
+    "subtitle": "Urli Candles · 100% Pure Soy Wax",
+    "description": "Artisanal scalloped brass urli styled with an asymmetric crescent of sculpted botanical blooms and luminous pearls.",
+    "burnTime": "30-45 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Place brass/metal urli on a heat-safe coaster before burning. Keep out of drafts.",
+    "shippingDetails": "Safely packed in sustainable honeycomb paper. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 399,
+    "salePrice": 399,
+    "baseMrp": 399,
+    "price": 399,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-100-URL",
+    "stock": 25,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Indian Home Decor",
+      "Urli Candles",
+      "Festive Decor"
+    ],
+    "weightInGrams": 320,
+    "dimensions": "4.5 x 4.5 x 1.8 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": false,
+    "isNewArrival": true,
+    "categoryId": "cat-4",
+    "categoryName": "Urli Candles",
+    "categorySlug": "urli-candles",
+    "images": [
+      {
+        "id": "img-crescent-blossom-pearl-urli-candle-1",
+        "url": "/images/urli/crescent-pink.webp",
+        "altText": "Crescent Blossom Pearl Urli Candle - Blush Pink Crescent",
+        "isPrimary": true,
+        "sortOrder": 1
+      },
+      {
+        "id": "img-crescent-blossom-pearl-urli-candle-2",
+        "url": "/images/urli/crescent-lavender.webp",
+        "altText": "Crescent Blossom Pearl Urli Candle - Lavender Crescent",
+        "isPrimary": false,
+        "sortOrder": 2
+      },
+      {
+        "id": "img-crescent-blossom-pearl-urli-candle-3",
+        "url": "/images/urli/crescent-yellow.webp",
+        "altText": "Crescent Blossom Pearl Urli Candle - Butter Yellow Crescent",
+        "isPrimary": false,
+        "sortOrder": 3
+      }
+    ],
+    "gallery": [
+      "/images/urli/crescent-lavender.webp",
+      "/images/urli/crescent-yellow.webp"
+    ],
+    "variants": [
+      {
+        "id": "var-crescent-blossom-pearl-urli-candle-pnk",
+        "sku": "RUH-100-URL-PNK",
+        "name": "Blush Pink Crescent",
+        "price": 399,
+        "mrp": 399,
+        "stock": 25,
+        "imageUrl": "/images/urli/crescent-pink.webp"
+      },
+      {
+        "id": "var-crescent-blossom-pearl-urli-candle-lav",
+        "sku": "RUH-100-URL-LAV",
+        "name": "Lavender Crescent",
+        "price": 399,
+        "mrp": 399,
+        "stock": 25,
+        "imageUrl": "/images/urli/crescent-lavender.webp"
+      },
+      {
+        "id": "var-crescent-blossom-pearl-urli-candle-ylw",
+        "sku": "RUH-100-URL-YLW",
+        "name": "Butter Yellow Crescent",
+        "price": 399,
+        "mrp": 399,
+        "stock": 25,
+        "imageUrl": "/images/urli/crescent-yellow.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 20,
+    "sortOrder": 100,
+    "createdAt": "2026-12-27T07:50:00.000Z"
+  },
+  {
+    "id": "prod-ruh-101",
+    "title": "Lotus & Mogra Festive Urli Candle",
+    "name": "Lotus & Mogra Festive Urli Candle",
+    "slug": "lotus-and-mogra-festive-urli-candle",
+    "subtitle": "Urli Candles · 100% Pure Soy Wax",
+    "description": "Traditional scalloped metal urli featuring a pink central rose surrounded by fragrant white mogra jasmine buds in pure soy wax.",
+    "burnTime": "30-45 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Place brass/metal urli on a heat-safe coaster before burning. Keep out of drafts.",
+    "shippingDetails": "Safely packed in sustainable honeycomb paper. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 349,
+    "salePrice": 349,
+    "baseMrp": 349,
+    "price": 349,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-101-URL",
+    "stock": 25,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Indian Home Decor",
+      "Urli Candles",
+      "Festive Decor"
+    ],
+    "weightInGrams": 320,
+    "dimensions": "4.5 x 4.5 x 1.8 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": false,
+    "isNewArrival": true,
+    "categoryId": "cat-4",
+    "categoryName": "Urli Candles",
+    "categorySlug": "urli-candles",
+    "images": [
+      {
+        "id": "img-lotus-and-mogra-festive-urli-candle-1",
+        "url": "/images/urli/lotus-mogra.webp",
+        "altText": "Lotus & Mogra Festive Urli Candle - Pink Bloom & Mogra Buds",
+        "isPrimary": true,
+        "sortOrder": 1
+      }
+    ],
+    "gallery": [],
+    "variants": [
+      {
+        "id": "var-lotus-and-mogra-festive-urli-candle-mog",
+        "sku": "RUH-101-URL-MOG",
+        "name": "Pink Bloom & Mogra Buds",
+        "price": 349,
+        "mrp": 349,
+        "stock": 25,
+        "imageUrl": "/images/urli/lotus-mogra.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 20,
+    "sortOrder": 101,
+    "createdAt": "2026-12-27T07:50:00.000Z"
+  },
+  {
+    "id": "prod-ruh-102",
+    "title": "White Lotus Mogra Urli Candle",
+    "name": "White Lotus Mogra Urli Candle",
+    "slug": "white-lotus-mogra-urli-candle",
+    "subtitle": "Urli Candles · 100% Pure Soy Wax",
+    "description": "Serene white sculpted lotus blossom surrounded by delicate mogra buds and pearls in your choice of Blush Pink or Brass Bowl Ivory base.",
+    "burnTime": "30-45 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Place brass/metal urli on a heat-safe coaster before burning. Keep out of drafts.",
+    "shippingDetails": "Safely packed in sustainable honeycomb paper. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 399,
+    "salePrice": 399,
+    "baseMrp": 399,
+    "price": 399,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-102-URL",
+    "stock": 25,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Indian Home Decor",
+      "Urli Candles",
+      "Festive Decor"
+    ],
+    "weightInGrams": 320,
+    "dimensions": "4.5 x 4.5 x 1.8 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": false,
+    "isNewArrival": true,
+    "categoryId": "cat-4",
+    "categoryName": "Urli Candles",
+    "categorySlug": "urli-candles",
+    "images": [
+      {
+        "id": "img-white-lotus-mogra-urli-candle-1",
+        "url": "/images/urli/white-lotus-pink.webp",
+        "altText": "White Lotus Mogra Urli Candle - Blush Pink Base",
+        "isPrimary": true,
+        "sortOrder": 1
+      },
+      {
+        "id": "img-white-lotus-mogra-urli-candle-2",
+        "url": "/images/urli/white-lotus-brass.webp",
+        "altText": "White Lotus Mogra Urli Candle - Brass Bowl Ivory Base",
+        "isPrimary": false,
+        "sortOrder": 2
+      }
+    ],
+    "gallery": [
+      "/images/urli/white-lotus-brass.webp"
+    ],
+    "variants": [
+      {
+        "id": "var-white-lotus-mogra-urli-candle-pnk",
+        "sku": "RUH-102-URL-PNK",
+        "name": "Blush Pink Base",
+        "price": 399,
+        "mrp": 399,
+        "stock": 25,
+        "imageUrl": "/images/urli/white-lotus-pink.webp"
+      },
+      {
+        "id": "var-white-lotus-mogra-urli-candle-brs",
+        "sku": "RUH-102-URL-BRS",
+        "name": "Brass Bowl Ivory Base",
+        "price": 399,
+        "mrp": 399,
+        "stock": 25,
+        "imageUrl": "/images/urli/white-lotus-brass.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 20,
+    "sortOrder": 102,
+    "createdAt": "2026-12-27T07:50:00.000Z"
+  },
+  {
+    "id": "prod-ruh-103",
+    "title": "Daisy Round Big Brass Urli Candle",
+    "name": "Daisy Round Big Brass Urli Candle",
+    "slug": "daisy-round-big-brass-urli-candle",
+    "subtitle": "Urli Candles · 100% Pure Soy Wax",
+    "description": "Generous hammered brass round urli filled with pure soy wax and adorned with bright golden sunflower blooms—ideal for center tables and garden evenings.",
+    "burnTime": "30-45 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Place brass/metal urli on a heat-safe coaster before burning. Keep out of drafts.",
+    "shippingDetails": "Safely packed in sustainable honeycomb paper. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 549,
+    "salePrice": 549,
+    "baseMrp": 549,
+    "price": 549,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-103-URL",
+    "stock": 25,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Indian Home Decor",
+      "Urli Candles",
+      "Festive Decor"
+    ],
+    "weightInGrams": 550,
+    "dimensions": "6.0 x 6.0 x 2.2 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": false,
+    "isNewArrival": true,
+    "categoryId": "cat-4",
+    "categoryName": "Urli Candles",
+    "categorySlug": "urli-candles",
+    "images": [
+      {
+        "id": "img-daisy-round-big-brass-urli-candle-1",
+        "url": "/images/urli/daisy-round-big.webp",
+        "altText": "Daisy Round Big Brass Urli Candle - Golden Sunflowers (Big Brass Urli)",
+        "isPrimary": true,
+        "sortOrder": 1
+      }
+    ],
+    "gallery": [],
+    "variants": [
+      {
+        "id": "var-daisy-round-big-brass-urli-candle-brs",
+        "sku": "RUH-103-URL-BRS",
+        "name": "Golden Sunflowers (Big Brass Urli)",
+        "price": 549,
+        "mrp": 549,
+        "stock": 25,
+        "imageUrl": "/images/urli/daisy-round-big.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 20,
+    "sortOrder": 103,
+    "createdAt": "2026-12-27T07:50:00.000Z"
   }
 ];
 
