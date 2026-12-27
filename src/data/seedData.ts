@@ -1405,12 +1405,12 @@ export const PRODUCTS: Product[] = [
     "waxType": "100% Pure Natural Soy Wax",
     "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Allow wax to melt evenly to the rim on first burn. Keep out of drafts.",
     "shippingDetails": "Safely packed in sustainable honeycomb paper. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
-    "basePrice": 399,
-    "salePrice": 399,
-    "baseMrp": 399,
-    "price": 399,
+    "basePrice": 299,
+    "salePrice": 299,
+    "baseMrp": 299,
+    "price": 299,
     "isPricePending": false,
-    "isFlaggedForReview": true,
+    "isFlaggedForReview": false,
     "sku": "RUH-24-CON",
     "stock": 25,
     "availability": "in_stock",
@@ -1432,23 +1432,75 @@ export const PRODUCTS: Product[] = [
     "categorySlug": "concrete-jar-candles",
     "images": [
       {
-        "id": "img-plumeria-concrete-jar-candle-24-1",
-        "url": "/images/concrete-jar-yellow-plumeria.webp",
-        "altText": "Plumeria Concrete Jar Candle - Fluted White Concrete Jar with Yellow Plumeria Wax",
+        "id": "img-plumeria-concrete-jar-1",
+        "url": "/images/concrete/plumeria-jar-yellow.webp",
+        "altText": "Plumeria Concrete Jar Candle - Butter Yellow Plumeria",
         "isPrimary": true,
         "sortOrder": 1
+      },
+      {
+        "id": "img-plumeria-concrete-jar-2",
+        "url": "/images/concrete/plumeria-jar-coral.webp",
+        "altText": "Plumeria Concrete Jar Candle - Coral Peach Plumeria",
+        "isPrimary": false,
+        "sortOrder": 2
+      },
+      {
+        "id": "img-plumeria-concrete-jar-3",
+        "url": "/images/concrete/plumeria-jar-pink.webp",
+        "altText": "Plumeria Concrete Jar Candle - Hot Pink Plumeria",
+        "isPrimary": false,
+        "sortOrder": 3
+      },
+      {
+        "id": "img-plumeria-concrete-jar-4",
+        "url": "/images/concrete/plumeria-jar-ivory.webp",
+        "altText": "Plumeria Concrete Jar Candle - Ivory White Plumeria",
+        "isPrimary": false,
+        "sortOrder": 4
       }
     ],
-    "gallery": [],
+    "gallery": [
+      "/images/concrete/plumeria-jar-coral.webp",
+      "/images/concrete/plumeria-jar-pink.webp",
+      "/images/concrete/plumeria-jar-ivory.webp"
+    ],
     "variants": [
       {
-        "id": "var-plumeria-concrete-jar-candle-24-std",
-        "sku": "RUH-24-CON-STD",
-        "name": "Standard Edition",
-        "price": 399,
-        "mrp": 399,
+        "id": "var-plumeria-concrete-jar-ylw",
+        "sku": "RUH-24-CON-YLW",
+        "name": "Butter Yellow Plumeria",
+        "price": 299,
+        "mrp": 299,
         "stock": 25,
-        "imageUrl": "/images/concrete-jar-yellow-plumeria.webp"
+        "imageUrl": "/images/concrete/plumeria-jar-yellow.webp"
+      },
+      {
+        "id": "var-plumeria-concrete-jar-crl",
+        "sku": "RUH-24-CON-CRL",
+        "name": "Coral Peach Plumeria",
+        "price": 299,
+        "mrp": 299,
+        "stock": 25,
+        "imageUrl": "/images/concrete/plumeria-jar-coral.webp"
+      },
+      {
+        "id": "var-plumeria-concrete-jar-pnk",
+        "sku": "RUH-24-CON-PNK",
+        "name": "Hot Pink Plumeria",
+        "price": 299,
+        "mrp": 299,
+        "stock": 25,
+        "imageUrl": "/images/concrete/plumeria-jar-pink.webp"
+      },
+      {
+        "id": "var-plumeria-concrete-jar-ivr",
+        "sku": "RUH-24-CON-IVR",
+        "name": "Ivory White Plumeria",
+        "price": 299,
+        "mrp": 299,
+        "stock": 25,
+        "imageUrl": "/images/concrete/plumeria-jar-ivory.webp"
       }
     ],
     "rating": 4.9,
@@ -2200,11 +2252,11 @@ export const PRODUCTS: Product[] = [
     "waxType": "100% Pure Natural Soy Wax",
     "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Allow wax to melt evenly to the rim on first burn. Keep out of drafts.",
     "shippingDetails": "Safely packed in sustainable honeycomb paper. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
-    "basePrice": 0,
-    "salePrice": 0,
-    "baseMrp": 0,
-    "price": 0,
-    "isPricePending": true,
+    "basePrice": 299,
+    "salePrice": 299,
+    "baseMrp": 299,
+    "price": 299,
+    "isPricePending": false,
     "isFlaggedForReview": false,
     "sku": "RUH-44-CON",
     "stock": 25,
@@ -2240,8 +2292,8 @@ export const PRODUCTS: Product[] = [
         "id": "var-daisy-in-ribbed-white-jar-std",
         "sku": "RUH-44-CON-STD",
         "name": "Standard Edition",
-        "price": 0,
-        "mrp": 0,
+        "price": 299,
+        "mrp": 299,
         "stock": 25,
         "imageUrl": "/images/concrete-jar-pink-daisy-trio.webp"
       }
@@ -2989,66 +3041,109 @@ export const PRODUCTS: Product[] = [
     "categorySlug": "concrete-jar-candles",
     "images": [
       {
-        "id": "img-daisy-flower-concrete-jar-candle-1",
-        "url": "/images/daisy-flower-concrete-jar-trio.webp",
-        "altText": "Daisy Flower Concrete Jar Candle - Fluted White Concrete Jar Trio",
+        "id": "img-daisy-flower-concrete-jar-1",
+        "url": "/images/concrete/daisy-jar-yellow-center.webp",
+        "altText": "Daisy Flower Concrete Jar Candle - Yellow Center & White",
         "isPrimary": true,
         "sortOrder": 1
       },
       {
-        "id": "img-daisy-flower-concrete-jar-candle-2",
-        "url": "/images/concrete-jar-pink-daisy.webp",
-        "altText": "Daisy Flower Concrete Jar Candle - Pink Edition",
+        "id": "img-daisy-flower-concrete-jar-2",
+        "url": "/images/concrete/daisy-jar-sunflower.webp",
+        "altText": "Daisy Flower Concrete Jar Candle - Bright Sunflower Yellow",
         "isPrimary": false,
         "sortOrder": 2
       },
       {
-        "id": "img-daisy-flower-concrete-jar-candle-3",
-        "url": "/images/concrete-jar-lavender-daisy.webp",
-        "altText": "Daisy Flower Concrete Jar Candle - Lavender Edition",
+        "id": "img-daisy-flower-concrete-jar-3",
+        "url": "/images/concrete/daisy-jar-pink-center.webp",
+        "altText": "Daisy Flower Concrete Jar Candle - Pink Center & White",
         "isPrimary": false,
         "sortOrder": 3
       },
       {
-        "id": "img-daisy-flower-concrete-jar-candle-4",
-        "url": "/images/concrete-jar-blue-daisy.webp",
-        "altText": "Daisy Flower Concrete Jar Candle - Blue Edition",
+        "id": "img-daisy-flower-concrete-jar-4",
+        "url": "/images/concrete/daisy-jar-coral-center.webp",
+        "altText": "Daisy Flower Concrete Jar Candle - Coral Peach Center",
         "isPrimary": false,
         "sortOrder": 4
+      },
+      {
+        "id": "img-daisy-flower-concrete-jar-5",
+        "url": "/images/concrete/daisy-jar-butter-center.webp",
+        "altText": "Daisy Flower Concrete Jar Candle - Butter Yellow Center",
+        "isPrimary": false,
+        "sortOrder": 5
+      },
+      {
+        "id": "img-daisy-flower-concrete-jar-6",
+        "url": "/images/concrete/daisy-jar-blush-pink.webp",
+        "altText": "Daisy Flower Concrete Jar Candle - Soft Blush Pink Daisy",
+        "isPrimary": false,
+        "sortOrder": 6
       }
     ],
     "gallery": [
-      "/images/concrete-jar-pink-daisy.webp",
-      "/images/concrete-jar-lavender-daisy.webp",
-      "/images/concrete-jar-blue-daisy.webp"
+      "/images/concrete/daisy-jar-sunflower.webp",
+      "/images/concrete/daisy-jar-pink-center.webp",
+      "/images/concrete/daisy-jar-coral-center.webp",
+      "/images/concrete/daisy-jar-butter-center.webp",
+      "/images/concrete/daisy-jar-blush-pink.webp"
     ],
     "variants": [
       {
-        "id": "var-daisy-flower-concrete-jar-candle-pink",
+        "id": "var-daisy-flower-concrete-jar-ylw",
+        "sku": "RUH-58-CON-YLW",
+        "name": "Yellow Center & White",
+        "price": 299,
+        "mrp": 299,
+        "stock": 25,
+        "imageUrl": "/images/concrete/daisy-jar-yellow-center.webp"
+      },
+      {
+        "id": "var-daisy-flower-concrete-jar-sun",
+        "sku": "RUH-58-CON-SUN",
+        "name": "Bright Sunflower Yellow",
+        "price": 299,
+        "mrp": 299,
+        "stock": 25,
+        "imageUrl": "/images/concrete/daisy-jar-sunflower.webp"
+      },
+      {
+        "id": "var-daisy-flower-concrete-jar-pnk",
         "sku": "RUH-58-CON-PNK",
-        "name": "Pink",
+        "name": "Pink Center & White",
         "price": 299,
         "mrp": 299,
         "stock": 25,
-        "imageUrl": "/images/concrete-jar-pink-daisy.webp"
+        "imageUrl": "/images/concrete/daisy-jar-pink-center.webp"
       },
       {
-        "id": "var-daisy-flower-concrete-jar-candle-lav",
-        "sku": "RUH-58-CON-LAV",
-        "name": "Lavender",
+        "id": "var-daisy-flower-concrete-jar-crl",
+        "sku": "RUH-58-CON-CRL",
+        "name": "Coral Peach Center",
         "price": 299,
         "mrp": 299,
         "stock": 25,
-        "imageUrl": "/images/concrete-jar-lavender-daisy.webp"
+        "imageUrl": "/images/concrete/daisy-jar-coral-center.webp"
       },
       {
-        "id": "var-daisy-flower-concrete-jar-candle-blu",
-        "sku": "RUH-58-CON-BLU",
-        "name": "Blue",
+        "id": "var-daisy-flower-concrete-jar-btr",
+        "sku": "RUH-58-CON-BTR",
+        "name": "Butter Yellow Center",
         "price": 299,
         "mrp": 299,
         "stock": 25,
-        "imageUrl": "/images/concrete-jar-blue-daisy.webp"
+        "imageUrl": "/images/concrete/daisy-jar-butter-center.webp"
+      },
+      {
+        "id": "var-daisy-flower-concrete-jar-bls",
+        "sku": "RUH-58-CON-BLS",
+        "name": "Soft Blush Pink Daisy",
+        "price": 299,
+        "mrp": 299,
+        "stock": 25,
+        "imageUrl": "/images/concrete/daisy-jar-blush-pink.webp"
       }
     ],
     "rating": 4.9,
@@ -8225,6 +8320,1629 @@ export const PRODUCTS: Product[] = [
     "reviewCount": 21,
     "sortOrder": 114,
     "createdAt": "2026-12-27T08:00:00.000Z"
+  },
+  {
+    "id": "prod-ruh-115",
+    "title": "Concrete Couple, Vase & Peony Round Tray Set",
+    "name": "Concrete Couple, Vase & Peony Round Tray Set",
+    "slug": "concrete-couple-vase-and-peony-round-tray-set",
+    "subtitle": "Concrete Jar Candles · 100% Pure Soy Wax",
+    "description": "Statement luxury concrete decor set featuring a round concrete tray, embracing couple sculpture, fluted vase with pampas plumes, and a sculpted ivory peony candle.",
+    "burnTime": "30-45 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Place concrete jar on a heat-safe coaster before burning. Keep out of drafts.",
+    "shippingDetails": "Safely packed in cushioned honeycomb wrap. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 1099,
+    "salePrice": 1099,
+    "baseMrp": 1099,
+    "price": 1099,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-115-CON",
+    "stock": 25,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Concrete Jar Candles",
+      "Indian Home Decor"
+    ],
+    "weightInGrams": 950,
+    "dimensions": "9.5 x 9.5 x 6.5 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": true,
+    "isNewArrival": true,
+    "categoryId": "cat-3",
+    "categoryName": "Concrete Jar Candles",
+    "categorySlug": "concrete-jar-candles",
+    "images": [
+      {
+        "id": "img-concrete-couple-vase-and-peony-round-tray-set-1",
+        "url": "/images/concrete/couple-vase-peony-round-tray.webp",
+        "altText": "Concrete Couple, Vase & Peony Round Tray Set - Ivory & White Round Tray",
+        "isPrimary": true,
+        "sortOrder": 1
+      }
+    ],
+    "gallery": [],
+    "variants": [
+      {
+        "id": "var-concrete-couple-vase-and-peony-round-tray-set-wht",
+        "sku": "RUH-115-CON-WHT",
+        "name": "Ivory & White Round Tray",
+        "price": 1099,
+        "mrp": 1099,
+        "stock": 25,
+        "imageUrl": "/images/concrete/couple-vase-peony-round-tray.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 20,
+    "sortOrder": 115,
+    "createdAt": "2026-12-27T08:15:00.000Z"
+  },
+  {
+    "id": "prod-ruh-116",
+    "title": "Concrete Ribbed Swirl Candle & Bubble Tray",
+    "name": "Concrete Ribbed Swirl Candle & Bubble Tray",
+    "slug": "concrete-ribbed-swirl-candle-and-bubble-tray",
+    "subtitle": "Concrete Jar Candles · 100% Pure Soy Wax",
+    "description": "Architectural ribbed swirl soy wax pillar candle paired with a sculptural pearl-beaded concrete bubble tray.",
+    "burnTime": "30-45 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Place concrete jar on a heat-safe coaster before burning. Keep out of drafts.",
+    "shippingDetails": "Safely packed in cushioned honeycomb wrap. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 499,
+    "salePrice": 499,
+    "baseMrp": 499,
+    "price": 499,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-116-CON",
+    "stock": 25,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Concrete Jar Candles",
+      "Indian Home Decor"
+    ],
+    "weightInGrams": 320,
+    "dimensions": "3.5 x 3.5 x 3.0 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": false,
+    "isNewArrival": true,
+    "categoryId": "cat-3",
+    "categoryName": "Concrete Jar Candles",
+    "categorySlug": "concrete-jar-candles",
+    "images": [
+      {
+        "id": "img-concrete-ribbed-swirl-candle-and-bubble-tray-1",
+        "url": "/images/concrete/ribbed-swirl-bubble-tray.webp",
+        "altText": "Concrete Ribbed Swirl Candle & Bubble Tray - Ivory Swirl & Bubble Tray",
+        "isPrimary": true,
+        "sortOrder": 1
+      }
+    ],
+    "gallery": [],
+    "variants": [
+      {
+        "id": "var-concrete-ribbed-swirl-candle-and-bubble-tray-ivr",
+        "sku": "RUH-116-CON-IVR",
+        "name": "Ivory Swirl & Bubble Tray",
+        "price": 499,
+        "mrp": 499,
+        "stock": 25,
+        "imageUrl": "/images/concrete/ribbed-swirl-bubble-tray.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 20,
+    "sortOrder": 116,
+    "createdAt": "2026-12-27T08:15:00.000Z"
+  },
+  {
+    "id": "prod-ruh-117",
+    "title": "Peony on Bubble Concrete Tray",
+    "name": "Peony on Bubble Concrete Tray",
+    "slug": "peony-on-bubble-concrete-tray",
+    "subtitle": "Concrete Jar Candles · 100% Pure Soy Wax",
+    "description": "Hand-poured blush pink peony blossom soy candle presented on a minimalist round beaded concrete coaster tray.",
+    "burnTime": "30-45 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Place concrete jar on a heat-safe coaster before burning. Keep out of drafts.",
+    "shippingDetails": "Safely packed in cushioned honeycomb wrap. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 349,
+    "salePrice": 349,
+    "baseMrp": 349,
+    "price": 349,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-117-CON",
+    "stock": 25,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Concrete Jar Candles",
+      "Indian Home Decor"
+    ],
+    "weightInGrams": 320,
+    "dimensions": "3.5 x 3.5 x 3.0 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": false,
+    "isNewArrival": true,
+    "categoryId": "cat-3",
+    "categoryName": "Concrete Jar Candles",
+    "categorySlug": "concrete-jar-candles",
+    "images": [
+      {
+        "id": "img-peony-on-bubble-concrete-tray-1",
+        "url": "/images/concrete/peony-bubble-tray.webp",
+        "altText": "Peony on Bubble Concrete Tray - Blush Pink Peony",
+        "isPrimary": true,
+        "sortOrder": 1
+      }
+    ],
+    "gallery": [],
+    "variants": [
+      {
+        "id": "var-peony-on-bubble-concrete-tray-pnk",
+        "sku": "RUH-117-CON-PNK",
+        "name": "Blush Pink Peony",
+        "price": 349,
+        "mrp": 349,
+        "stock": 25,
+        "imageUrl": "/images/concrete/peony-bubble-tray.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 20,
+    "sortOrder": 117,
+    "createdAt": "2026-12-27T08:15:00.000Z"
+  },
+  {
+    "id": "prod-ruh-118",
+    "title": "Ribbed Concrete Vase with Bubble Tray",
+    "name": "Ribbed Concrete Vase with Bubble Tray",
+    "slug": "ribbed-concrete-vase-with-bubble-tray",
+    "subtitle": "Concrete Jar Candles · 100% Pure Soy Wax",
+    "description": "Fluted matte white concrete vase paired with a beaded bubble tray and dried bunny-tail botanicals.",
+    "burnTime": "30-45 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Place concrete jar on a heat-safe coaster before burning. Keep out of drafts.",
+    "shippingDetails": "Safely packed in cushioned honeycomb wrap. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 499,
+    "salePrice": 499,
+    "baseMrp": 499,
+    "price": 499,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-118-CON",
+    "stock": 25,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Concrete Jar Candles",
+      "Indian Home Decor"
+    ],
+    "weightInGrams": 320,
+    "dimensions": "3.5 x 3.5 x 3.0 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": false,
+    "isNewArrival": true,
+    "categoryId": "cat-3",
+    "categoryName": "Concrete Jar Candles",
+    "categorySlug": "concrete-jar-candles",
+    "images": [
+      {
+        "id": "img-ribbed-concrete-vase-with-bubble-tray-1",
+        "url": "/images/concrete/vase-bubble-tray.webp",
+        "altText": "Ribbed Concrete Vase with Bubble Tray - Matte White Vase & Tray",
+        "isPrimary": true,
+        "sortOrder": 1
+      }
+    ],
+    "gallery": [],
+    "variants": [
+      {
+        "id": "var-ribbed-concrete-vase-with-bubble-tray-wht",
+        "sku": "RUH-118-CON-WHT",
+        "name": "Matte White Vase & Tray",
+        "price": 499,
+        "mrp": 499,
+        "stock": 25,
+        "imageUrl": "/images/concrete/vase-bubble-tray.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 20,
+    "sortOrder": 118,
+    "createdAt": "2026-12-27T08:15:00.000Z"
+  },
+  {
+    "id": "prod-ruh-119",
+    "title": "Couple Sculpture with Bubble Tray",
+    "name": "Couple Sculpture with Bubble Tray",
+    "slug": "couple-sculpture-with-bubble-tray",
+    "subtitle": "Concrete Jar Candles · 100% Pure Soy Wax",
+    "description": "Sculptural embracing couple soy wax candle resting atop a matching beaded concrete bubble coaster tray.",
+    "burnTime": "30-45 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Place concrete jar on a heat-safe coaster before burning. Keep out of drafts.",
+    "shippingDetails": "Safely packed in cushioned honeycomb wrap. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 499,
+    "salePrice": 499,
+    "baseMrp": 499,
+    "price": 499,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-119-CON",
+    "stock": 25,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Concrete Jar Candles",
+      "Indian Home Decor"
+    ],
+    "weightInGrams": 320,
+    "dimensions": "3.5 x 3.5 x 3.0 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": false,
+    "isNewArrival": true,
+    "categoryId": "cat-3",
+    "categoryName": "Concrete Jar Candles",
+    "categorySlug": "concrete-jar-candles",
+    "images": [
+      {
+        "id": "img-couple-sculpture-with-bubble-tray-1",
+        "url": "/images/concrete/couple-bubble-tray.webp",
+        "altText": "Couple Sculpture with Bubble Tray - Ivory Couple & Bubble Tray",
+        "isPrimary": true,
+        "sortOrder": 1
+      }
+    ],
+    "gallery": [],
+    "variants": [
+      {
+        "id": "var-couple-sculpture-with-bubble-tray-ivr",
+        "sku": "RUH-119-CON-IVR",
+        "name": "Ivory Couple & Bubble Tray",
+        "price": 499,
+        "mrp": 499,
+        "stock": 25,
+        "imageUrl": "/images/concrete/couple-bubble-tray.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 20,
+    "sortOrder": 119,
+    "createdAt": "2026-12-27T08:15:00.000Z"
+  },
+  {
+    "id": "prod-ruh-120",
+    "title": "Concrete Oval Daisy Pond Candle",
+    "name": "Concrete Oval Daisy Pond Candle",
+    "slug": "concrete-oval-daisy-pond-candle",
+    "subtitle": "Concrete Jar Candles · 100% Pure Soy Wax",
+    "description": "Hand-cast oval concrete tray poured with sunlit yellow soy wax, floating daisy blossoms, and pearl accents.",
+    "burnTime": "30-45 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Place concrete jar on a heat-safe coaster before burning. Keep out of drafts.",
+    "shippingDetails": "Safely packed in cushioned honeycomb wrap. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 349,
+    "salePrice": 349,
+    "baseMrp": 349,
+    "price": 349,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-120-CON",
+    "stock": 25,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Concrete Jar Candles",
+      "Indian Home Decor"
+    ],
+    "weightInGrams": 320,
+    "dimensions": "3.5 x 3.5 x 3.0 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": false,
+    "isNewArrival": true,
+    "categoryId": "cat-3",
+    "categoryName": "Concrete Jar Candles",
+    "categorySlug": "concrete-jar-candles",
+    "images": [
+      {
+        "id": "img-concrete-oval-daisy-pond-candle-1",
+        "url": "/images/concrete/oval-daisy-pond.webp",
+        "altText": "Concrete Oval Daisy Pond Candle - Sunny Yellow Daisy Pond",
+        "isPrimary": true,
+        "sortOrder": 1
+      }
+    ],
+    "gallery": [],
+    "variants": [
+      {
+        "id": "var-concrete-oval-daisy-pond-candle-ylw",
+        "sku": "RUH-120-CON-YLW",
+        "name": "Sunny Yellow Daisy Pond",
+        "price": 349,
+        "mrp": 349,
+        "stock": 25,
+        "imageUrl": "/images/concrete/oval-daisy-pond.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 20,
+    "sortOrder": 120,
+    "createdAt": "2026-12-27T08:15:00.000Z"
+  },
+  {
+    "id": "prod-ruh-121",
+    "title": "Concrete Tray & Lotus Bowl Set",
+    "name": "Concrete Tray & Lotus Bowl Set",
+    "slug": "concrete-tray-and-lotus-bowl-set",
+    "subtitle": "Concrete Jar Candles · 100% Pure Soy Wax",
+    "description": "Coordinated matte white oval concrete tray pairing a fluted reed-diffuser vase with a sculpted lotus concrete candle bowl.",
+    "burnTime": "30-45 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Place concrete jar on a heat-safe coaster before burning. Keep out of drafts.",
+    "shippingDetails": "Safely packed in cushioned honeycomb wrap. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 549,
+    "salePrice": 549,
+    "baseMrp": 549,
+    "price": 549,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-121-CON",
+    "stock": 25,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Concrete Jar Candles",
+      "Indian Home Decor"
+    ],
+    "weightInGrams": 320,
+    "dimensions": "3.5 x 3.5 x 3.0 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": false,
+    "isNewArrival": true,
+    "categoryId": "cat-3",
+    "categoryName": "Concrete Jar Candles",
+    "categorySlug": "concrete-jar-candles",
+    "images": [
+      {
+        "id": "img-concrete-tray-and-lotus-bowl-set-1",
+        "url": "/images/concrete/tray-lotus-bowl-set.webp",
+        "altText": "Concrete Tray & Lotus Bowl Set - Matte White Set",
+        "isPrimary": true,
+        "sortOrder": 1
+      }
+    ],
+    "gallery": [],
+    "variants": [
+      {
+        "id": "var-concrete-tray-and-lotus-bowl-set-wht",
+        "sku": "RUH-121-CON-WHT",
+        "name": "Matte White Set",
+        "price": 549,
+        "mrp": 549,
+        "stock": 25,
+        "imageUrl": "/images/concrete/tray-lotus-bowl-set.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 20,
+    "sortOrder": 121,
+    "createdAt": "2026-12-27T08:15:00.000Z"
+  },
+  {
+    "id": "prod-ruh-122",
+    "title": "Ribbed White Concrete Jar Candle",
+    "name": "Ribbed White Concrete Jar Candle",
+    "slug": "ribbed-white-concrete-jar-candle",
+    "subtitle": "Concrete Jar Candles · 100% Pure Soy Wax",
+    "description": "Minimalist fluted white concrete jar poured with 100% pure creamy soy wax for a warm, clean-burning glow.",
+    "burnTime": "30-45 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Place concrete jar on a heat-safe coaster before burning. Keep out of drafts.",
+    "shippingDetails": "Safely packed in cushioned honeycomb wrap. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 299,
+    "salePrice": 299,
+    "baseMrp": 299,
+    "price": 299,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-122-CON",
+    "stock": 25,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Concrete Jar Candles",
+      "Indian Home Decor"
+    ],
+    "weightInGrams": 320,
+    "dimensions": "3.5 x 3.5 x 3.0 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": false,
+    "isNewArrival": true,
+    "categoryId": "cat-3",
+    "categoryName": "Concrete Jar Candles",
+    "categorySlug": "concrete-jar-candles",
+    "images": [
+      {
+        "id": "img-ribbed-white-concrete-jar-candle-1",
+        "url": "/images/concrete/ribbed-white-jar-lit.webp",
+        "altText": "Ribbed White Concrete Jar Candle - Pure Ivory Wax",
+        "isPrimary": true,
+        "sortOrder": 1
+      }
+    ],
+    "gallery": [],
+    "variants": [
+      {
+        "id": "var-ribbed-white-concrete-jar-candle-wht",
+        "sku": "RUH-122-CON-WHT",
+        "name": "Pure Ivory Wax",
+        "price": 299,
+        "mrp": 299,
+        "stock": 25,
+        "imageUrl": "/images/concrete/ribbed-white-jar-lit.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 20,
+    "sortOrder": 122,
+    "createdAt": "2026-12-27T08:15:00.000Z"
+  },
+  {
+    "id": "prod-ruh-123",
+    "title": "Concrete Lotus Pond Candle",
+    "name": "Concrete Lotus Pond Candle",
+    "slug": "concrete-lotus-pond-candle",
+    "subtitle": "Concrete Jar Candles · 100% Pure Soy Wax",
+    "description": "Artisanal round concrete bowl crafted into a serene miniature lotus pond with translucent blue gel water, lily pads, pearls, and sculpted lotus blooms.",
+    "burnTime": "30-45 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Place concrete jar on a heat-safe coaster before burning. Keep out of drafts.",
+    "shippingDetails": "Safely packed in cushioned honeycomb wrap. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 699,
+    "salePrice": 699,
+    "baseMrp": 699,
+    "price": 699,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-123-CON",
+    "stock": 25,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Concrete Jar Candles",
+      "Indian Home Decor"
+    ],
+    "weightInGrams": 580,
+    "dimensions": "5.2 x 5.2 x 2.2 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": true,
+    "isNewArrival": true,
+    "categoryId": "cat-3",
+    "categoryName": "Concrete Jar Candles",
+    "categorySlug": "concrete-jar-candles",
+    "images": [
+      {
+        "id": "img-concrete-lotus-pond-candle-1",
+        "url": "/images/concrete/lotus-pond-aqua.webp",
+        "altText": "Concrete Lotus Pond Candle - Aqua Blue Pond",
+        "isPrimary": true,
+        "sortOrder": 1
+      },
+      {
+        "id": "img-concrete-lotus-pond-candle-2",
+        "url": "/images/concrete/lotus-pond-blue-boat.webp",
+        "altText": "Concrete Lotus Pond Candle - Deep Blue Pond with Boat",
+        "isPrimary": false,
+        "sortOrder": 2
+      },
+      {
+        "id": "img-concrete-lotus-pond-candle-3",
+        "url": "/images/concrete/lotus-pond-crimson.webp",
+        "altText": "Concrete Lotus Pond Candle - Crimson Lotus Pond",
+        "isPrimary": false,
+        "sortOrder": 3
+      }
+    ],
+    "gallery": [
+      "/images/concrete/lotus-pond-blue-boat.webp",
+      "/images/concrete/lotus-pond-crimson.webp"
+    ],
+    "variants": [
+      {
+        "id": "var-concrete-lotus-pond-candle-aqu",
+        "sku": "RUH-123-CON-AQU",
+        "name": "Aqua Blue Pond",
+        "price": 699,
+        "mrp": 699,
+        "stock": 25,
+        "imageUrl": "/images/concrete/lotus-pond-aqua.webp"
+      },
+      {
+        "id": "var-concrete-lotus-pond-candle-bot",
+        "sku": "RUH-123-CON-BOT",
+        "name": "Deep Blue Pond with Boat",
+        "price": 699,
+        "mrp": 699,
+        "stock": 25,
+        "imageUrl": "/images/concrete/lotus-pond-blue-boat.webp"
+      },
+      {
+        "id": "var-concrete-lotus-pond-candle-crm",
+        "sku": "RUH-123-CON-CRM",
+        "name": "Crimson Lotus Pond",
+        "price": 699,
+        "mrp": 699,
+        "stock": 25,
+        "imageUrl": "/images/concrete/lotus-pond-crimson.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 20,
+    "sortOrder": 123,
+    "createdAt": "2026-12-27T08:15:00.000Z"
+  },
+  {
+    "id": "prod-ruh-124",
+    "title": "Face Holding Concrete Vase (Pen & Brush Holder)",
+    "name": "Face Holding Concrete Vase (Pen & Brush Holder)",
+    "slug": "face-holding-concrete-vase",
+    "subtitle": "Concrete Jar Candles · 100% Pure Soy Wax",
+    "description": "Sculptural modern concrete face-in-hands vase—multifunctional as a makeup brush holder, pen stand, or dried floral centerpiece.",
+    "burnTime": "30-45 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Place concrete jar on a heat-safe coaster before burning. Keep out of drafts.",
+    "shippingDetails": "Safely packed in cushioned honeycomb wrap. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 599,
+    "salePrice": 599,
+    "baseMrp": 599,
+    "price": 599,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-124-CON",
+    "stock": 25,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Concrete Jar Candles",
+      "Indian Home Decor"
+    ],
+    "weightInGrams": 480,
+    "dimensions": "3.5 x 3.2 x 5.5 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": true,
+    "isNewArrival": true,
+    "categoryId": "cat-3",
+    "categoryName": "Concrete Jar Candles",
+    "categorySlug": "concrete-jar-candles",
+    "images": [
+      {
+        "id": "img-face-holding-concrete-vase-1",
+        "url": "/images/concrete/face-holding-vase-1.webp",
+        "altText": "Face Holding Concrete Vase (Pen & Brush Holder) - Studio Marble View",
+        "isPrimary": true,
+        "sortOrder": 1
+      },
+      {
+        "id": "img-face-holding-concrete-vase-2",
+        "url": "/images/concrete/face-holding-vase-2.webp",
+        "altText": "Face Holding Concrete Vase (Pen & Brush Holder) - Floral Decor View",
+        "isPrimary": false,
+        "sortOrder": 2
+      }
+    ],
+    "gallery": [
+      "/images/concrete/face-holding-vase-2.webp"
+    ],
+    "variants": [
+      {
+        "id": "var-face-holding-concrete-vase-brs",
+        "sku": "RUH-124-CON-BRS",
+        "name": "Studio Marble View",
+        "price": 599,
+        "mrp": 599,
+        "stock": 25,
+        "imageUrl": "/images/concrete/face-holding-vase-1.webp"
+      },
+      {
+        "id": "var-face-holding-concrete-vase-flr",
+        "sku": "RUH-124-CON-FLR",
+        "name": "Floral Decor View",
+        "price": 599,
+        "mrp": 599,
+        "stock": 25,
+        "imageUrl": "/images/concrete/face-holding-vase-2.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 20,
+    "sortOrder": 124,
+    "createdAt": "2026-12-27T08:15:00.000Z"
+  },
+  {
+    "id": "prod-ruh-125",
+    "title": "Girl with Heart Concrete Vase & Multifunctional Holder",
+    "name": "Girl with Heart Concrete Vase & Multifunctional Holder",
+    "slug": "girl-with-heart-concrete-vase",
+    "subtitle": "Concrete Jar Candles · 100% Pure Soy Wax",
+    "description": "Charming matte white concrete girl-with-heart planter vase—ideal for fresh blooms, desk pens, makeup brushes, or vanity storage.",
+    "burnTime": "30-45 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Place concrete jar on a heat-safe coaster before burning. Keep out of drafts.",
+    "shippingDetails": "Safely packed in cushioned honeycomb wrap. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 599,
+    "salePrice": 599,
+    "baseMrp": 599,
+    "price": 599,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-125-CON",
+    "stock": 25,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Concrete Jar Candles",
+      "Indian Home Decor"
+    ],
+    "weightInGrams": 460,
+    "dimensions": "3.4 x 3.2 x 5.2 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": false,
+    "isNewArrival": true,
+    "categoryId": "cat-3",
+    "categoryName": "Concrete Jar Candles",
+    "categorySlug": "concrete-jar-candles",
+    "images": [
+      {
+        "id": "img-girl-with-heart-concrete-vase-1",
+        "url": "/images/concrete/girl-heart-vase.webp",
+        "altText": "Girl with Heart Concrete Vase & Multifunctional Holder - Matte White Concrete",
+        "isPrimary": true,
+        "sortOrder": 1
+      }
+    ],
+    "gallery": [],
+    "variants": [
+      {
+        "id": "var-girl-with-heart-concrete-vase-wht",
+        "sku": "RUH-125-CON-WHT",
+        "name": "Matte White Concrete",
+        "price": 599,
+        "mrp": 599,
+        "stock": 25,
+        "imageUrl": "/images/concrete/girl-heart-vase.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 20,
+    "sortOrder": 125,
+    "createdAt": "2026-12-27T08:15:00.000Z"
+  },
+  {
+    "id": "prod-ruh-126",
+    "title": "Floral Lotus Concrete Bowl Candle",
+    "name": "Floral Lotus Concrete Bowl Candle",
+    "slug": "floral-lotus-concrete-bowl-candle",
+    "subtitle": "Concrete Jar Candles · 100% Pure Soy Wax",
+    "description": "Hand-cast lotus-petal concrete bowl poured with creamy soy wax and delicate pink cherry blossom embeds.",
+    "burnTime": "30-45 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Place concrete jar on a heat-safe coaster before burning. Keep out of drafts.",
+    "shippingDetails": "Safely packed in cushioned honeycomb wrap. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 299,
+    "salePrice": 299,
+    "baseMrp": 299,
+    "price": 299,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-126-CON",
+    "stock": 25,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Concrete Jar Candles",
+      "Indian Home Decor"
+    ],
+    "weightInGrams": 320,
+    "dimensions": "3.5 x 3.5 x 3.0 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": false,
+    "isNewArrival": true,
+    "categoryId": "cat-3",
+    "categoryName": "Concrete Jar Candles",
+    "categorySlug": "concrete-jar-candles",
+    "images": [
+      {
+        "id": "img-floral-lotus-concrete-bowl-candle-1",
+        "url": "/images/concrete/floral-lotus-jar.webp",
+        "altText": "Floral Lotus Concrete Bowl Candle - Pink Cherry Blossoms",
+        "isPrimary": true,
+        "sortOrder": 1
+      }
+    ],
+    "gallery": [],
+    "variants": [
+      {
+        "id": "var-floral-lotus-concrete-bowl-candle-pnk",
+        "sku": "RUH-126-CON-PNK",
+        "name": "Pink Cherry Blossoms",
+        "price": 299,
+        "mrp": 299,
+        "stock": 25,
+        "imageUrl": "/images/concrete/floral-lotus-jar.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 20,
+    "sortOrder": 126,
+    "createdAt": "2026-12-27T08:15:00.000Z"
+  },
+  {
+    "id": "prod-ruh-127",
+    "title": "Crimson Rose Bouquet Concrete Jar Candle",
+    "name": "Crimson Rose Bouquet Concrete Jar Candle",
+    "slug": "crimson-rose-bouquet-concrete-jar-candle",
+    "subtitle": "Concrete Jar Candles · 100% Pure Soy Wax",
+    "description": "Fluted white concrete jar topped with a rich bouquet of sculpted crimson red soy wax roses and green leaves.",
+    "burnTime": "30-45 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Place concrete jar on a heat-safe coaster before burning. Keep out of drafts.",
+    "shippingDetails": "Safely packed in cushioned honeycomb wrap. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 399,
+    "salePrice": 399,
+    "baseMrp": 399,
+    "price": 399,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-127-CON",
+    "stock": 25,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Concrete Jar Candles",
+      "Indian Home Decor"
+    ],
+    "weightInGrams": 320,
+    "dimensions": "3.5 x 3.5 x 3.0 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": false,
+    "isNewArrival": true,
+    "categoryId": "cat-3",
+    "categoryName": "Concrete Jar Candles",
+    "categorySlug": "concrete-jar-candles",
+    "images": [
+      {
+        "id": "img-crimson-rose-bouquet-concrete-jar-candle-1",
+        "url": "/images/concrete/crimson-rose-jar.webp",
+        "altText": "Crimson Rose Bouquet Concrete Jar Candle - Crimson Red Roses",
+        "isPrimary": true,
+        "sortOrder": 1
+      }
+    ],
+    "gallery": [],
+    "variants": [
+      {
+        "id": "var-crimson-rose-bouquet-concrete-jar-candle-red",
+        "sku": "RUH-127-CON-RED",
+        "name": "Crimson Red Roses",
+        "price": 399,
+        "mrp": 399,
+        "stock": 25,
+        "imageUrl": "/images/concrete/crimson-rose-jar.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 20,
+    "sortOrder": 127,
+    "createdAt": "2026-12-27T08:15:00.000Z"
+  },
+  {
+    "id": "prod-ruh-128",
+    "title": "Peony & Daisy Concrete Tray Set",
+    "name": "Peony & Daisy Concrete Tray Set",
+    "slug": "peony-and-daisy-concrete-tray-set",
+    "subtitle": "Concrete Jar Candles · 100% Pure Soy Wax",
+    "description": "Oval concrete tray pairing a ribbed daisy concrete jar candle with a full-bloom sculpted peony candle.",
+    "burnTime": "30-45 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Place concrete jar on a heat-safe coaster before burning. Keep out of drafts.",
+    "shippingDetails": "Safely packed in cushioned honeycomb wrap. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 399,
+    "salePrice": 399,
+    "baseMrp": 399,
+    "price": 399,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-128-CON",
+    "stock": 25,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Concrete Jar Candles",
+      "Indian Home Decor"
+    ],
+    "weightInGrams": 320,
+    "dimensions": "3.5 x 3.5 x 3.0 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": false,
+    "isNewArrival": true,
+    "categoryId": "cat-3",
+    "categoryName": "Concrete Jar Candles",
+    "categorySlug": "concrete-jar-candles",
+    "images": [
+      {
+        "id": "img-peony-and-daisy-concrete-tray-set-1",
+        "url": "/images/concrete/peony-daisy-tray-pink.webp",
+        "altText": "Peony & Daisy Concrete Tray Set - Blush Pink Peony & Daisy",
+        "isPrimary": true,
+        "sortOrder": 1
+      },
+      {
+        "id": "img-peony-and-daisy-concrete-tray-set-2",
+        "url": "/images/concrete/peony-daisy-tray-ivory.webp",
+        "altText": "Peony & Daisy Concrete Tray Set - Ivory White Peony & Daisy",
+        "isPrimary": false,
+        "sortOrder": 2
+      }
+    ],
+    "gallery": [
+      "/images/concrete/peony-daisy-tray-ivory.webp"
+    ],
+    "variants": [
+      {
+        "id": "var-peony-and-daisy-concrete-tray-set-pnk",
+        "sku": "RUH-128-CON-PNK",
+        "name": "Blush Pink Peony & Daisy",
+        "price": 399,
+        "mrp": 399,
+        "stock": 25,
+        "imageUrl": "/images/concrete/peony-daisy-tray-pink.webp"
+      },
+      {
+        "id": "var-peony-and-daisy-concrete-tray-set-ivr",
+        "sku": "RUH-128-CON-IVR",
+        "name": "Ivory White Peony & Daisy",
+        "price": 399,
+        "mrp": 399,
+        "stock": 25,
+        "imageUrl": "/images/concrete/peony-daisy-tray-ivory.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 20,
+    "sortOrder": 128,
+    "createdAt": "2026-12-27T08:15:00.000Z"
+  },
+  {
+    "id": "prod-ruh-129",
+    "title": "Peony Concrete Jar Candle",
+    "name": "Peony Concrete Jar Candle",
+    "slug": "peony-concrete-jar-candle",
+    "subtitle": "Concrete Jar Candles · 100% Pure Soy Wax",
+    "description": "Ribbed white concrete jar crowned with a finely sculpted peony flower in Blush Pink or Butter Yellow soy wax.",
+    "burnTime": "30-45 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Place concrete jar on a heat-safe coaster before burning. Keep out of drafts.",
+    "shippingDetails": "Safely packed in cushioned honeycomb wrap. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 299,
+    "salePrice": 299,
+    "baseMrp": 299,
+    "price": 299,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-129-CON",
+    "stock": 25,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Concrete Jar Candles",
+      "Indian Home Decor"
+    ],
+    "weightInGrams": 320,
+    "dimensions": "3.5 x 3.5 x 3.0 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": false,
+    "isNewArrival": true,
+    "categoryId": "cat-3",
+    "categoryName": "Concrete Jar Candles",
+    "categorySlug": "concrete-jar-candles",
+    "images": [
+      {
+        "id": "img-peony-concrete-jar-candle-1",
+        "url": "/images/concrete/peony-jar-pink.webp",
+        "altText": "Peony Concrete Jar Candle - Blush Pink Peony",
+        "isPrimary": true,
+        "sortOrder": 1
+      },
+      {
+        "id": "img-peony-concrete-jar-candle-2",
+        "url": "/images/concrete/peony-jar-yellow.webp",
+        "altText": "Peony Concrete Jar Candle - Butter Yellow Peony",
+        "isPrimary": false,
+        "sortOrder": 2
+      }
+    ],
+    "gallery": [
+      "/images/concrete/peony-jar-yellow.webp"
+    ],
+    "variants": [
+      {
+        "id": "var-peony-concrete-jar-candle-pnk",
+        "sku": "RUH-129-CON-PNK",
+        "name": "Blush Pink Peony",
+        "price": 299,
+        "mrp": 299,
+        "stock": 25,
+        "imageUrl": "/images/concrete/peony-jar-pink.webp"
+      },
+      {
+        "id": "var-peony-concrete-jar-candle-ylw",
+        "sku": "RUH-129-CON-YLW",
+        "name": "Butter Yellow Peony",
+        "price": 299,
+        "mrp": 299,
+        "stock": 25,
+        "imageUrl": "/images/concrete/peony-jar-yellow.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 20,
+    "sortOrder": 129,
+    "createdAt": "2026-12-27T08:15:00.000Z"
+  },
+  {
+    "id": "prod-ruh-130",
+    "title": "Peony & Knit Heart Concrete Tray Set",
+    "name": "Peony & Knit Heart Concrete Tray Set",
+    "slug": "peony-and-knit-heart-concrete-tray-set",
+    "subtitle": "Concrete Jar Candles · 100% Pure Soy Wax",
+    "description": "Gold-flecked oval concrete tray pairing a knit-textured heart candle and sculpted peony blossom in five curated colorways.",
+    "burnTime": "30-45 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Place concrete jar on a heat-safe coaster before burning. Keep out of drafts.",
+    "shippingDetails": "Safely packed in cushioned honeycomb wrap. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 349,
+    "salePrice": 349,
+    "baseMrp": 349,
+    "price": 349,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-130-CON",
+    "stock": 25,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Concrete Jar Candles",
+      "Indian Home Decor"
+    ],
+    "weightInGrams": 320,
+    "dimensions": "3.5 x 3.5 x 3.0 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": false,
+    "isNewArrival": true,
+    "categoryId": "cat-3",
+    "categoryName": "Concrete Jar Candles",
+    "categorySlug": "concrete-jar-candles",
+    "images": [
+      {
+        "id": "img-peony-and-knit-heart-concrete-tray-set-1",
+        "url": "/images/concrete/peony-heart-tray-red.webp",
+        "altText": "Peony & Knit Heart Concrete Tray Set - Crimson Red Trio",
+        "isPrimary": true,
+        "sortOrder": 1
+      },
+      {
+        "id": "img-peony-and-knit-heart-concrete-tray-set-2",
+        "url": "/images/concrete/peony-heart-tray-red-blue.webp",
+        "altText": "Peony & Knit Heart Concrete Tray Set - Crimson Heart & Cobalt Peony",
+        "isPrimary": false,
+        "sortOrder": 2
+      },
+      {
+        "id": "img-peony-and-knit-heart-concrete-tray-set-3",
+        "url": "/images/concrete/peony-heart-tray-red-pink.webp",
+        "altText": "Peony & Knit Heart Concrete Tray Set - Crimson Heart & Blush Peony",
+        "isPrimary": false,
+        "sortOrder": 3
+      },
+      {
+        "id": "img-peony-and-knit-heart-concrete-tray-set-4",
+        "url": "/images/concrete/peony-heart-tray-purple.webp",
+        "altText": "Peony & Knit Heart Concrete Tray Set - Royal Purple Trio",
+        "isPrimary": false,
+        "sortOrder": 4
+      },
+      {
+        "id": "img-peony-and-knit-heart-concrete-tray-set-5",
+        "url": "/images/concrete/peony-heart-tray-mocha.webp",
+        "altText": "Peony & Knit Heart Concrete Tray Set - Mocha Beige Trio",
+        "isPrimary": false,
+        "sortOrder": 5
+      }
+    ],
+    "gallery": [
+      "/images/concrete/peony-heart-tray-red-blue.webp",
+      "/images/concrete/peony-heart-tray-red-pink.webp",
+      "/images/concrete/peony-heart-tray-purple.webp",
+      "/images/concrete/peony-heart-tray-mocha.webp"
+    ],
+    "variants": [
+      {
+        "id": "var-peony-and-knit-heart-concrete-tray-set-red",
+        "sku": "RUH-130-CON-RED",
+        "name": "Crimson Red Trio",
+        "price": 349,
+        "mrp": 349,
+        "stock": 25,
+        "imageUrl": "/images/concrete/peony-heart-tray-red.webp"
+      },
+      {
+        "id": "var-peony-and-knit-heart-concrete-tray-set-rbl",
+        "sku": "RUH-130-CON-RBL",
+        "name": "Crimson Heart & Cobalt Peony",
+        "price": 349,
+        "mrp": 349,
+        "stock": 25,
+        "imageUrl": "/images/concrete/peony-heart-tray-red-blue.webp"
+      },
+      {
+        "id": "var-peony-and-knit-heart-concrete-tray-set-rpk",
+        "sku": "RUH-130-CON-RPK",
+        "name": "Crimson Heart & Blush Peony",
+        "price": 349,
+        "mrp": 349,
+        "stock": 25,
+        "imageUrl": "/images/concrete/peony-heart-tray-red-pink.webp"
+      },
+      {
+        "id": "var-peony-and-knit-heart-concrete-tray-set-prp",
+        "sku": "RUH-130-CON-PRP",
+        "name": "Royal Purple Trio",
+        "price": 349,
+        "mrp": 349,
+        "stock": 25,
+        "imageUrl": "/images/concrete/peony-heart-tray-purple.webp"
+      },
+      {
+        "id": "var-peony-and-knit-heart-concrete-tray-set-mch",
+        "sku": "RUH-130-CON-MCH",
+        "name": "Mocha Beige Trio",
+        "price": 349,
+        "mrp": 349,
+        "stock": 25,
+        "imageUrl": "/images/concrete/peony-heart-tray-mocha.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 20,
+    "sortOrder": 130,
+    "createdAt": "2026-12-27T08:15:00.000Z"
+  },
+  {
+    "id": "prod-ruh-131",
+    "title": "Seven Rose Concrete Bowl Candle",
+    "name": "Seven Rose Concrete Bowl Candle",
+    "slug": "seven-rose-concrete-bowl-candle",
+    "subtitle": "Concrete Jar Candles · 100% Pure Soy Wax",
+    "description": "Wide smooth concrete bowl filled with soy wax and seven sculpted rose buds across four timeless hues.",
+    "burnTime": "30-45 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Place concrete jar on a heat-safe coaster before burning. Keep out of drafts.",
+    "shippingDetails": "Safely packed in cushioned honeycomb wrap. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 599,
+    "salePrice": 599,
+    "baseMrp": 599,
+    "price": 599,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-131-CON",
+    "stock": 25,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Concrete Jar Candles",
+      "Indian Home Decor"
+    ],
+    "weightInGrams": 520,
+    "dimensions": "5.0 x 5.0 x 2.0 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": false,
+    "isNewArrival": true,
+    "categoryId": "cat-3",
+    "categoryName": "Concrete Jar Candles",
+    "categorySlug": "concrete-jar-candles",
+    "images": [
+      {
+        "id": "img-seven-rose-concrete-bowl-candle-1",
+        "url": "/images/concrete/seven-rose-bowl-ivory.webp",
+        "altText": "Seven Rose Concrete Bowl Candle - Ivory White Roses",
+        "isPrimary": true,
+        "sortOrder": 1
+      },
+      {
+        "id": "img-seven-rose-concrete-bowl-candle-2",
+        "url": "/images/concrete/seven-rose-bowl-lavender.webp",
+        "altText": "Seven Rose Concrete Bowl Candle - Lavender Purple Roses",
+        "isPrimary": false,
+        "sortOrder": 2
+      },
+      {
+        "id": "img-seven-rose-concrete-bowl-candle-3",
+        "url": "/images/concrete/seven-rose-bowl-orange.webp",
+        "altText": "Seven Rose Concrete Bowl Candle - Burnt Orange Roses",
+        "isPrimary": false,
+        "sortOrder": 3
+      },
+      {
+        "id": "img-seven-rose-concrete-bowl-candle-4",
+        "url": "/images/concrete/seven-rose-bowl-red.webp",
+        "altText": "Seven Rose Concrete Bowl Candle - Crimson Red Roses",
+        "isPrimary": false,
+        "sortOrder": 4
+      }
+    ],
+    "gallery": [
+      "/images/concrete/seven-rose-bowl-lavender.webp",
+      "/images/concrete/seven-rose-bowl-orange.webp",
+      "/images/concrete/seven-rose-bowl-red.webp"
+    ],
+    "variants": [
+      {
+        "id": "var-seven-rose-concrete-bowl-candle-ivr",
+        "sku": "RUH-131-CON-IVR",
+        "name": "Ivory White Roses",
+        "price": 599,
+        "mrp": 599,
+        "stock": 25,
+        "imageUrl": "/images/concrete/seven-rose-bowl-ivory.webp"
+      },
+      {
+        "id": "var-seven-rose-concrete-bowl-candle-lav",
+        "sku": "RUH-131-CON-LAV",
+        "name": "Lavender Purple Roses",
+        "price": 599,
+        "mrp": 599,
+        "stock": 25,
+        "imageUrl": "/images/concrete/seven-rose-bowl-lavender.webp"
+      },
+      {
+        "id": "var-seven-rose-concrete-bowl-candle-org",
+        "sku": "RUH-131-CON-ORG",
+        "name": "Burnt Orange Roses",
+        "price": 599,
+        "mrp": 599,
+        "stock": 25,
+        "imageUrl": "/images/concrete/seven-rose-bowl-orange.webp"
+      },
+      {
+        "id": "var-seven-rose-concrete-bowl-candle-red",
+        "sku": "RUH-131-CON-RED",
+        "name": "Crimson Red Roses",
+        "price": 599,
+        "mrp": 599,
+        "stock": 25,
+        "imageUrl": "/images/concrete/seven-rose-bowl-red.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 20,
+    "sortOrder": 131,
+    "createdAt": "2026-12-27T08:15:00.000Z"
+  },
+  {
+    "id": "prod-ruh-132",
+    "title": "Small Tulip Concrete Jar Candle",
+    "name": "Small Tulip Concrete Jar Candle",
+    "slug": "small-tulip-concrete-jar-candle",
+    "subtitle": "Concrete Jar Candles · 100% Pure Soy Wax",
+    "description": "Fluted white concrete jar bursting with three sculpted tulip buds and green leaf accents in four vibrant shades.",
+    "burnTime": "30-45 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Place concrete jar on a heat-safe coaster before burning. Keep out of drafts.",
+    "shippingDetails": "Safely packed in cushioned honeycomb wrap. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 299,
+    "salePrice": 299,
+    "baseMrp": 299,
+    "price": 299,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-132-CON",
+    "stock": 25,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Concrete Jar Candles",
+      "Indian Home Decor"
+    ],
+    "weightInGrams": 320,
+    "dimensions": "3.5 x 3.5 x 3.0 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": false,
+    "isNewArrival": true,
+    "categoryId": "cat-3",
+    "categoryName": "Concrete Jar Candles",
+    "categorySlug": "concrete-jar-candles",
+    "images": [
+      {
+        "id": "img-small-tulip-concrete-jar-candle-1",
+        "url": "/images/concrete/small-tulip-jar-pink.webp",
+        "altText": "Small Tulip Concrete Jar Candle - Blush Pink Tulips",
+        "isPrimary": true,
+        "sortOrder": 1
+      },
+      {
+        "id": "img-small-tulip-concrete-jar-candle-2",
+        "url": "/images/concrete/small-tulip-jar-red.webp",
+        "altText": "Small Tulip Concrete Jar Candle - Crimson Red Tulips",
+        "isPrimary": false,
+        "sortOrder": 2
+      },
+      {
+        "id": "img-small-tulip-concrete-jar-candle-3",
+        "url": "/images/concrete/small-tulip-jar-orange.webp",
+        "altText": "Small Tulip Concrete Jar Candle - Marigold Orange Tulips",
+        "isPrimary": false,
+        "sortOrder": 3
+      },
+      {
+        "id": "img-small-tulip-concrete-jar-candle-4",
+        "url": "/images/concrete/small-tulip-jar-amber.webp",
+        "altText": "Small Tulip Concrete Jar Candle - Golden Amber Tulips",
+        "isPrimary": false,
+        "sortOrder": 4
+      }
+    ],
+    "gallery": [
+      "/images/concrete/small-tulip-jar-red.webp",
+      "/images/concrete/small-tulip-jar-orange.webp",
+      "/images/concrete/small-tulip-jar-amber.webp"
+    ],
+    "variants": [
+      {
+        "id": "var-small-tulip-concrete-jar-candle-pnk",
+        "sku": "RUH-132-CON-PNK",
+        "name": "Blush Pink Tulips",
+        "price": 299,
+        "mrp": 299,
+        "stock": 25,
+        "imageUrl": "/images/concrete/small-tulip-jar-pink.webp"
+      },
+      {
+        "id": "var-small-tulip-concrete-jar-candle-red",
+        "sku": "RUH-132-CON-RED",
+        "name": "Crimson Red Tulips",
+        "price": 299,
+        "mrp": 299,
+        "stock": 25,
+        "imageUrl": "/images/concrete/small-tulip-jar-red.webp"
+      },
+      {
+        "id": "var-small-tulip-concrete-jar-candle-org",
+        "sku": "RUH-132-CON-ORG",
+        "name": "Marigold Orange Tulips",
+        "price": 299,
+        "mrp": 299,
+        "stock": 25,
+        "imageUrl": "/images/concrete/small-tulip-jar-orange.webp"
+      },
+      {
+        "id": "var-small-tulip-concrete-jar-candle-amb",
+        "sku": "RUH-132-CON-AMB",
+        "name": "Golden Amber Tulips",
+        "price": 299,
+        "mrp": 299,
+        "stock": 25,
+        "imageUrl": "/images/concrete/small-tulip-jar-amber.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 20,
+    "sortOrder": 132,
+    "createdAt": "2026-12-27T08:15:00.000Z"
+  },
+  {
+    "id": "prod-ruh-133",
+    "title": "Teddy & Daisy Concrete Jar Candle",
+    "name": "Teddy & Daisy Concrete Jar Candle",
+    "slug": "teddy-and-daisy-concrete-jar-candle",
+    "subtitle": "Concrete Jar Candles · 100% Pure Soy Wax",
+    "description": "Playful ribbed concrete jar topped with a miniature soy wax teddy bear and sculpted daisy flower.",
+    "burnTime": "30-45 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Place concrete jar on a heat-safe coaster before burning. Keep out of drafts.",
+    "shippingDetails": "Safely packed in cushioned honeycomb wrap. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 299,
+    "salePrice": 299,
+    "baseMrp": 299,
+    "price": 299,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-133-CON",
+    "stock": 25,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Concrete Jar Candles",
+      "Indian Home Decor"
+    ],
+    "weightInGrams": 320,
+    "dimensions": "3.5 x 3.5 x 3.0 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": false,
+    "isNewArrival": true,
+    "categoryId": "cat-3",
+    "categoryName": "Concrete Jar Candles",
+    "categorySlug": "concrete-jar-candles",
+    "images": [
+      {
+        "id": "img-teddy-and-daisy-concrete-jar-candle-1",
+        "url": "/images/concrete/teddy-jar-blue.webp",
+        "altText": "Teddy & Daisy Concrete Jar Candle - Sky Blue Teddy & Daisy",
+        "isPrimary": true,
+        "sortOrder": 1
+      },
+      {
+        "id": "img-teddy-and-daisy-concrete-jar-candle-2",
+        "url": "/images/concrete/teddy-jar-mocha.webp",
+        "altText": "Teddy & Daisy Concrete Jar Candle - Mocha Brown Teddy & Daisy",
+        "isPrimary": false,
+        "sortOrder": 2
+      },
+      {
+        "id": "img-teddy-and-daisy-concrete-jar-candle-3",
+        "url": "/images/concrete/teddy-jar-red.webp",
+        "altText": "Teddy & Daisy Concrete Jar Candle - Crimson Red Teddy & Daisy",
+        "isPrimary": false,
+        "sortOrder": 3
+      },
+      {
+        "id": "img-teddy-and-daisy-concrete-jar-candle-4",
+        "url": "/images/concrete/teddy-jar-yellow.webp",
+        "altText": "Teddy & Daisy Concrete Jar Candle - Marigold Yellow Teddy & Daisy",
+        "isPrimary": false,
+        "sortOrder": 4
+      }
+    ],
+    "gallery": [
+      "/images/concrete/teddy-jar-mocha.webp",
+      "/images/concrete/teddy-jar-red.webp",
+      "/images/concrete/teddy-jar-yellow.webp"
+    ],
+    "variants": [
+      {
+        "id": "var-teddy-and-daisy-concrete-jar-candle-blu",
+        "sku": "RUH-133-CON-BLU",
+        "name": "Sky Blue Teddy & Daisy",
+        "price": 299,
+        "mrp": 299,
+        "stock": 25,
+        "imageUrl": "/images/concrete/teddy-jar-blue.webp"
+      },
+      {
+        "id": "var-teddy-and-daisy-concrete-jar-candle-mch",
+        "sku": "RUH-133-CON-MCH",
+        "name": "Mocha Brown Teddy & Daisy",
+        "price": 299,
+        "mrp": 299,
+        "stock": 25,
+        "imageUrl": "/images/concrete/teddy-jar-mocha.webp"
+      },
+      {
+        "id": "var-teddy-and-daisy-concrete-jar-candle-red",
+        "sku": "RUH-133-CON-RED",
+        "name": "Crimson Red Teddy & Daisy",
+        "price": 299,
+        "mrp": 299,
+        "stock": 25,
+        "imageUrl": "/images/concrete/teddy-jar-red.webp"
+      },
+      {
+        "id": "var-teddy-and-daisy-concrete-jar-candle-ylw",
+        "sku": "RUH-133-CON-YLW",
+        "name": "Marigold Yellow Teddy & Daisy",
+        "price": 299,
+        "mrp": 299,
+        "stock": 25,
+        "imageUrl": "/images/concrete/teddy-jar-yellow.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 20,
+    "sortOrder": 133,
+    "createdAt": "2026-12-27T08:15:00.000Z"
+  },
+  {
+    "id": "prod-ruh-134",
+    "title": "Tulip Bouquet Concrete Bowl Candle",
+    "name": "Tulip Bouquet Concrete Bowl Candle",
+    "slug": "tulip-bouquet-concrete-bowl-candle",
+    "subtitle": "Concrete Jar Candles · 100% Pure Soy Wax",
+    "description": "Oversized smooth white concrete bowl filled with a lush bouquet of sculpted tulip candles in five curated colorways.",
+    "burnTime": "30-45 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Place concrete jar on a heat-safe coaster before burning. Keep out of drafts.",
+    "shippingDetails": "Safely packed in cushioned honeycomb wrap. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 699,
+    "salePrice": 699,
+    "baseMrp": 699,
+    "price": 699,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-134-CON",
+    "stock": 25,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Concrete Jar Candles",
+      "Indian Home Decor"
+    ],
+    "weightInGrams": 620,
+    "dimensions": "5.5 x 5.5 x 2.4 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": true,
+    "isNewArrival": true,
+    "categoryId": "cat-3",
+    "categoryName": "Concrete Jar Candles",
+    "categorySlug": "concrete-jar-candles",
+    "images": [
+      {
+        "id": "img-tulip-bouquet-concrete-bowl-candle-1",
+        "url": "/images/concrete/tulip-bowl-red.webp",
+        "altText": "Tulip Bouquet Concrete Bowl Candle - Crimson Red Tulips",
+        "isPrimary": true,
+        "sortOrder": 1
+      },
+      {
+        "id": "img-tulip-bouquet-concrete-bowl-candle-2",
+        "url": "/images/concrete/tulip-bowl-pink.webp",
+        "altText": "Tulip Bouquet Concrete Bowl Candle - Blush Pink Tulips",
+        "isPrimary": false,
+        "sortOrder": 2
+      },
+      {
+        "id": "img-tulip-bouquet-concrete-bowl-candle-3",
+        "url": "/images/concrete/tulip-bowl-orange.webp",
+        "altText": "Tulip Bouquet Concrete Bowl Candle - Terracotta Orange Tulips",
+        "isPrimary": false,
+        "sortOrder": 3
+      },
+      {
+        "id": "img-tulip-bouquet-concrete-bowl-candle-4",
+        "url": "/images/concrete/tulip-bowl-ivory.webp",
+        "altText": "Tulip Bouquet Concrete Bowl Candle - Ivory White Tulips",
+        "isPrimary": false,
+        "sortOrder": 4
+      },
+      {
+        "id": "img-tulip-bouquet-concrete-bowl-candle-5",
+        "url": "/images/concrete/tulip-bowl-rainbow.webp",
+        "altText": "Tulip Bouquet Concrete Bowl Candle - Pastel Rainbow Tulips",
+        "isPrimary": false,
+        "sortOrder": 5
+      }
+    ],
+    "gallery": [
+      "/images/concrete/tulip-bowl-pink.webp",
+      "/images/concrete/tulip-bowl-orange.webp",
+      "/images/concrete/tulip-bowl-ivory.webp",
+      "/images/concrete/tulip-bowl-rainbow.webp"
+    ],
+    "variants": [
+      {
+        "id": "var-tulip-bouquet-concrete-bowl-candle-red",
+        "sku": "RUH-134-CON-RED",
+        "name": "Crimson Red Tulips",
+        "price": 699,
+        "mrp": 699,
+        "stock": 25,
+        "imageUrl": "/images/concrete/tulip-bowl-red.webp"
+      },
+      {
+        "id": "var-tulip-bouquet-concrete-bowl-candle-pnk",
+        "sku": "RUH-134-CON-PNK",
+        "name": "Blush Pink Tulips",
+        "price": 699,
+        "mrp": 699,
+        "stock": 25,
+        "imageUrl": "/images/concrete/tulip-bowl-pink.webp"
+      },
+      {
+        "id": "var-tulip-bouquet-concrete-bowl-candle-org",
+        "sku": "RUH-134-CON-ORG",
+        "name": "Terracotta Orange Tulips",
+        "price": 699,
+        "mrp": 699,
+        "stock": 25,
+        "imageUrl": "/images/concrete/tulip-bowl-orange.webp"
+      },
+      {
+        "id": "var-tulip-bouquet-concrete-bowl-candle-ivr",
+        "sku": "RUH-134-CON-IVR",
+        "name": "Ivory White Tulips",
+        "price": 699,
+        "mrp": 699,
+        "stock": 25,
+        "imageUrl": "/images/concrete/tulip-bowl-ivory.webp"
+      },
+      {
+        "id": "var-tulip-bouquet-concrete-bowl-candle-rnb",
+        "sku": "RUH-134-CON-RNB",
+        "name": "Pastel Rainbow Tulips",
+        "price": 699,
+        "mrp": 699,
+        "stock": 25,
+        "imageUrl": "/images/concrete/tulip-bowl-rainbow.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 20,
+    "sortOrder": 134,
+    "createdAt": "2026-12-27T08:15:00.000Z"
   }
 ];
 
