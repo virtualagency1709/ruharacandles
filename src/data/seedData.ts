@@ -3300,6 +3300,13 @@ export const PRODUCTS: Product[] = [
         "altText": "Couple Decor Wax Candle - Deep Red Silk",
         "isPrimary": false,
         "sortOrder": 7
+      },
+      {
+        "id": "img-couple-decor-wax-candle-8",
+        "url": "/images/floral/couple-red-lit.webp",
+        "altText": "Couple Decor Wax Candle - Lit Deep Red",
+        "isPrimary": false,
+        "sortOrder": 8
       }
     ],
     "gallery": [
@@ -3308,7 +3315,8 @@ export const PRODUCTS: Product[] = [
       "/images/couple-decor-wax-candle-terracotta.webp",
       "/images/floral/couple-lit.webp",
       "/images/floral/couple-pink.webp",
-      "/images/floral/couple-red.webp"
+      "/images/floral/couple-red.webp",
+      "/images/floral/couple-red-lit.webp"
     ],
     "variants": [
       {
@@ -3364,6 +3372,15 @@ export const PRODUCTS: Product[] = [
         "mrp": 449,
         "stock": 25,
         "imageUrl": "/images/floral/couple-red.webp"
+      },
+      {
+        "id": "var-couple-decor-wax-candle-redl",
+        "sku": "RUH-62-DEC-REDL",
+        "name": "Lit Deep Red",
+        "price": 449,
+        "mrp": 449,
+        "stock": 25,
+        "imageUrl": "/images/floral/couple-red-lit.webp"
       }
     ],
     "rating": 4.9,
@@ -3506,10 +3523,26 @@ export const PRODUCTS: Product[] = [
         "altText": "Daisy Floating Candles (Set of 6) - Gift Boxed (Set of 6)",
         "isPrimary": false,
         "sortOrder": 2
+      },
+      {
+        "id": "img-daisy-floating-candles-set-of-6-3",
+        "url": "/images/floral/daisy-floating-table.webp",
+        "altText": "Daisy Floating Candles (Set of 6) - Table Bowl View",
+        "isPrimary": false,
+        "sortOrder": 3
+      },
+      {
+        "id": "img-daisy-floating-candles-set-of-6-4",
+        "url": "/images/floral/daisy-floating-lit.webp",
+        "altText": "Daisy Floating Candles (Set of 6) - Lit Evening Bowl",
+        "isPrimary": false,
+        "sortOrder": 4
       }
     ],
     "gallery": [
-      "/images/floral/daisy-floating-boxed.webp"
+      "/images/floral/daisy-floating-boxed.webp",
+      "/images/floral/daisy-floating-table.webp",
+      "/images/floral/daisy-floating-lit.webp"
     ],
     "variants": [
       {
@@ -3529,6 +3562,24 @@ export const PRODUCTS: Product[] = [
         "mrp": 249,
         "stock": 25,
         "imageUrl": "/images/floral/daisy-floating-boxed.webp"
+      },
+      {
+        "id": "var-daisy-floating-candles-set-of-6-tbl",
+        "sku": "RUH-64-FLO-TBL",
+        "name": "Table Bowl View",
+        "price": 249,
+        "mrp": 249,
+        "stock": 25,
+        "imageUrl": "/images/floral/daisy-floating-table.webp"
+      },
+      {
+        "id": "var-daisy-floating-candles-set-of-6-lit",
+        "sku": "RUH-64-FLO-LIT",
+        "name": "Lit Evening Bowl",
+        "price": 249,
+        "mrp": 249,
+        "stock": 25,
+        "imageUrl": "/images/floral/daisy-floating-lit.webp"
       }
     ],
     "rating": 4.9,
@@ -9943,6 +9994,319 @@ export const PRODUCTS: Product[] = [
     "reviewCount": 20,
     "sortOrder": 134,
     "createdAt": "2026-12-27T08:15:00.000Z"
+  },
+  {
+    "id": "prod-ruh-135",
+    "title": "Rainbow Arch Ribbed Pillar Candle",
+    "name": "Rainbow Arch Ribbed Pillar Candle",
+    "slug": "rainbow-arch-ribbed-pillar-candle",
+    "subtitle": "Floral Candles · 100% Pure Soy Wax",
+    "description": "Modern architectural rainbow-arch ribbed pillar candle hand-poured in 100% pure soy wax. A minimalist sculptural statement piece available in Blush Rose Pink, Crimson Red, Terracotta Rust, Cobalt Blue, and Ivory White.",
+    "burnTime": "30-45 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Place candle on a heat-safe coaster before burning. Keep out of drafts.",
+    "shippingDetails": "Safely packed in sustainable honeycomb paper. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 349,
+    "salePrice": 349,
+    "baseMrp": 349,
+    "price": 349,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-135-FLO",
+    "stock": 25,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Floral Candles",
+      "Sculptural Candle"
+    ],
+    "weightInGrams": 260,
+    "dimensions": "3.0 x 2.0 x 4.8 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": true,
+    "isNewArrival": true,
+    "categoryId": "cat-1",
+    "categoryName": "Floral Candles",
+    "categorySlug": "floral-candles",
+    "images": [
+      {
+        "id": "img-rainbow-arch-ribbed-pillar-candle-1",
+        "url": "/images/floral/rainbow-arch-pink.webp",
+        "altText": "Rainbow Arch Ribbed Pillar Candle - Blush Rose Pink",
+        "isPrimary": true,
+        "sortOrder": 1
+      },
+      {
+        "id": "img-rainbow-arch-ribbed-pillar-candle-2",
+        "url": "/images/floral/rainbow-arch-red.webp",
+        "altText": "Rainbow Arch Ribbed Pillar Candle - Crimson Red",
+        "isPrimary": false,
+        "sortOrder": 2
+      },
+      {
+        "id": "img-rainbow-arch-ribbed-pillar-candle-3",
+        "url": "/images/floral/rainbow-arch-terracotta.webp",
+        "altText": "Rainbow Arch Ribbed Pillar Candle - Terracotta Rust",
+        "isPrimary": false,
+        "sortOrder": 3
+      },
+      {
+        "id": "img-rainbow-arch-ribbed-pillar-candle-4",
+        "url": "/images/floral/rainbow-arch-blue.webp",
+        "altText": "Rainbow Arch Ribbed Pillar Candle - Cobalt Blue",
+        "isPrimary": false,
+        "sortOrder": 4
+      },
+      {
+        "id": "img-rainbow-arch-ribbed-pillar-candle-5",
+        "url": "/images/floral/rainbow-arch-ivory-floral.webp",
+        "altText": "Rainbow Arch Ribbed Pillar Candle - Ivory White",
+        "isPrimary": false,
+        "sortOrder": 5
+      },
+      {
+        "id": "img-rainbow-arch-ribbed-pillar-candle-6",
+        "url": "/images/floral/rainbow-arch-ivory.webp",
+        "altText": "Rainbow Arch Ribbed Pillar Candle - Ivory White (Classic)",
+        "isPrimary": false,
+        "sortOrder": 6
+      },
+      {
+        "id": "img-rainbow-arch-ribbed-pillar-candle-7",
+        "url": "/images/floral/rainbow-arch-ivory-rose.webp",
+        "altText": "Rainbow Arch Ribbed Pillar Candle - Ivory White (Minimal)",
+        "isPrimary": false,
+        "sortOrder": 7
+      }
+    ],
+    "gallery": [
+      "/images/floral/rainbow-arch-red.webp",
+      "/images/floral/rainbow-arch-terracotta.webp",
+      "/images/floral/rainbow-arch-blue.webp",
+      "/images/floral/rainbow-arch-ivory-floral.webp",
+      "/images/floral/rainbow-arch-ivory.webp",
+      "/images/floral/rainbow-arch-ivory-rose.webp"
+    ],
+    "variants": [
+      {
+        "id": "var-rainbow-arch-ribbed-pillar-candle-pnk",
+        "sku": "RUH-135-FLO-PNK",
+        "name": "Blush Rose Pink",
+        "price": 349,
+        "mrp": 349,
+        "stock": 25,
+        "imageUrl": "/images/floral/rainbow-arch-pink.webp"
+      },
+      {
+        "id": "var-rainbow-arch-ribbed-pillar-candle-red",
+        "sku": "RUH-135-FLO-RED",
+        "name": "Crimson Red",
+        "price": 349,
+        "mrp": 349,
+        "stock": 25,
+        "imageUrl": "/images/floral/rainbow-arch-red.webp"
+      },
+      {
+        "id": "var-rainbow-arch-ribbed-pillar-candle-ter",
+        "sku": "RUH-135-FLO-TER",
+        "name": "Terracotta Rust",
+        "price": 349,
+        "mrp": 349,
+        "stock": 25,
+        "imageUrl": "/images/floral/rainbow-arch-terracotta.webp"
+      },
+      {
+        "id": "var-rainbow-arch-ribbed-pillar-candle-blu",
+        "sku": "RUH-135-FLO-BLU",
+        "name": "Cobalt Blue",
+        "price": 349,
+        "mrp": 349,
+        "stock": 25,
+        "imageUrl": "/images/floral/rainbow-arch-blue.webp"
+      },
+      {
+        "id": "var-rainbow-arch-ribbed-pillar-candle-ivr",
+        "sku": "RUH-135-FLO-IVR",
+        "name": "Ivory White",
+        "price": 349,
+        "mrp": 349,
+        "stock": 25,
+        "imageUrl": "/images/floral/rainbow-arch-ivory-floral.webp"
+      },
+      {
+        "id": "var-rainbow-arch-ribbed-pillar-candle-ivc",
+        "sku": "RUH-135-FLO-IVC",
+        "name": "Ivory White (Classic)",
+        "price": 349,
+        "mrp": 349,
+        "stock": 25,
+        "imageUrl": "/images/floral/rainbow-arch-ivory.webp"
+      },
+      {
+        "id": "var-rainbow-arch-ribbed-pillar-candle-ivs",
+        "sku": "RUH-135-FLO-IVS",
+        "name": "Ivory White (Minimal)",
+        "price": 349,
+        "mrp": 349,
+        "stock": 25,
+        "imageUrl": "/images/floral/rainbow-arch-ivory-rose.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 19,
+    "sortOrder": 135,
+    "createdAt": "2026-12-30T16:10:00.000Z"
+  },
+  {
+    "id": "prod-ruh-136",
+    "title": "Small Bubble Candle (Set of 4)",
+    "name": "Small Bubble Candle (Set of 4)",
+    "slug": "small-bubble-candle-set-of-4",
+    "subtitle": "Floral Candles · 100% Pure Soy Wax",
+    "description": "Gift-ready keepsake box of four mini 2×2×2 soy wax bubble candles tied with satin ribbon. Choose from Blush & Ivory, Pastel Mix, Vibrant Mix, Crimson Red, or Red & Ivory.",
+    "burnTime": "30-45 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Place candle on a heat-safe coaster before burning. Keep out of drafts.",
+    "shippingDetails": "Safely packed in sustainable honeycomb paper. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 199,
+    "salePrice": 199,
+    "baseMrp": 199,
+    "price": 199,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-136-FLO",
+    "stock": 25,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Floral Candles",
+      "Sculptural Candle"
+    ],
+    "weightInGrams": 260,
+    "dimensions": "3.0 x 2.0 x 4.8 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": false,
+    "isNewArrival": true,
+    "categoryId": "cat-1",
+    "categoryName": "Floral Candles",
+    "categorySlug": "floral-candles",
+    "images": [
+      {
+        "id": "img-small-bubble-candle-set-of-4-1",
+        "url": "/images/floral/small-bubble-box-pink-ivory.webp",
+        "altText": "Small Bubble Candle (Set of 4) - Blush Pink & Ivory (Set of 4)",
+        "isPrimary": true,
+        "sortOrder": 1
+      },
+      {
+        "id": "img-small-bubble-candle-set-of-4-2",
+        "url": "/images/floral/small-bubble-box-pastel.webp",
+        "altText": "Small Bubble Candle (Set of 4) - Pastel Lilac, Peach & Sage",
+        "isPrimary": false,
+        "sortOrder": 2
+      },
+      {
+        "id": "img-small-bubble-candle-set-of-4-3",
+        "url": "/images/floral/small-bubble-box-vibrant.webp",
+        "altText": "Small Bubble Candle (Set of 4) - Emerald, Coral, Blue & Yellow",
+        "isPrimary": false,
+        "sortOrder": 3
+      },
+      {
+        "id": "img-small-bubble-candle-set-of-4-4",
+        "url": "/images/floral/small-bubble-box-red.webp",
+        "altText": "Small Bubble Candle (Set of 4) - Crimson Red (Set of 4)",
+        "isPrimary": false,
+        "sortOrder": 4
+      },
+      {
+        "id": "img-small-bubble-candle-set-of-4-5",
+        "url": "/images/floral/small-bubble-box-red-ivory.webp",
+        "altText": "Small Bubble Candle (Set of 4) - Crimson Red & Ivory (Set of 4)",
+        "isPrimary": false,
+        "sortOrder": 5
+      },
+      {
+        "id": "img-small-bubble-candle-set-of-4-6",
+        "url": "/images/floral/small-bubble-whitebox-pink-ivory.webp",
+        "altText": "Small Bubble Candle (Set of 4) - Blush & Ivory (White Box)",
+        "isPrimary": false,
+        "sortOrder": 6
+      }
+    ],
+    "gallery": [
+      "/images/floral/small-bubble-box-pastel.webp",
+      "/images/floral/small-bubble-box-vibrant.webp",
+      "/images/floral/small-bubble-box-red.webp",
+      "/images/floral/small-bubble-box-red-ivory.webp",
+      "/images/floral/small-bubble-whitebox-pink-ivory.webp"
+    ],
+    "variants": [
+      {
+        "id": "var-small-bubble-candle-set-of-4-pki",
+        "sku": "RUH-136-FLO-PKI",
+        "name": "Blush Pink & Ivory (Set of 4)",
+        "price": 199,
+        "mrp": 199,
+        "stock": 25,
+        "imageUrl": "/images/floral/small-bubble-box-pink-ivory.webp"
+      },
+      {
+        "id": "var-small-bubble-candle-set-of-4-pst",
+        "sku": "RUH-136-FLO-PST",
+        "name": "Pastel Lilac, Peach & Sage",
+        "price": 199,
+        "mrp": 199,
+        "stock": 25,
+        "imageUrl": "/images/floral/small-bubble-box-pastel.webp"
+      },
+      {
+        "id": "var-small-bubble-candle-set-of-4-vbr",
+        "sku": "RUH-136-FLO-VBR",
+        "name": "Emerald, Coral, Blue & Yellow",
+        "price": 199,
+        "mrp": 199,
+        "stock": 25,
+        "imageUrl": "/images/floral/small-bubble-box-vibrant.webp"
+      },
+      {
+        "id": "var-small-bubble-candle-set-of-4-red",
+        "sku": "RUH-136-FLO-RED",
+        "name": "Crimson Red (Set of 4)",
+        "price": 199,
+        "mrp": 199,
+        "stock": 25,
+        "imageUrl": "/images/floral/small-bubble-box-red.webp"
+      },
+      {
+        "id": "var-small-bubble-candle-set-of-4-rdi",
+        "sku": "RUH-136-FLO-RDI",
+        "name": "Crimson Red & Ivory (Set of 4)",
+        "price": 199,
+        "mrp": 199,
+        "stock": 25,
+        "imageUrl": "/images/floral/small-bubble-box-red-ivory.webp"
+      },
+      {
+        "id": "var-small-bubble-candle-set-of-4-wbx",
+        "sku": "RUH-136-FLO-WBX",
+        "name": "Blush & Ivory (White Box)",
+        "price": 199,
+        "mrp": 199,
+        "stock": 25,
+        "imageUrl": "/images/floral/small-bubble-whitebox-pink-ivory.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 19,
+    "sortOrder": 136,
+    "createdAt": "2026-12-30T16:10:00.000Z"
   }
 ];
 
