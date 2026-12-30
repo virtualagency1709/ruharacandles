@@ -5469,21 +5469,124 @@ export const PRODUCTS: Product[] = [
       {
         "id": "img-purple-blossom-glass-jar-candle-1",
         "url": "/images/glass/purple-blossom-glass-jar.webp",
-        "altText": "Purple Blossom Glass Jar Candle - Handcrafted Soy Wax Glass Jar Candle",
+        "altText": "Purple Blossom Glass Jar Candle - Purple Blossom",
         "isPrimary": true,
         "sortOrder": 1
+      },
+      {
+        "id": "img-purple-blossom-glass-jar-candle-2",
+        "url": "/images/glass/blossom-glass-yellow.webp",
+        "altText": "Purple Blossom Glass Jar Candle - Marigold Yellow",
+        "isPrimary": false,
+        "sortOrder": 2
+      },
+      {
+        "id": "img-purple-blossom-glass-jar-candle-3",
+        "url": "/images/glass/blossom-glass-blue.webp",
+        "altText": "Purple Blossom Glass Jar Candle - Cobalt Blue",
+        "isPrimary": false,
+        "sortOrder": 3
+      },
+      {
+        "id": "img-purple-blossom-glass-jar-candle-4",
+        "url": "/images/glass/blossom-glass-coral.webp",
+        "altText": "Purple Blossom Glass Jar Candle - Coral Pink",
+        "isPrimary": false,
+        "sortOrder": 4
+      },
+      {
+        "id": "img-purple-blossom-glass-jar-candle-5",
+        "url": "/images/glass/blossom-glass-red.webp",
+        "altText": "Purple Blossom Glass Jar Candle - Crimson Red",
+        "isPrimary": false,
+        "sortOrder": 5
+      },
+      {
+        "id": "img-purple-blossom-glass-jar-candle-6",
+        "url": "/images/glass/blossom-glass-pink.webp",
+        "altText": "Purple Blossom Glass Jar Candle - Blush Pink",
+        "isPrimary": false,
+        "sortOrder": 6
+      },
+      {
+        "id": "img-purple-blossom-glass-jar-candle-7",
+        "url": "/images/glass/blossom-glass-orange.webp",
+        "altText": "Purple Blossom Glass Jar Candle - Tangerine Orange",
+        "isPrimary": false,
+        "sortOrder": 7
       }
     ],
-    "gallery": [],
+    "gallery": [
+      "/images/glass/blossom-glass-yellow.webp",
+      "/images/glass/blossom-glass-blue.webp",
+      "/images/glass/blossom-glass-coral.webp",
+      "/images/glass/blossom-glass-red.webp",
+      "/images/glass/blossom-glass-pink.webp",
+      "/images/glass/blossom-glass-orange.webp"
+    ],
     "variants": [
       {
-        "id": "var-purple-blossom-glass-jar-candle-std",
-        "sku": "RUH-84-GLS-STD",
-        "name": "Standard Glass Jar",
+        "id": "var-purple-blossom-glass-jar-candle-prp",
+        "sku": "RUH-84-GLS-PRP",
+        "name": "Purple Blossom",
         "price": 299,
         "mrp": 299,
         "stock": 25,
         "imageUrl": "/images/glass/purple-blossom-glass-jar.webp"
+      },
+      {
+        "id": "var-purple-blossom-glass-jar-candle-ylw",
+        "sku": "RUH-84-GLS-YLW",
+        "name": "Marigold Yellow",
+        "price": 299,
+        "mrp": 299,
+        "stock": 25,
+        "imageUrl": "/images/glass/blossom-glass-yellow.webp"
+      },
+      {
+        "id": "var-purple-blossom-glass-jar-candle-blu",
+        "sku": "RUH-84-GLS-BLU",
+        "name": "Cobalt Blue",
+        "price": 299,
+        "mrp": 299,
+        "stock": 25,
+        "imageUrl": "/images/glass/blossom-glass-blue.webp"
+      },
+      {
+        "id": "var-purple-blossom-glass-jar-candle-crl",
+        "sku": "RUH-84-GLS-CRL",
+        "name": "Coral Pink",
+        "price": 299,
+        "mrp": 299,
+        "stock": 25,
+        "imageUrl": "/images/glass/blossom-glass-coral.webp"
+      },
+      {
+        "id": "var-purple-blossom-glass-jar-candle-red",
+        "sku": "RUH-84-GLS-RED",
+        "name": "Crimson Red",
+        "price": 299,
+        "mrp": 299,
+        "stock": 25,
+        "imageUrl": "/images/glass/blossom-glass-red.webp"
+      },
+      {
+        "id": "var-purple-blossom-glass-jar-candle-pnk",
+        "sku": "RUH-84-GLS-PNK",
+        "name": "Blush Pink",
+        "price": 299,
+        "mrp": 299,
+        "stock": 25,
+        "imageUrl": "/images/glass/blossom-glass-pink.webp"
+      },
+      {
+        "id": "var-purple-blossom-glass-jar-candle-org",
+        "sku": "RUH-84-GLS-ORG",
+        "name": "Tangerine Orange",
+        "price": 299,
+        "mrp": 299,
+        "stock": 25,
+        "imageUrl": "/images/glass/blossom-glass-orange.webp"
       }
     ],
     "rating": 4.9,
@@ -5531,21 +5634,90 @@ export const PRODUCTS: Product[] = [
       {
         "id": "img-pink-daisy-glass-jar-candle-1",
         "url": "/images/glass/pink-daisy-glass-jar.webp",
-        "altText": "Pink Daisy Glass Jar Candle - Handcrafted Soy Wax Glass Jar Candle",
+        "altText": "Pink Daisy Glass Jar Candle - Blush Pink",
         "isPrimary": true,
         "sortOrder": 1
+      },
+      {
+        "id": "img-pink-daisy-glass-jar-candle-2",
+        "url": "/images/glass/daisy-glass-yellow.webp",
+        "altText": "Pink Daisy Glass Jar Candle - Sunny Yellow",
+        "isPrimary": false,
+        "sortOrder": 2
+      },
+      {
+        "id": "img-pink-daisy-glass-jar-candle-3",
+        "url": "/images/glass/daisy-glass-purple.webp",
+        "altText": "Pink Daisy Glass Jar Candle - Lavender Purple",
+        "isPrimary": false,
+        "sortOrder": 3
+      },
+      {
+        "id": "img-pink-daisy-glass-jar-candle-4",
+        "url": "/images/glass/daisy-glass-blue.webp",
+        "altText": "Pink Daisy Glass Jar Candle - Cobalt Blue",
+        "isPrimary": false,
+        "sortOrder": 4
+      },
+      {
+        "id": "img-pink-daisy-glass-jar-candle-5",
+        "url": "/images/glass/daisy-glass-red.webp",
+        "altText": "Pink Daisy Glass Jar Candle - Crimson Red",
+        "isPrimary": false,
+        "sortOrder": 5
       }
     ],
-    "gallery": [],
+    "gallery": [
+      "/images/glass/daisy-glass-yellow.webp",
+      "/images/glass/daisy-glass-purple.webp",
+      "/images/glass/daisy-glass-blue.webp",
+      "/images/glass/daisy-glass-red.webp"
+    ],
     "variants": [
       {
-        "id": "var-pink-daisy-glass-jar-candle-std",
-        "sku": "RUH-85-GLS-STD",
-        "name": "Standard Glass Jar",
+        "id": "var-pink-daisy-glass-jar-candle-pnk",
+        "sku": "RUH-85-GLS-PNK",
+        "name": "Blush Pink",
         "price": 299,
         "mrp": 299,
         "stock": 25,
         "imageUrl": "/images/glass/pink-daisy-glass-jar.webp"
+      },
+      {
+        "id": "var-pink-daisy-glass-jar-candle-ylw",
+        "sku": "RUH-85-GLS-YLW",
+        "name": "Sunny Yellow",
+        "price": 299,
+        "mrp": 299,
+        "stock": 25,
+        "imageUrl": "/images/glass/daisy-glass-yellow.webp"
+      },
+      {
+        "id": "var-pink-daisy-glass-jar-candle-prp",
+        "sku": "RUH-85-GLS-PRP",
+        "name": "Lavender Purple",
+        "price": 299,
+        "mrp": 299,
+        "stock": 25,
+        "imageUrl": "/images/glass/daisy-glass-purple.webp"
+      },
+      {
+        "id": "var-pink-daisy-glass-jar-candle-blu",
+        "sku": "RUH-85-GLS-BLU",
+        "name": "Cobalt Blue",
+        "price": 299,
+        "mrp": 299,
+        "stock": 25,
+        "imageUrl": "/images/glass/daisy-glass-blue.webp"
+      },
+      {
+        "id": "var-pink-daisy-glass-jar-candle-red",
+        "sku": "RUH-85-GLS-RED",
+        "name": "Crimson Red",
+        "price": 299,
+        "mrp": 299,
+        "stock": 25,
+        "imageUrl": "/images/glass/daisy-glass-red.webp"
       }
     ],
     "rating": 4.9,
@@ -10307,6 +10479,233 @@ export const PRODUCTS: Product[] = [
     "reviewCount": 19,
     "sortOrder": 136,
     "createdAt": "2026-12-30T16:10:00.000Z"
+  },
+  {
+    "id": "prod-ruh-137",
+    "title": "Sober Daisy Glass Jar Candle",
+    "name": "Sober Daisy Glass Jar Candle",
+    "slug": "sober-daisy-glass-jar-candle",
+    "subtitle": "Glass Jar Candles · 100% Pure Soy Wax",
+    "description": "Tinted pastel glass votive candle topped with a crisp white sculpted daisy flower and matching colored center. Available in Blush Pink, Butter Yellow, Tangerine Coral, Lavender Purple, Crimson Red, and Sage Green.",
+    "burnTime": "30-45 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Allow wax pool to reach the jar edges on first burn. Keep out of drafts.",
+    "shippingDetails": "Safely packed in cushioned honeycomb wrap. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 299,
+    "salePrice": 299,
+    "baseMrp": 299,
+    "price": 299,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-137-GLS",
+    "stock": 25,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Glass Jar Candles",
+      "Botanical Candle"
+    ],
+    "weightInGrams": 280,
+    "dimensions": "3.2 x 3.2 x 3.2 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": true,
+    "isNewArrival": true,
+    "categoryId": "cat-2",
+    "categoryName": "Glass Jar Candles",
+    "categorySlug": "glass-jar-candles",
+    "images": [
+      {
+        "id": "img-sober-daisy-glass-jar-candle-1",
+        "url": "/images/glass/sober-daisy-pink.webp",
+        "altText": "Sober Daisy Glass Jar Candle - Blush Pink",
+        "isPrimary": true,
+        "sortOrder": 1
+      },
+      {
+        "id": "img-sober-daisy-glass-jar-candle-2",
+        "url": "/images/glass/sober-daisy-yellow.webp",
+        "altText": "Sober Daisy Glass Jar Candle - Butter Yellow",
+        "isPrimary": false,
+        "sortOrder": 2
+      },
+      {
+        "id": "img-sober-daisy-glass-jar-candle-3",
+        "url": "/images/glass/sober-daisy-orange.webp",
+        "altText": "Sober Daisy Glass Jar Candle - Tangerine Coral",
+        "isPrimary": false,
+        "sortOrder": 3
+      },
+      {
+        "id": "img-sober-daisy-glass-jar-candle-4",
+        "url": "/images/glass/sober-daisy-purple.webp",
+        "altText": "Sober Daisy Glass Jar Candle - Lavender Purple",
+        "isPrimary": false,
+        "sortOrder": 4
+      },
+      {
+        "id": "img-sober-daisy-glass-jar-candle-5",
+        "url": "/images/glass/sober-daisy-red.webp",
+        "altText": "Sober Daisy Glass Jar Candle - Crimson Red",
+        "isPrimary": false,
+        "sortOrder": 5
+      },
+      {
+        "id": "img-sober-daisy-glass-jar-candle-6",
+        "url": "/images/glass/sober-daisy-green.webp",
+        "altText": "Sober Daisy Glass Jar Candle - Sage Green",
+        "isPrimary": false,
+        "sortOrder": 6
+      },
+      {
+        "id": "img-sober-daisy-glass-jar-candle-7",
+        "url": "/images/glass/sober-daisy-assorted.webp",
+        "altText": "Sober Daisy Glass Jar Candle - Pastel Collection View",
+        "isPrimary": false,
+        "sortOrder": 7
+      }
+    ],
+    "gallery": [
+      "/images/glass/sober-daisy-yellow.webp",
+      "/images/glass/sober-daisy-orange.webp",
+      "/images/glass/sober-daisy-purple.webp",
+      "/images/glass/sober-daisy-red.webp",
+      "/images/glass/sober-daisy-green.webp",
+      "/images/glass/sober-daisy-assorted.webp"
+    ],
+    "variants": [
+      {
+        "id": "var-sober-daisy-glass-jar-candle-pnk",
+        "sku": "RUH-137-GLS-PNK",
+        "name": "Blush Pink",
+        "price": 299,
+        "mrp": 299,
+        "stock": 25,
+        "imageUrl": "/images/glass/sober-daisy-pink.webp"
+      },
+      {
+        "id": "var-sober-daisy-glass-jar-candle-ylw",
+        "sku": "RUH-137-GLS-YLW",
+        "name": "Butter Yellow",
+        "price": 299,
+        "mrp": 299,
+        "stock": 25,
+        "imageUrl": "/images/glass/sober-daisy-yellow.webp"
+      },
+      {
+        "id": "var-sober-daisy-glass-jar-candle-org",
+        "sku": "RUH-137-GLS-ORG",
+        "name": "Tangerine Coral",
+        "price": 299,
+        "mrp": 299,
+        "stock": 25,
+        "imageUrl": "/images/glass/sober-daisy-orange.webp"
+      },
+      {
+        "id": "var-sober-daisy-glass-jar-candle-prp",
+        "sku": "RUH-137-GLS-PRP",
+        "name": "Lavender Purple",
+        "price": 299,
+        "mrp": 299,
+        "stock": 25,
+        "imageUrl": "/images/glass/sober-daisy-purple.webp"
+      },
+      {
+        "id": "var-sober-daisy-glass-jar-candle-red",
+        "sku": "RUH-137-GLS-RED",
+        "name": "Crimson Red",
+        "price": 299,
+        "mrp": 299,
+        "stock": 25,
+        "imageUrl": "/images/glass/sober-daisy-red.webp"
+      },
+      {
+        "id": "var-sober-daisy-glass-jar-candle-grn",
+        "sku": "RUH-137-GLS-GRN",
+        "name": "Sage Green",
+        "price": 299,
+        "mrp": 299,
+        "stock": 25,
+        "imageUrl": "/images/glass/sober-daisy-green.webp"
+      },
+      {
+        "id": "var-sober-daisy-glass-jar-candle-ast",
+        "sku": "RUH-137-GLS-AST",
+        "name": "Pastel Collection View",
+        "price": 299,
+        "mrp": 299,
+        "stock": 25,
+        "imageUrl": "/images/glass/sober-daisy-assorted.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 19,
+    "sortOrder": 137,
+    "createdAt": "2026-12-30T16:30:00.000Z"
+  },
+  {
+    "id": "prod-ruh-138",
+    "title": "Sunflower Glass Jar Candle",
+    "name": "Sunflower Glass Jar Candle",
+    "slug": "sunflower-glass-jar-candle",
+    "subtitle": "Glass Jar Candles · 100% Pure Soy Wax",
+    "description": "Clear glass votive filled with creamy ivory soy wax and crowned with a vibrant golden-yellow sculpted sunflower bloom.",
+    "burnTime": "30-45 Hours",
+    "waxType": "100% Pure Natural Soy Wax",
+    "careInstructions": "Trim cotton wick to 1/4 inch before lighting. Allow wax pool to reach the jar edges on first burn. Keep out of drafts.",
+    "shippingDetails": "Safely packed in cushioned honeycomb wrap. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 299,
+    "salePrice": 299,
+    "baseMrp": 299,
+    "price": 299,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-138-GLS",
+    "stock": 25,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Handcrafted",
+      "Glass Jar Candles",
+      "Botanical Candle"
+    ],
+    "weightInGrams": 280,
+    "dimensions": "3.2 x 3.2 x 3.2 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": false,
+    "isNewArrival": true,
+    "categoryId": "cat-2",
+    "categoryName": "Glass Jar Candles",
+    "categorySlug": "glass-jar-candles",
+    "images": [
+      {
+        "id": "img-sunflower-glass-jar-candle-1",
+        "url": "/images/glass/sunflower-glass-jar.webp",
+        "altText": "Sunflower Glass Jar Candle - Golden Sunflower",
+        "isPrimary": true,
+        "sortOrder": 1
+      }
+    ],
+    "gallery": [],
+    "variants": [
+      {
+        "id": "var-sunflower-glass-jar-candle-sun",
+        "sku": "RUH-138-GLS-SUN",
+        "name": "Golden Sunflower",
+        "price": 299,
+        "mrp": 299,
+        "stock": 25,
+        "imageUrl": "/images/glass/sunflower-glass-jar.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 19,
+    "sortOrder": 138,
+    "createdAt": "2026-12-30T16:30:00.000Z"
   }
 ];
 
