@@ -58,7 +58,7 @@ export const CATEGORIES: Category[] = [
     name: 'Wax Sachets',
     slug: 'wax-sachets',
     description: 'Aromatic botanical soy wax tablets infused with pure essential oils and dried blossoms for wardrobes, drawers, and linen spaces.',
-    imageUrl: '/placeholders/botanical-lavender-wax-sachet.svg',
+    imageUrl: '/images/sachets/blossom-sachet-pink.webp',
     sortOrder: 5,
     isFeatured: true,
   },
@@ -10706,6 +10706,1209 @@ export const PRODUCTS: Product[] = [
     "reviewCount": 19,
     "sortOrder": 138,
     "createdAt": "2026-12-30T16:30:00.000Z"
+  },
+  {
+    "id": "prod-ruh-139",
+    "title": "Blossom Soy Wax Sachet – Wardrobe & Closet Freshener",
+    "name": "Blossom Soy Wax Sachet – Wardrobe & Closet Freshener",
+    "slug": "blossom-soy-wax-sachet-wardrobe-freshener",
+    "subtitle": "Wax Sachets · 100% Pure Soy Wax & Essential Oils",
+    "description": "Hand-poured rectangular soy wax wardrobe tablet adorned with sculpted cherry blossoms and a rustic jute hanging cord.",
+    "burnTime": "3-6 Months Fragrance Throw",
+    "waxType": "100% Pure Natural Soy Wax & Beeswax Blend",
+    "careInstructions": "Hang in wardrobes, closets, drawers, or cars away from direct sunlight and heat. Do not burn—designed for flameless aromatic diffusion.",
+    "shippingDetails": "Safely packed in cushioned eco-friendly wrap. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 199,
+    "salePrice": 199,
+    "baseMrp": 199,
+    "price": 199,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-139-SAC",
+    "stock": 30,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Wax Sachets",
+      "Wardrobe Freshener",
+      "Flameless Scent"
+    ],
+    "weightInGrams": 75,
+    "dimensions": "3.5 x 2.2 x 0.4 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": true,
+    "isNewArrival": true,
+    "categoryId": "cat-5",
+    "categoryName": "Wax Sachets",
+    "categorySlug": "wax-sachets",
+    "images": [
+      {
+        "id": "img-blossom-soy-wax-sachet-wardrobe-freshener-1",
+        "url": "/images/sachets/blossom-sachet-pink.webp",
+        "altText": "Blossom Soy Wax Sachet – Wardrobe & Closet Freshener - Blush Pink",
+        "isPrimary": true,
+        "sortOrder": 1
+      },
+      {
+        "id": "img-blossom-soy-wax-sachet-wardrobe-freshener-2",
+        "url": "/images/sachets/blossom-sachet-blue.webp",
+        "altText": "Blossom Soy Wax Sachet – Wardrobe & Closet Freshener - Periwinkle Blue",
+        "isPrimary": false,
+        "sortOrder": 2
+      },
+      {
+        "id": "img-blossom-soy-wax-sachet-wardrobe-freshener-3",
+        "url": "/images/sachets/blossom-sachet-yellow.webp",
+        "altText": "Blossom Soy Wax Sachet – Wardrobe & Closet Freshener - Butter Yellow",
+        "isPrimary": false,
+        "sortOrder": 3
+      },
+      {
+        "id": "img-blossom-soy-wax-sachet-wardrobe-freshener-4",
+        "url": "/images/sachets/blossom-sachet-purple.webp",
+        "altText": "Blossom Soy Wax Sachet – Wardrobe & Closet Freshener - Magenta Purple",
+        "isPrimary": false,
+        "sortOrder": 4
+      }
+    ],
+    "gallery": [
+      "/images/sachets/blossom-sachet-blue.webp",
+      "/images/sachets/blossom-sachet-yellow.webp",
+      "/images/sachets/blossom-sachet-purple.webp"
+    ],
+    "variants": [
+      {
+        "id": "var-blossom-soy-wax-sachet-wardrobe-freshener-pnk",
+        "sku": "RUH-139-SAC-PNK",
+        "name": "Blush Pink",
+        "price": 199,
+        "mrp": 199,
+        "stock": 30,
+        "imageUrl": "/images/sachets/blossom-sachet-pink.webp"
+      },
+      {
+        "id": "var-blossom-soy-wax-sachet-wardrobe-freshener-blu",
+        "sku": "RUH-139-SAC-BLU",
+        "name": "Periwinkle Blue",
+        "price": 199,
+        "mrp": 199,
+        "stock": 30,
+        "imageUrl": "/images/sachets/blossom-sachet-blue.webp"
+      },
+      {
+        "id": "var-blossom-soy-wax-sachet-wardrobe-freshener-ylw",
+        "sku": "RUH-139-SAC-YLW",
+        "name": "Butter Yellow",
+        "price": 199,
+        "mrp": 199,
+        "stock": 30,
+        "imageUrl": "/images/sachets/blossom-sachet-yellow.webp"
+      },
+      {
+        "id": "var-blossom-soy-wax-sachet-wardrobe-freshener-prp",
+        "sku": "RUH-139-SAC-PRP",
+        "name": "Magenta Purple",
+        "price": 199,
+        "mrp": 199,
+        "stock": 30,
+        "imageUrl": "/images/sachets/blossom-sachet-purple.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 19,
+    "sortOrder": 139,
+    "createdAt": "2026-12-30T16:40:00.000Z"
+  },
+  {
+    "id": "prod-ruh-140",
+    "title": "Hexagon Floral Wardrobe Wax Sachet",
+    "name": "Hexagon Floral Wardrobe Wax Sachet",
+    "slug": "hexagon-floral-wardrobe-wax-sachet",
+    "subtitle": "Wax Sachets · 100% Pure Soy Wax & Essential Oils",
+    "description": "Chic hexagonal soy wax closet freshener crowned with a cluster of delicate hydrangea blooms and satin ribbon.",
+    "burnTime": "3-6 Months Fragrance Throw",
+    "waxType": "100% Pure Natural Soy Wax & Beeswax Blend",
+    "careInstructions": "Hang in wardrobes, closets, drawers, or cars away from direct sunlight and heat. Do not burn—designed for flameless aromatic diffusion.",
+    "shippingDetails": "Safely packed in cushioned eco-friendly wrap. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 199,
+    "salePrice": 199,
+    "baseMrp": 199,
+    "price": 199,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-140-SAC",
+    "stock": 30,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Wax Sachets",
+      "Wardrobe Freshener",
+      "Flameless Scent"
+    ],
+    "weightInGrams": 75,
+    "dimensions": "3.5 x 2.2 x 0.4 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": false,
+    "isNewArrival": true,
+    "categoryId": "cat-5",
+    "categoryName": "Wax Sachets",
+    "categorySlug": "wax-sachets",
+    "images": [
+      {
+        "id": "img-hexagon-floral-wardrobe-wax-sachet-1",
+        "url": "/images/sachets/hex-floral-pink.webp",
+        "altText": "Hexagon Floral Wardrobe Wax Sachet - Blush Pink",
+        "isPrimary": true,
+        "sortOrder": 1
+      },
+      {
+        "id": "img-hexagon-floral-wardrobe-wax-sachet-2",
+        "url": "/images/sachets/hex-floral-blue.webp",
+        "altText": "Hexagon Floral Wardrobe Wax Sachet - Sky Blue",
+        "isPrimary": false,
+        "sortOrder": 2
+      },
+      {
+        "id": "img-hexagon-floral-wardrobe-wax-sachet-3",
+        "url": "/images/sachets/hex-floral-red.webp",
+        "altText": "Hexagon Floral Wardrobe Wax Sachet - Crimson Red",
+        "isPrimary": false,
+        "sortOrder": 3
+      },
+      {
+        "id": "img-hexagon-floral-wardrobe-wax-sachet-4",
+        "url": "/images/sachets/hex-floral-purple.webp",
+        "altText": "Hexagon Floral Wardrobe Wax Sachet - Lavender Purple",
+        "isPrimary": false,
+        "sortOrder": 4
+      },
+      {
+        "id": "img-hexagon-floral-wardrobe-wax-sachet-5",
+        "url": "/images/sachets/hex-floral-yellow.webp",
+        "altText": "Hexagon Floral Wardrobe Wax Sachet - Sunny Yellow",
+        "isPrimary": false,
+        "sortOrder": 5
+      }
+    ],
+    "gallery": [
+      "/images/sachets/hex-floral-blue.webp",
+      "/images/sachets/hex-floral-red.webp",
+      "/images/sachets/hex-floral-purple.webp",
+      "/images/sachets/hex-floral-yellow.webp"
+    ],
+    "variants": [
+      {
+        "id": "var-hexagon-floral-wardrobe-wax-sachet-pnk",
+        "sku": "RUH-140-SAC-PNK",
+        "name": "Blush Pink",
+        "price": 199,
+        "mrp": 199,
+        "stock": 30,
+        "imageUrl": "/images/sachets/hex-floral-pink.webp"
+      },
+      {
+        "id": "var-hexagon-floral-wardrobe-wax-sachet-blu",
+        "sku": "RUH-140-SAC-BLU",
+        "name": "Sky Blue",
+        "price": 199,
+        "mrp": 199,
+        "stock": 30,
+        "imageUrl": "/images/sachets/hex-floral-blue.webp"
+      },
+      {
+        "id": "var-hexagon-floral-wardrobe-wax-sachet-red",
+        "sku": "RUH-140-SAC-RED",
+        "name": "Crimson Red",
+        "price": 199,
+        "mrp": 199,
+        "stock": 30,
+        "imageUrl": "/images/sachets/hex-floral-red.webp"
+      },
+      {
+        "id": "var-hexagon-floral-wardrobe-wax-sachet-prp",
+        "sku": "RUH-140-SAC-PRP",
+        "name": "Lavender Purple",
+        "price": 199,
+        "mrp": 199,
+        "stock": 30,
+        "imageUrl": "/images/sachets/hex-floral-purple.webp"
+      },
+      {
+        "id": "var-hexagon-floral-wardrobe-wax-sachet-ylw",
+        "sku": "RUH-140-SAC-YLW",
+        "name": "Sunny Yellow",
+        "price": 199,
+        "mrp": 199,
+        "stock": 30,
+        "imageUrl": "/images/sachets/hex-floral-yellow.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 19,
+    "sortOrder": 140,
+    "createdAt": "2026-12-30T16:40:00.000Z"
+  },
+  {
+    "id": "prod-ruh-141",
+    "title": "Round Floral Wardrobe Wax Sachet",
+    "name": "Round Floral Wardrobe Wax Sachet",
+    "slug": "round-floral-wardrobe-wax-sachet",
+    "subtitle": "Wax Sachets · 100% Pure Soy Wax & Essential Oils",
+    "description": "Circular botanical soy wax tablet sculpted with blooming floral petals, pearl centers, and matching satin ribbon.",
+    "burnTime": "3-6 Months Fragrance Throw",
+    "waxType": "100% Pure Natural Soy Wax & Beeswax Blend",
+    "careInstructions": "Hang in wardrobes, closets, drawers, or cars away from direct sunlight and heat. Do not burn—designed for flameless aromatic diffusion.",
+    "shippingDetails": "Safely packed in cushioned eco-friendly wrap. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 199,
+    "salePrice": 199,
+    "baseMrp": 199,
+    "price": 199,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-141-SAC",
+    "stock": 30,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Wax Sachets",
+      "Wardrobe Freshener",
+      "Flameless Scent"
+    ],
+    "weightInGrams": 75,
+    "dimensions": "3.5 x 2.2 x 0.4 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": false,
+    "isNewArrival": true,
+    "categoryId": "cat-5",
+    "categoryName": "Wax Sachets",
+    "categorySlug": "wax-sachets",
+    "images": [
+      {
+        "id": "img-round-floral-wardrobe-wax-sachet-1",
+        "url": "/images/sachets/round-floral-pink.webp",
+        "altText": "Round Floral Wardrobe Wax Sachet - Blush Pink",
+        "isPrimary": true,
+        "sortOrder": 1
+      },
+      {
+        "id": "img-round-floral-wardrobe-wax-sachet-2",
+        "url": "/images/sachets/round-floral-red.webp",
+        "altText": "Round Floral Wardrobe Wax Sachet - Crimson Red",
+        "isPrimary": false,
+        "sortOrder": 2
+      },
+      {
+        "id": "img-round-floral-wardrobe-wax-sachet-3",
+        "url": "/images/sachets/round-floral-blue.webp",
+        "altText": "Round Floral Wardrobe Wax Sachet - Cobalt Blue",
+        "isPrimary": false,
+        "sortOrder": 3
+      },
+      {
+        "id": "img-round-floral-wardrobe-wax-sachet-4",
+        "url": "/images/sachets/round-floral-yellow.webp",
+        "altText": "Round Floral Wardrobe Wax Sachet - Butter Yellow",
+        "isPrimary": false,
+        "sortOrder": 4
+      },
+      {
+        "id": "img-round-floral-wardrobe-wax-sachet-5",
+        "url": "/images/sachets/round-floral-lavender.webp",
+        "altText": "Round Floral Wardrobe Wax Sachet - Pastel Lavender",
+        "isPrimary": false,
+        "sortOrder": 5
+      }
+    ],
+    "gallery": [
+      "/images/sachets/round-floral-red.webp",
+      "/images/sachets/round-floral-blue.webp",
+      "/images/sachets/round-floral-yellow.webp",
+      "/images/sachets/round-floral-lavender.webp"
+    ],
+    "variants": [
+      {
+        "id": "var-round-floral-wardrobe-wax-sachet-pnk",
+        "sku": "RUH-141-SAC-PNK",
+        "name": "Blush Pink",
+        "price": 199,
+        "mrp": 199,
+        "stock": 30,
+        "imageUrl": "/images/sachets/round-floral-pink.webp"
+      },
+      {
+        "id": "var-round-floral-wardrobe-wax-sachet-red",
+        "sku": "RUH-141-SAC-RED",
+        "name": "Crimson Red",
+        "price": 199,
+        "mrp": 199,
+        "stock": 30,
+        "imageUrl": "/images/sachets/round-floral-red.webp"
+      },
+      {
+        "id": "var-round-floral-wardrobe-wax-sachet-blu",
+        "sku": "RUH-141-SAC-BLU",
+        "name": "Cobalt Blue",
+        "price": 199,
+        "mrp": 199,
+        "stock": 30,
+        "imageUrl": "/images/sachets/round-floral-blue.webp"
+      },
+      {
+        "id": "var-round-floral-wardrobe-wax-sachet-ylw",
+        "sku": "RUH-141-SAC-YLW",
+        "name": "Butter Yellow",
+        "price": 199,
+        "mrp": 199,
+        "stock": 30,
+        "imageUrl": "/images/sachets/round-floral-yellow.webp"
+      },
+      {
+        "id": "var-round-floral-wardrobe-wax-sachet-lav",
+        "sku": "RUH-141-SAC-LAV",
+        "name": "Pastel Lavender",
+        "price": 199,
+        "mrp": 199,
+        "stock": 30,
+        "imageUrl": "/images/sachets/round-floral-lavender.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 19,
+    "sortOrder": 141,
+    "createdAt": "2026-12-30T16:40:00.000Z"
+  },
+  {
+    "id": "prod-ruh-142",
+    "title": "Rose Petal Botanical Wax Sachet",
+    "name": "Rose Petal Botanical Wax Sachet",
+    "slug": "rose-petal-botanical-wax-sachet",
+    "subtitle": "Wax Sachets · 100% Pure Soy Wax & Essential Oils",
+    "description": "Artisanal soy wax wardrobe freshener embedded with real dried crimson rose petals for a gentle, natural floral aroma.",
+    "burnTime": "3-6 Months Fragrance Throw",
+    "waxType": "100% Pure Natural Soy Wax & Beeswax Blend",
+    "careInstructions": "Hang in wardrobes, closets, drawers, or cars away from direct sunlight and heat. Do not burn—designed for flameless aromatic diffusion.",
+    "shippingDetails": "Safely packed in cushioned eco-friendly wrap. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 199,
+    "salePrice": 199,
+    "baseMrp": 199,
+    "price": 199,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-142-SAC",
+    "stock": 30,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Wax Sachets",
+      "Wardrobe Freshener",
+      "Flameless Scent"
+    ],
+    "weightInGrams": 75,
+    "dimensions": "3.5 x 2.2 x 0.4 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": false,
+    "isNewArrival": true,
+    "categoryId": "cat-5",
+    "categoryName": "Wax Sachets",
+    "categorySlug": "wax-sachets",
+    "images": [
+      {
+        "id": "img-rose-petal-botanical-wax-sachet-1",
+        "url": "/images/sachets/rose-petal-rect.webp",
+        "altText": "Rose Petal Botanical Wax Sachet - Rectangular (Dried Rose Petals)",
+        "isPrimary": true,
+        "sortOrder": 1
+      },
+      {
+        "id": "img-rose-petal-botanical-wax-sachet-2",
+        "url": "/images/sachets/rose-petal-oval.webp",
+        "altText": "Rose Petal Botanical Wax Sachet - Oval (Pressed Rose Petals)",
+        "isPrimary": false,
+        "sortOrder": 2
+      }
+    ],
+    "gallery": [
+      "/images/sachets/rose-petal-oval.webp"
+    ],
+    "variants": [
+      {
+        "id": "var-rose-petal-botanical-wax-sachet-rct",
+        "sku": "RUH-142-SAC-RCT",
+        "name": "Rectangular (Dried Rose Petals)",
+        "price": 199,
+        "mrp": 199,
+        "stock": 30,
+        "imageUrl": "/images/sachets/rose-petal-rect.webp"
+      },
+      {
+        "id": "var-rose-petal-botanical-wax-sachet-ovl",
+        "sku": "RUH-142-SAC-OVL",
+        "name": "Oval (Pressed Rose Petals)",
+        "price": 199,
+        "mrp": 199,
+        "stock": 30,
+        "imageUrl": "/images/sachets/rose-petal-oval.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 19,
+    "sortOrder": 142,
+    "createdAt": "2026-12-30T16:40:00.000Z"
+  },
+  {
+    "id": "prod-ruh-143",
+    "title": "Round Daisy Wardrobe Wax Sachet",
+    "name": "Round Daisy Wardrobe Wax Sachet",
+    "slug": "round-daisy-wardrobe-wax-sachet",
+    "subtitle": "Wax Sachets · 100% Pure Soy Wax & Essential Oils",
+    "description": "Round scented soy wax closet freshener featuring a crisp raised daisy flower across six vibrant pastel and jewel shades.",
+    "burnTime": "3-6 Months Fragrance Throw",
+    "waxType": "100% Pure Natural Soy Wax & Beeswax Blend",
+    "careInstructions": "Hang in wardrobes, closets, drawers, or cars away from direct sunlight and heat. Do not burn—designed for flameless aromatic diffusion.",
+    "shippingDetails": "Safely packed in cushioned eco-friendly wrap. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 199,
+    "salePrice": 199,
+    "baseMrp": 199,
+    "price": 199,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-143-SAC",
+    "stock": 30,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Wax Sachets",
+      "Wardrobe Freshener",
+      "Flameless Scent"
+    ],
+    "weightInGrams": 75,
+    "dimensions": "3.5 x 2.2 x 0.4 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": true,
+    "isNewArrival": true,
+    "categoryId": "cat-5",
+    "categoryName": "Wax Sachets",
+    "categorySlug": "wax-sachets",
+    "images": [
+      {
+        "id": "img-round-daisy-wardrobe-wax-sachet-1",
+        "url": "/images/sachets/round-daisy-white.webp",
+        "altText": "Round Daisy Wardrobe Wax Sachet - Ivory White",
+        "isPrimary": true,
+        "sortOrder": 1
+      },
+      {
+        "id": "img-round-daisy-wardrobe-wax-sachet-2",
+        "url": "/images/sachets/round-daisy-pink.webp",
+        "altText": "Round Daisy Wardrobe Wax Sachet - Blush Pink",
+        "isPrimary": false,
+        "sortOrder": 2
+      },
+      {
+        "id": "img-round-daisy-wardrobe-wax-sachet-3",
+        "url": "/images/sachets/round-daisy-green.webp",
+        "altText": "Round Daisy Wardrobe Wax Sachet - Forest Green",
+        "isPrimary": false,
+        "sortOrder": 3
+      },
+      {
+        "id": "img-round-daisy-wardrobe-wax-sachet-4",
+        "url": "/images/sachets/round-daisy-blue.webp",
+        "altText": "Round Daisy Wardrobe Wax Sachet - Cobalt Blue",
+        "isPrimary": false,
+        "sortOrder": 4
+      },
+      {
+        "id": "img-round-daisy-wardrobe-wax-sachet-5",
+        "url": "/images/sachets/round-daisy-red.webp",
+        "altText": "Round Daisy Wardrobe Wax Sachet - Crimson Red",
+        "isPrimary": false,
+        "sortOrder": 5
+      },
+      {
+        "id": "img-round-daisy-wardrobe-wax-sachet-6",
+        "url": "/images/sachets/round-daisy-sky-base.webp",
+        "altText": "Round Daisy Wardrobe Wax Sachet - Sky Blue Base & White Daisy",
+        "isPrimary": false,
+        "sortOrder": 6
+      }
+    ],
+    "gallery": [
+      "/images/sachets/round-daisy-pink.webp",
+      "/images/sachets/round-daisy-green.webp",
+      "/images/sachets/round-daisy-blue.webp",
+      "/images/sachets/round-daisy-red.webp",
+      "/images/sachets/round-daisy-sky-base.webp"
+    ],
+    "variants": [
+      {
+        "id": "var-round-daisy-wardrobe-wax-sachet-wht",
+        "sku": "RUH-143-SAC-WHT",
+        "name": "Ivory White",
+        "price": 199,
+        "mrp": 199,
+        "stock": 30,
+        "imageUrl": "/images/sachets/round-daisy-white.webp"
+      },
+      {
+        "id": "var-round-daisy-wardrobe-wax-sachet-pnk",
+        "sku": "RUH-143-SAC-PNK",
+        "name": "Blush Pink",
+        "price": 199,
+        "mrp": 199,
+        "stock": 30,
+        "imageUrl": "/images/sachets/round-daisy-pink.webp"
+      },
+      {
+        "id": "var-round-daisy-wardrobe-wax-sachet-grn",
+        "sku": "RUH-143-SAC-GRN",
+        "name": "Forest Green",
+        "price": 199,
+        "mrp": 199,
+        "stock": 30,
+        "imageUrl": "/images/sachets/round-daisy-green.webp"
+      },
+      {
+        "id": "var-round-daisy-wardrobe-wax-sachet-blu",
+        "sku": "RUH-143-SAC-BLU",
+        "name": "Cobalt Blue",
+        "price": 199,
+        "mrp": 199,
+        "stock": 30,
+        "imageUrl": "/images/sachets/round-daisy-blue.webp"
+      },
+      {
+        "id": "var-round-daisy-wardrobe-wax-sachet-red",
+        "sku": "RUH-143-SAC-RED",
+        "name": "Crimson Red",
+        "price": 199,
+        "mrp": 199,
+        "stock": 30,
+        "imageUrl": "/images/sachets/round-daisy-red.webp"
+      },
+      {
+        "id": "var-round-daisy-wardrobe-wax-sachet-sky",
+        "sku": "RUH-143-SAC-SKY",
+        "name": "Sky Blue Base & White Daisy",
+        "price": 199,
+        "mrp": 199,
+        "stock": 30,
+        "imageUrl": "/images/sachets/round-daisy-sky-base.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 19,
+    "sortOrder": 143,
+    "createdAt": "2026-12-30T16:40:00.000Z"
+  },
+  {
+    "id": "prod-ruh-144",
+    "title": "Daisy Tray Wardrobe Wax Sachet",
+    "name": "Daisy Tray Wardrobe Wax Sachet",
+    "slug": "daisy-tray-wardrobe-wax-sachet",
+    "subtitle": "Wax Sachets · 100% Pure Soy Wax & Essential Oils",
+    "description": "Minimalist rectangular soy wax wardrobe bar accented with a centered sculpted daisy blossom and natural twine.",
+    "burnTime": "3-6 Months Fragrance Throw",
+    "waxType": "100% Pure Natural Soy Wax & Beeswax Blend",
+    "careInstructions": "Hang in wardrobes, closets, drawers, or cars away from direct sunlight and heat. Do not burn—designed for flameless aromatic diffusion.",
+    "shippingDetails": "Safely packed in cushioned eco-friendly wrap. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 199,
+    "salePrice": 199,
+    "baseMrp": 199,
+    "price": 199,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-144-SAC",
+    "stock": 30,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Wax Sachets",
+      "Wardrobe Freshener",
+      "Flameless Scent"
+    ],
+    "weightInGrams": 75,
+    "dimensions": "3.5 x 2.2 x 0.4 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": false,
+    "isNewArrival": true,
+    "categoryId": "cat-5",
+    "categoryName": "Wax Sachets",
+    "categorySlug": "wax-sachets",
+    "images": [
+      {
+        "id": "img-daisy-tray-wardrobe-wax-sachet-1",
+        "url": "/images/sachets/daisy-tray-pink.webp",
+        "altText": "Daisy Tray Wardrobe Wax Sachet - Blush Pink",
+        "isPrimary": true,
+        "sortOrder": 1
+      },
+      {
+        "id": "img-daisy-tray-wardrobe-wax-sachet-2",
+        "url": "/images/sachets/daisy-tray-red.webp",
+        "altText": "Daisy Tray Wardrobe Wax Sachet - Crimson Red",
+        "isPrimary": false,
+        "sortOrder": 2
+      },
+      {
+        "id": "img-daisy-tray-wardrobe-wax-sachet-3",
+        "url": "/images/sachets/daisy-tray-yellow.webp",
+        "altText": "Daisy Tray Wardrobe Wax Sachet - Marigold Yellow",
+        "isPrimary": false,
+        "sortOrder": 3
+      },
+      {
+        "id": "img-daisy-tray-wardrobe-wax-sachet-4",
+        "url": "/images/sachets/daisy-tray-blue.webp",
+        "altText": "Daisy Tray Wardrobe Wax Sachet - Sky Blue",
+        "isPrimary": false,
+        "sortOrder": 4
+      }
+    ],
+    "gallery": [
+      "/images/sachets/daisy-tray-red.webp",
+      "/images/sachets/daisy-tray-yellow.webp",
+      "/images/sachets/daisy-tray-blue.webp"
+    ],
+    "variants": [
+      {
+        "id": "var-daisy-tray-wardrobe-wax-sachet-pnk",
+        "sku": "RUH-144-SAC-PNK",
+        "name": "Blush Pink",
+        "price": 199,
+        "mrp": 199,
+        "stock": 30,
+        "imageUrl": "/images/sachets/daisy-tray-pink.webp"
+      },
+      {
+        "id": "var-daisy-tray-wardrobe-wax-sachet-red",
+        "sku": "RUH-144-SAC-RED",
+        "name": "Crimson Red",
+        "price": 199,
+        "mrp": 199,
+        "stock": 30,
+        "imageUrl": "/images/sachets/daisy-tray-red.webp"
+      },
+      {
+        "id": "var-daisy-tray-wardrobe-wax-sachet-ylw",
+        "sku": "RUH-144-SAC-YLW",
+        "name": "Marigold Yellow",
+        "price": 199,
+        "mrp": 199,
+        "stock": 30,
+        "imageUrl": "/images/sachets/daisy-tray-yellow.webp"
+      },
+      {
+        "id": "var-daisy-tray-wardrobe-wax-sachet-blu",
+        "sku": "RUH-144-SAC-BLU",
+        "name": "Sky Blue",
+        "price": 199,
+        "mrp": 199,
+        "stock": 30,
+        "imageUrl": "/images/sachets/daisy-tray-blue.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 19,
+    "sortOrder": 144,
+    "createdAt": "2026-12-30T16:40:00.000Z"
+  },
+  {
+    "id": "prod-ruh-145",
+    "title": "Half-Daisy Pearl Wardrobe Wax Sachet",
+    "name": "Half-Daisy Pearl Wardrobe Wax Sachet",
+    "slug": "half-daisy-pearl-wardrobe-wax-sachet",
+    "subtitle": "Wax Sachets · 100% Pure Soy Wax & Essential Oils",
+    "description": "Ivory soy wax tablet decorated with a half-moon sculpted daisy flower, pearl studs, and matching satin ribbon.",
+    "burnTime": "3-6 Months Fragrance Throw",
+    "waxType": "100% Pure Natural Soy Wax & Beeswax Blend",
+    "careInstructions": "Hang in wardrobes, closets, drawers, or cars away from direct sunlight and heat. Do not burn—designed for flameless aromatic diffusion.",
+    "shippingDetails": "Safely packed in cushioned eco-friendly wrap. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 199,
+    "salePrice": 199,
+    "baseMrp": 199,
+    "price": 199,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-145-SAC",
+    "stock": 30,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Wax Sachets",
+      "Wardrobe Freshener",
+      "Flameless Scent"
+    ],
+    "weightInGrams": 75,
+    "dimensions": "3.5 x 2.2 x 0.4 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": false,
+    "isNewArrival": true,
+    "categoryId": "cat-5",
+    "categoryName": "Wax Sachets",
+    "categorySlug": "wax-sachets",
+    "images": [
+      {
+        "id": "img-half-daisy-pearl-wardrobe-wax-sachet-1",
+        "url": "/images/sachets/half-daisy-yellow.webp",
+        "altText": "Half-Daisy Pearl Wardrobe Wax Sachet - Mustard Yellow",
+        "isPrimary": true,
+        "sortOrder": 1
+      },
+      {
+        "id": "img-half-daisy-pearl-wardrobe-wax-sachet-2",
+        "url": "/images/sachets/half-daisy-blue.webp",
+        "altText": "Half-Daisy Pearl Wardrobe Wax Sachet - Cobalt Blue",
+        "isPrimary": false,
+        "sortOrder": 2
+      },
+      {
+        "id": "img-half-daisy-pearl-wardrobe-wax-sachet-3",
+        "url": "/images/sachets/half-daisy-purple.webp",
+        "altText": "Half-Daisy Pearl Wardrobe Wax Sachet - Lavender Purple",
+        "isPrimary": false,
+        "sortOrder": 3
+      },
+      {
+        "id": "img-half-daisy-pearl-wardrobe-wax-sachet-4",
+        "url": "/images/sachets/half-daisy-red.webp",
+        "altText": "Half-Daisy Pearl Wardrobe Wax Sachet - Crimson Red",
+        "isPrimary": false,
+        "sortOrder": 4
+      }
+    ],
+    "gallery": [
+      "/images/sachets/half-daisy-blue.webp",
+      "/images/sachets/half-daisy-purple.webp",
+      "/images/sachets/half-daisy-red.webp"
+    ],
+    "variants": [
+      {
+        "id": "var-half-daisy-pearl-wardrobe-wax-sachet-ylw",
+        "sku": "RUH-145-SAC-YLW",
+        "name": "Mustard Yellow",
+        "price": 199,
+        "mrp": 199,
+        "stock": 30,
+        "imageUrl": "/images/sachets/half-daisy-yellow.webp"
+      },
+      {
+        "id": "var-half-daisy-pearl-wardrobe-wax-sachet-blu",
+        "sku": "RUH-145-SAC-BLU",
+        "name": "Cobalt Blue",
+        "price": 199,
+        "mrp": 199,
+        "stock": 30,
+        "imageUrl": "/images/sachets/half-daisy-blue.webp"
+      },
+      {
+        "id": "var-half-daisy-pearl-wardrobe-wax-sachet-prp",
+        "sku": "RUH-145-SAC-PRP",
+        "name": "Lavender Purple",
+        "price": 199,
+        "mrp": 199,
+        "stock": 30,
+        "imageUrl": "/images/sachets/half-daisy-purple.webp"
+      },
+      {
+        "id": "var-half-daisy-pearl-wardrobe-wax-sachet-red",
+        "sku": "RUH-145-SAC-RED",
+        "name": "Crimson Red",
+        "price": 199,
+        "mrp": 199,
+        "stock": 30,
+        "imageUrl": "/images/sachets/half-daisy-red.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 19,
+    "sortOrder": 145,
+    "createdAt": "2026-12-30T16:40:00.000Z"
+  },
+  {
+    "id": "prod-ruh-146",
+    "title": "Daisy Wardrobe Wax Sachet (Set of 2)",
+    "name": "Daisy Wardrobe Wax Sachet (Set of 2)",
+    "slug": "daisy-wardrobe-wax-sachet-set-of-2",
+    "subtitle": "Wax Sachets · 100% Pure Soy Wax & Essential Oils",
+    "description": "Ruhara signature gift-carded pair of dual-daisy soy wax wardrobe fresheners—ideal for gifting and linen closets.",
+    "burnTime": "3-6 Months Fragrance Throw",
+    "waxType": "100% Pure Natural Soy Wax & Beeswax Blend",
+    "careInstructions": "Hang in wardrobes, closets, drawers, or cars away from direct sunlight and heat. Do not burn—designed for flameless aromatic diffusion.",
+    "shippingDetails": "Safely packed in cushioned eco-friendly wrap. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 299,
+    "salePrice": 299,
+    "baseMrp": 299,
+    "price": 299,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-146-SAC",
+    "stock": 30,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Wax Sachets",
+      "Wardrobe Freshener",
+      "Flameless Scent"
+    ],
+    "weightInGrams": 75,
+    "dimensions": "3.5 x 2.2 x 0.4 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": true,
+    "isNewArrival": true,
+    "categoryId": "cat-5",
+    "categoryName": "Wax Sachets",
+    "categorySlug": "wax-sachets",
+    "images": [
+      {
+        "id": "img-daisy-wardrobe-wax-sachet-set-of-2-1",
+        "url": "/images/sachets/daisy-set2-marigold-lavender.webp",
+        "altText": "Daisy Wardrobe Wax Sachet (Set of 2) - Marigold & Lavender (Set of 2)",
+        "isPrimary": true,
+        "sortOrder": 1
+      },
+      {
+        "id": "img-daisy-wardrobe-wax-sachet-set-of-2-2",
+        "url": "/images/sachets/daisy-set2-pink-white.webp",
+        "altText": "Daisy Wardrobe Wax Sachet (Set of 2) - Pink & White (Set of 2)",
+        "isPrimary": false,
+        "sortOrder": 2
+      }
+    ],
+    "gallery": [
+      "/images/sachets/daisy-set2-pink-white.webp"
+    ],
+    "variants": [
+      {
+        "id": "var-daisy-wardrobe-wax-sachet-set-of-2-mlv",
+        "sku": "RUH-146-SAC-MLV",
+        "name": "Marigold & Lavender (Set of 2)",
+        "price": 299,
+        "mrp": 299,
+        "stock": 30,
+        "imageUrl": "/images/sachets/daisy-set2-marigold-lavender.webp"
+      },
+      {
+        "id": "var-daisy-wardrobe-wax-sachet-set-of-2-pkw",
+        "sku": "RUH-146-SAC-PKW",
+        "name": "Pink & White (Set of 2)",
+        "price": 299,
+        "mrp": 299,
+        "stock": 30,
+        "imageUrl": "/images/sachets/daisy-set2-pink-white.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 19,
+    "sortOrder": 146,
+    "createdAt": "2026-12-30T16:40:00.000Z"
+  },
+  {
+    "id": "prod-ruh-147",
+    "title": "Lotus Round Ribbon Wax Sachet",
+    "name": "Lotus Round Ribbon Wax Sachet",
+    "slug": "lotus-round-ribbon-wax-sachet",
+    "subtitle": "Wax Sachets · 100% Pure Soy Wax & Essential Oils",
+    "description": "Round ivory soy wax tablet crowned with a layered sacred lotus blossom and silky cream ribbon.",
+    "burnTime": "3-6 Months Fragrance Throw",
+    "waxType": "100% Pure Natural Soy Wax & Beeswax Blend",
+    "careInstructions": "Hang in wardrobes, closets, drawers, or cars away from direct sunlight and heat. Do not burn—designed for flameless aromatic diffusion.",
+    "shippingDetails": "Safely packed in cushioned eco-friendly wrap. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 199,
+    "salePrice": 199,
+    "baseMrp": 199,
+    "price": 199,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-147-SAC",
+    "stock": 30,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Wax Sachets",
+      "Wardrobe Freshener",
+      "Flameless Scent"
+    ],
+    "weightInGrams": 75,
+    "dimensions": "3.5 x 2.2 x 0.4 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": false,
+    "isNewArrival": true,
+    "categoryId": "cat-5",
+    "categoryName": "Wax Sachets",
+    "categorySlug": "wax-sachets",
+    "images": [
+      {
+        "id": "img-lotus-round-ribbon-wax-sachet-1",
+        "url": "/images/sachets/lotus-sachet-pink.webp",
+        "altText": "Lotus Round Ribbon Wax Sachet - Blush Pink Lotus",
+        "isPrimary": true,
+        "sortOrder": 1
+      },
+      {
+        "id": "img-lotus-round-ribbon-wax-sachet-2",
+        "url": "/images/sachets/lotus-sachet-yellow.webp",
+        "altText": "Lotus Round Ribbon Wax Sachet - Marigold Yellow Lotus",
+        "isPrimary": false,
+        "sortOrder": 2
+      },
+      {
+        "id": "img-lotus-round-ribbon-wax-sachet-3",
+        "url": "/images/sachets/lotus-sachet-red.webp",
+        "altText": "Lotus Round Ribbon Wax Sachet - Crimson Red Lotus",
+        "isPrimary": false,
+        "sortOrder": 3
+      }
+    ],
+    "gallery": [
+      "/images/sachets/lotus-sachet-yellow.webp",
+      "/images/sachets/lotus-sachet-red.webp"
+    ],
+    "variants": [
+      {
+        "id": "var-lotus-round-ribbon-wax-sachet-pnk",
+        "sku": "RUH-147-SAC-PNK",
+        "name": "Blush Pink Lotus",
+        "price": 199,
+        "mrp": 199,
+        "stock": 30,
+        "imageUrl": "/images/sachets/lotus-sachet-pink.webp"
+      },
+      {
+        "id": "var-lotus-round-ribbon-wax-sachet-ylw",
+        "sku": "RUH-147-SAC-YLW",
+        "name": "Marigold Yellow Lotus",
+        "price": 199,
+        "mrp": 199,
+        "stock": 30,
+        "imageUrl": "/images/sachets/lotus-sachet-yellow.webp"
+      },
+      {
+        "id": "var-lotus-round-ribbon-wax-sachet-red",
+        "sku": "RUH-147-SAC-RED",
+        "name": "Crimson Red Lotus",
+        "price": 199,
+        "mrp": 199,
+        "stock": 30,
+        "imageUrl": "/images/sachets/lotus-sachet-red.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 19,
+    "sortOrder": 147,
+    "createdAt": "2026-12-30T16:40:00.000Z"
+  },
+  {
+    "id": "prod-ruh-148",
+    "title": "Mogra Gold-Leaf Wardrobe Wax Sachet",
+    "name": "Mogra Gold-Leaf Wardrobe Wax Sachet",
+    "slug": "mogra-gold-leaf-wardrobe-wax-sachet",
+    "subtitle": "Wax Sachets · 100% Pure Soy Wax & Essential Oils",
+    "description": "Two-tone geometric soy wax wardrobe bar accented with gold leaf flakes, sculpted white mogra jasmine buds, and satin bow.",
+    "burnTime": "3-6 Months Fragrance Throw",
+    "waxType": "100% Pure Natural Soy Wax & Beeswax Blend",
+    "careInstructions": "Hang in wardrobes, closets, drawers, or cars away from direct sunlight and heat. Do not burn—designed for flameless aromatic diffusion.",
+    "shippingDetails": "Safely packed in cushioned eco-friendly wrap. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 199,
+    "salePrice": 199,
+    "baseMrp": 199,
+    "price": 199,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-148-SAC",
+    "stock": 30,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Wax Sachets",
+      "Wardrobe Freshener",
+      "Flameless Scent"
+    ],
+    "weightInGrams": 75,
+    "dimensions": "3.5 x 2.2 x 0.4 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": false,
+    "isNewArrival": true,
+    "categoryId": "cat-5",
+    "categoryName": "Wax Sachets",
+    "categorySlug": "wax-sachets",
+    "images": [
+      {
+        "id": "img-mogra-gold-leaf-wardrobe-wax-sachet-1",
+        "url": "/images/sachets/mogra-sachet-blue.webp",
+        "altText": "Mogra Gold-Leaf Wardrobe Wax Sachet - Royal Blue & Gold Leaf",
+        "isPrimary": true,
+        "sortOrder": 1
+      },
+      {
+        "id": "img-mogra-gold-leaf-wardrobe-wax-sachet-2",
+        "url": "/images/sachets/mogra-sachet-green.webp",
+        "altText": "Mogra Gold-Leaf Wardrobe Wax Sachet - Emerald Green & Gold Leaf",
+        "isPrimary": false,
+        "sortOrder": 2
+      },
+      {
+        "id": "img-mogra-gold-leaf-wardrobe-wax-sachet-3",
+        "url": "/images/sachets/mogra-sachet-red.webp",
+        "altText": "Mogra Gold-Leaf Wardrobe Wax Sachet - Crimson Red & Gold Leaf",
+        "isPrimary": false,
+        "sortOrder": 3
+      }
+    ],
+    "gallery": [
+      "/images/sachets/mogra-sachet-green.webp",
+      "/images/sachets/mogra-sachet-red.webp"
+    ],
+    "variants": [
+      {
+        "id": "var-mogra-gold-leaf-wardrobe-wax-sachet-blu",
+        "sku": "RUH-148-SAC-BLU",
+        "name": "Royal Blue & Gold Leaf",
+        "price": 199,
+        "mrp": 199,
+        "stock": 30,
+        "imageUrl": "/images/sachets/mogra-sachet-blue.webp"
+      },
+      {
+        "id": "var-mogra-gold-leaf-wardrobe-wax-sachet-grn",
+        "sku": "RUH-148-SAC-GRN",
+        "name": "Emerald Green & Gold Leaf",
+        "price": 199,
+        "mrp": 199,
+        "stock": 30,
+        "imageUrl": "/images/sachets/mogra-sachet-green.webp"
+      },
+      {
+        "id": "var-mogra-gold-leaf-wardrobe-wax-sachet-red",
+        "sku": "RUH-148-SAC-RED",
+        "name": "Crimson Red & Gold Leaf",
+        "price": 199,
+        "mrp": 199,
+        "stock": 30,
+        "imageUrl": "/images/sachets/mogra-sachet-red.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 19,
+    "sortOrder": 148,
+    "createdAt": "2026-12-30T16:40:00.000Z"
+  },
+  {
+    "id": "prod-ruh-149",
+    "title": "Ocean Seashell Wardrobe Wax Sachet",
+    "name": "Ocean Seashell Wardrobe Wax Sachet",
+    "slug": "ocean-seashell-wardrobe-wax-sachet",
+    "subtitle": "Wax Sachets · 100% Pure Soy Wax & Essential Oils",
+    "description": "Coastal ocean-breeze scented soy wax sachet featuring miniature sculpted seashells, pearls, and sea-blue wave accents.",
+    "burnTime": "3-6 Months Fragrance Throw",
+    "waxType": "100% Pure Natural Soy Wax & Beeswax Blend",
+    "careInstructions": "Hang in wardrobes, closets, drawers, or cars away from direct sunlight and heat. Do not burn—designed for flameless aromatic diffusion.",
+    "shippingDetails": "Safely packed in cushioned eco-friendly wrap. Dispatched in 24-48 hours. Free delivery on orders over ₹999.",
+    "basePrice": 199,
+    "salePrice": 199,
+    "baseMrp": 199,
+    "price": 199,
+    "isPricePending": false,
+    "isFlaggedForReview": false,
+    "sku": "RUH-149-SAC",
+    "stock": 30,
+    "availability": "in_stock",
+    "status": "active",
+    "tags": [
+      "100% Soy Wax",
+      "Wax Sachets",
+      "Wardrobe Freshener",
+      "Flameless Scent"
+    ],
+    "weightInGrams": 75,
+    "dimensions": "3.5 x 2.2 x 0.4 inches",
+    "isActive": true,
+    "isFeatured": true,
+    "isBestseller": false,
+    "isNewArrival": true,
+    "categoryId": "cat-5",
+    "categoryName": "Wax Sachets",
+    "categorySlug": "wax-sachets",
+    "images": [
+      {
+        "id": "img-ocean-seashell-wardrobe-wax-sachet-1",
+        "url": "/images/sachets/ocean-sachet-rect.webp",
+        "altText": "Ocean Seashell Wardrobe Wax Sachet - Rectangular Coastal Blue",
+        "isPrimary": true,
+        "sortOrder": 1
+      },
+      {
+        "id": "img-ocean-seashell-wardrobe-wax-sachet-2",
+        "url": "/images/sachets/ocean-sachet-oval.webp",
+        "altText": "Ocean Seashell Wardrobe Wax Sachet - Oval Coastal Wave",
+        "isPrimary": false,
+        "sortOrder": 2
+      },
+      {
+        "id": "img-ocean-seashell-wardrobe-wax-sachet-3",
+        "url": "/images/sachets/ocean-sachet-hex.webp",
+        "altText": "Ocean Seashell Wardrobe Wax Sachet - Hexagon Sky Blue & Pearls",
+        "isPrimary": false,
+        "sortOrder": 3
+      }
+    ],
+    "gallery": [
+      "/images/sachets/ocean-sachet-oval.webp",
+      "/images/sachets/ocean-sachet-hex.webp"
+    ],
+    "variants": [
+      {
+        "id": "var-ocean-seashell-wardrobe-wax-sachet-rct",
+        "sku": "RUH-149-SAC-RCT",
+        "name": "Rectangular Coastal Blue",
+        "price": 199,
+        "mrp": 199,
+        "stock": 30,
+        "imageUrl": "/images/sachets/ocean-sachet-rect.webp"
+      },
+      {
+        "id": "var-ocean-seashell-wardrobe-wax-sachet-ovl",
+        "sku": "RUH-149-SAC-OVL",
+        "name": "Oval Coastal Wave",
+        "price": 199,
+        "mrp": 199,
+        "stock": 30,
+        "imageUrl": "/images/sachets/ocean-sachet-oval.webp"
+      },
+      {
+        "id": "var-ocean-seashell-wardrobe-wax-sachet-hex",
+        "sku": "RUH-149-SAC-HEX",
+        "name": "Hexagon Sky Blue & Pearls",
+        "price": 199,
+        "mrp": 199,
+        "stock": 30,
+        "imageUrl": "/images/sachets/ocean-sachet-hex.webp"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 19,
+    "sortOrder": 149,
+    "createdAt": "2026-12-30T16:40:00.000Z"
   }
 ];
 
